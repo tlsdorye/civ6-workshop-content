@@ -59,6 +59,10 @@
 		<UpdateText id="BCP_Text_XP2" criteria="Expansion2">
 			<File>XP2/Civilopedia_BCP_XP2_Text.xml</File>
 		</UpdateText>
+		<UpdateText id="BCP_KoreanText">
+			<Properties><LoadOrder>300</LoadOrder></Properties>
+			<File>Text/BetterCivilopedia_ko_KR.xml</File>
+		</UpdateText>
 	</InGameActions>
 	<Files>
 		<!-- shared -->
@@ -76,5 +80,6 @@
 		<File>XP2/Civilopedia_BCP_XP2.xml</File>
 		<File>XP2/CivilopediaPage_BCP_XP2.lua</File>
 		<File>XP2/Civilopedia_BCP_XP2_Text.xml</File>
+		<File>Text/BetterCivilopedia_ko_KR.xml</File>
 	</Files>
 </Mod>

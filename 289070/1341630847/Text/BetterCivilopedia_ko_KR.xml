@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Better Civilopedia Korean text -->
+<GameData>
+  <LocalizedText>
+    <Replace Tag="LOC_BCP_AI" Language="ko_KR">
+      <Text>AI</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_AI_STRATEGIES" Language="ko_KR">
+      <Text>AI: 전략</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_AI_TIME_STRATS" Language="ko_KR">
+      <Text>AI: 시대별 전략</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_NUM_CONDITIONS" Language="ko_KR">
+      <Text>조건 수: [COLOR_Blue]{1_Num}[ENDCOLOR]</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_FORBIDDEN" Language="ko_KR">
+      <Text>[ICON_Not] 금지됨</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_DISQUALIFIER" Language="ko_KR">
+      <Text>[ICON_CheckFail] 자격 상실 조건</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_EXCLUSIVE" Language="ko_KR">
+      <Text>[ICON_New] 상호 배타적</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_TARGET_GOALS" Language="ko_KR">
+      <Text>대상 목표:</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_SCORE_SOURCES" Language="ko_KR">
+      <Text>점수 출처:</Text>
+    </Replace>
+    <Replace Tag="LOC_BCP_REWARDS" Language="ko_KR">
+      <Text>보상:</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
