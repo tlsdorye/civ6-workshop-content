@@ -506,6 +506,7 @@
     </UpdateDatabase>
     <UpdateText id="JBARB_LOC">
       <File>jbarb_loc.xml</File>
+      <File>jbarb_loc_ko_KR.xml</File>
     </UpdateText>
   </FrontEndActions>
   <InGameActions>
@@ -981,6 +982,7 @@
     <File>Exp/EXP7.sql</File>
     <File>Exp/EXP8.sql</File>
     <File>jbarb_loc.xml</File>
+    <File>jbarb_loc_ko_KR.xml</File>
     <File>jbarb_setup.sql</File>
     <File>Level/LVL2.sql</File>
     <File>Level/LVL3.sql</File>

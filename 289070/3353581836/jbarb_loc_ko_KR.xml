@@ -1,0 +1,531 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Loc -->
+<!-- Author: james_pham -->
+<!-- DateCreated: 23-Oct-24 3:31:39 PM -->
+<GameData>
+	<LocalizedText>
+		<!--LVL Drop Down-->
+		<Replace Tag="LOC_JBARB_LVL_NAME" Language="ko_KR">
+			<Text>야만인 레벨 상한</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_DESCRIPTION" Language="ko_KR">
+			<Text>야만인을 처치하여 전체 경험치를 얻을 수 있는 최대 레벨을 설정합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_2_NAME" Language="ko_KR">
+			<Text>2레벨 (진급 1회)</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_2_DESCRIPTION" Language="ko_KR">
+			<Text>기본값입니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_LVL_3_NAME" Language="ko_KR">
+			<Text>3레벨 (진급 2회)</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 처치 시 전체 경험치를 얻을 수 있는 레벨 상한을 3레벨(진급 2회)로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_LVL_4_NAME" Language="ko_KR">
+			<Text>4레벨 (진급 3회)</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 처치 시 전체 경험치를 얻을 수 있는 레벨 상한을 4레벨(진급 3회)로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_LVL_5_NAME" Language="ko_KR">
+			<Text>5레벨 (진급 4회)</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 처치 시 전체 경험치를 얻을 수 있는 레벨 상한을 5레벨(진급 4회)로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_LVL_6_NAME" Language="ko_KR">
+			<Text>6레벨 (진급 5회)</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_LVL_6_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 처치 시 전체 경험치를 얻을 수 있는 레벨 상한을 6레벨(진급 5회)로 변경합니다.</Text>
+		</Replace>
+
+		<!--XP Drop Down-->
+		<Replace Tag="LOC_JBARB_XP_NAME" Language="ko_KR">
+			<Text>야만인 경험치 상한</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한에 도달한 후 야만인을 처치하여 획득할 수 있는 최대 경험치 양을 설정합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_1_NAME" Language="ko_KR">
+			<Text>1 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_1_DESCRIPTION" Language="ko_KR">
+			<Text>기본값입니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_2_NAME" Language="ko_KR">
+			<Text>2 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_2_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 2 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_3_NAME" Language="ko_KR">
+			<Text>3 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_3_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 3 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_4_NAME" Language="ko_KR">
+			<Text>4 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_4_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 4 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_5_NAME" Language="ko_KR">
+			<Text>5 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_5_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 5 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_6_NAME" Language="ko_KR">
+			<Text>6 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_6_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 6 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_7_NAME" Language="ko_KR">
+			<Text>7 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_7_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 7 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_XP_8_NAME" Language="ko_KR">
+			<Text>8 EXP</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_XP_8_DESCRIPTION" Language="ko_KR">
+			<Text>레벨 상한 도달 후 야만인 처치 시 획득하는 최대 경험치를 8 EXP로 변경합니다.</Text>
+		</Replace>
+
+		<!--Aggression Drop Down-->
+		<Replace Tag="LOC_JBARB_AGG_NAME" Language="ko_KR">
+			<Text>야만인 공격성</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 전투에 참여할 때 얼마나 공격적으로 행동할지 조절합니다. 공격성 등급이 높을수록 전투에서 자신감을 얻어 더 자주, 더 과감하게 공격합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_0_NAME" Language="ko_KR">
+			<Text>공포</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 겁을 먹어 좀처럼 공격하지 않으며, 패배 후 후퇴하고 대담함 수치가 매우 낮아집니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 표준적인 대담함을 보이며, 기회를 보아 공격하고 패배 후에는 보통의 속도로 회복합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_2_NAME" Language="ko_KR">
+			<Text>공격적</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 적당한 대담함을 보이며, 인접한 유닛을 공격하고 패배 후에도 어느 정도 자신감을 회복합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_3_NAME" Language="ko_KR">
+			<Text>적대적</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 더 높은 대담함을 보이며, 더 자주 공격하고 패배 후 더 빠르게 회복합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_4_NAME" Language="ko_KR">
+			<Text>맹렬</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 매우 공격적으로 변하며, 턴마다 대담함 수치가 더 빠르게 상승하고 자주 공격합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_AGG_5_NAME" Language="ko_KR">
+			<Text>광전사</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_AGG_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인들이 극도로 대담해져 끊임없이 공격을 퍼부으며, 패배하더라도 거의 후퇴하지 않습니다.</Text>
+		</Replace>
+
+		<!--Density Drop Down-->
+		<Replace Tag="LOC_JBARB_DEN_NAME" Language="ko_KR">
+			<Text>야만인 주둔지 밀도</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_DESCRIPTION" Language="ko_KR">
+			<Text>지도에 생성되는 야만인 주둔지의 밀도를 조절합니다. 밀도가 높을수록 주둔지가 더 많이 생성되며 주둔지 간의 거리가 짧아집니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_0_NAME" Language="ko_KR">
+			<Text>희박함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 매우 적게 생성되며 서로 멀리 떨어집니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_1_DESCRIPTION" Language="ko_KR">
+			<Text>표준적인 거리를 가진 기본 밀도 수준입니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_2_NAME" Language="ko_KR">
+			<Text>보통</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지 밀도가 보통 수준으로 증가하며 주둔지 간의 거리가 가까워집니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_3_NAME" Language="ko_KR">
+			<Text>증가함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 더 흔하게 발견되며 서로 더 가까이 위치합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_4_NAME" Language="ko_KR">
+			<Text>높음</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지들이 서로, 그리고 도시와 매우 가까운 거리에 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_DEN_5_NAME" Language="ko_KR">
+			<Text>풍부함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_DEN_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 무수히 많이 생성되며 도시와 아주 인접한 곳에 자리 잡습니다.</Text>
+		</Replace>
+
+		<!--Camp Spawn Drop Down-->
+		<Replace Tag="LOC_JBARB_CAMP_NAME" Language="ko_KR">
+			<Text>야만인 주둔지 생성 속도</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_DESCRIPTION" Language="ko_KR">
+			<Text>게임 내에서 야만인 주둔지가 생성되는 빈도를 조절합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_0_NAME" Language="ko_KR">
+			<Text>느림</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지 생성 속도가 감소하여 평소보다 덜 자주 나타납니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 표준 속도로 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_2_NAME" Language="ko_KR">
+			<Text>빠름</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 기본 속도보다 더 자주 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_3_NAME" Language="ko_KR">
+			<Text>신속함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 빠르게 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_4_NAME" Language="ko_KR">
+			<Text>광기</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 엄청난 속도로 생성되어 지도를 지배합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CAMP_5_NAME" Language="ko_KR">
+			<Text>극단적</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CAMP_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지가 상상을 초월하는 빈도로 끊임없이 생성됩니다.</Text>
+		</Replace>
+
+		<!--Spawn Drop Down-->
+		<Replace Tag="LOC_JBARB_SPAWN_NAME" Language="ko_KR">
+			<Text>야만인 유닛 생성 속도</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 유닛을 생성하는 빈도를 조절합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_0_NAME" Language="ko_KR">
+			<Text>느림</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 유닛을 훨씬 느린 속도로 생성하여 공격 간의 시간적 여유가 늘어납니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_1_DESCRIPTION" Language="ko_KR">
+			<Text>표준적인 야만인 생성 속도로, 유닛 생성 간격이 보통 수준을 유지합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_2_NAME" Language="ko_KR">
+			<Text>빠름</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 유닛을 더 빠른 속도로 생성하여 공격 간의 시간 간격이 단축됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_3_NAME" Language="ko_KR">
+			<Text>신속함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 유닛이 신속하게 생성되며, 다음 공세까지의 여유가 거의 없어 더 큰 위협이 됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_4_NAME" Language="ko_KR">
+			<Text>광기</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 극단적인 속도로 유닛을 생성하여 끊임없는 공격으로 플레이어를 압도합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_SPAWN_5_NAME" Language="ko_KR">
+			<Text>맹공</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_SPAWN_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 걷잡을 수 없는 속도로 유닛을 생성하여 적들의 지속적인 공세로 지도를 가득 채웁니다.</Text>
+		</Replace>
+
+		<!--Raid Drop Down-->
+		<Replace Tag="LOC_JBARB_RAID_NAME" Language="ko_KR">
+			<Text>야만인 습격 규모</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 생성되는 유닛의 수를 결정합니다. 배율이 높을수록 더 거대하고 위험한 습격 부대가 형성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_0_NAME" Language="ko_KR">
+			<Text>x0.5</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 생성되는 유닛의 수를 표준의 절반으로 줄여, 습격 규모를 축소하고 대처하기 쉽게 만듭니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 표준 수량의 유닛이 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_2_NAME" Language="ko_KR">
+			<Text>x2</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 표준 습격에 비해 두 배의 유닛이 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_3_NAME" Language="ko_KR">
+			<Text>x3</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 세 배의 유닛이 생성되어 습격 부대의 위력이 크게 증가합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_4_NAME" Language="ko_KR">
+			<Text>x4</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 일반 수량의 네 배에 달하는 유닛이 생성되어 매우 위험한 습격 부대를 형성합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_RAID_5_NAME" Language="ko_KR">
+			<Text>x5</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_RAID_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 습격 시 일반 수량의 다섯 배에 달하는 유닛이 생성되어 압도적인 공세를 퍼붓습니다.</Text>
+		</Replace>
+
+
+		<!--Conversion Drop Down-->
+		<Replace Tag="LOC_JBARB_CON_NAME" Language="ko_KR">
+			<Text>야만인 부족 전환 속도</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족이 도시국가로 전환되는 속도를 조절합니다. 습격, 고용, 뇌물 등의 행동이 미치는 영향력에 변화를 줍니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_0_NAME" Language="ko_KR">
+			<Text>느림</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 전환 속도가 감소하여, 부족에게 영향력을 행사해 도시국가로 바꾸기가 더 어려워집니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 기본 전환 속도입니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_2_NAME" Language="ko_KR">
+			<Text>빠름</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 전환 속도가 약간 증가하여, 부족에게 영향력을 행사해 도시국가로 바꾸기가 더 쉬워집니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_3_NAME" Language="ko_KR">
+			<Text>신속함</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 전환 속도가 두 배로 증가하여, 부족에게 더 빠르게 영향력을 행사해 도시국가를 세울 수 있습니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_4_NAME" Language="ko_KR">
+			<Text>가속화됨</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 전환 속도가 세 배로 증가하여, 야만인 부족에게 훨씬 더 빠르게 영향력을 행사할 수 있습니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_CON_5_NAME" Language="ko_KR">
+			<Text>최대화됨</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_CON_5_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 부족의 전환 속도가 네 배로 증가하여 영향력이 극대화되며, 부족 전환이 거의 즉각적으로 이루어집니다. (야만인 부족 모드)</Text>
+		</Replace>
+
+
+		<!--Era Drop Down-->
+		<Replace Tag="LOC_JBARB_ERA_NAME" Language="ko_KR">
+			<Text>야만인 시작 시대</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_ERA_DESCRIPTION" Language="ko_KR">
+			<Text>야만인의 기술 접근성과 유닛 등장 여부를 조절하여, 선택한 시대에 따라 야만인의 게임 초반 위력을 제한합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_ERA_0_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_ERA_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 게임 시작 시점부터 갤리선과 사단노선을 생성할 수 있으며, 별도의 기술 요구 사항 없이 기갑 유닛을 생성합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_ERA_1_NAME" Language="ko_KR">
+			<Text>원시</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_ERA_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 조선 기술에 공짜로 접근할 수 없게 되어 초반 사단노선 생성이 차단됩니다. 기궁병은 이제 궁술 기술을 연구해야 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_ERA_2_NAME" Language="ko_KR">
+			<Text>선사 시대</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_ERA_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 조선 및 항해 기술 모두에 공짜로 접근할 수 없게 되어 초반 해상 유닛 생성이 차단되며, 기갑 유닛을 생성하려면 승마 기술이 필요합니다.</Text>
+		</Replace>
+
+		<!--Tech Progression Drop Down-->
+		<Replace Tag="LOC_JBARB_TECH_NAME" Language="ko_KR">
+			<Text>야만인 기술 진척도</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TECH_DESCRIPTION" Language="ko_KR">
+			<Text>플레이어들의 기술 발전 속도와 비교하여 야만인 유닛이 얼마나 빠르게 기술적으로 발전할지 조절합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TECH_0_NAME" Language="ko_KR">
+			<Text>느림</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TECH_0_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 플레이어들 기술 진척도의 25% 속도로 발전합니다. 야만인 부족 모드에서는 기술 탈취 간격이 30턴, 변동치는 15턴으로 적용됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TECH_1_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TECH_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 플레이어들 기술 진척도의 50% 속도로 발전합니다. 야만인 부족 모드에서는 기술 탈취 간격이 20턴, 변동치는 10턴으로 적용됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TECH_2_NAME" Language="ko_KR">
+			<Text>빠름</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TECH_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 플레이어들 기술 진척도의 75% 속도로 발전합니다. 야만인 부족 모드에서는 기술 탈취 간격이 10턴, 변동치는 5턴으로 적용됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TECH_3_NAME" Language="ko_KR">
+			<Text>최대화됨</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TECH_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인이 플레이어들 기술 진척도의 100% 속도로 발전합니다. 야만인 부족 모드에서는 기술 탈취 간격이 5턴, 변동치는 3턴으로 적용됩니다.</Text>
+		</Replace>
+
+		<!--Type Drop Down-->
+		<Replace Tag="LOC_JBARB_TYPE_NAME" Language="ko_KR">
+			<Text>야만인 유형</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_DESCRIPTION" Language="ko_KR">
+			<Text>주둔지에서 생성될 수 있는 야만인 유닛의 유형을 결정합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_0_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_0_DESCRIPTION" Language="ko_KR">
+			<Text>근접, 해상, 기갑 유닛을 포함한 모든 야만인 유닛 유형을 허용합니다. (기본값)</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_1_NAME" Language="ko_KR">
+			<Text>해상 비활성화</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_1_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지에서 해상 유닛이 생성되거나 사용되는 것을 차단합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_2_NAME" Language="ko_KR">
+			<Text>기갑 비활성화</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_2_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지에서 기갑 유닛이 생성되거나 사용되는 것을 차단합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_3_NAME" Language="ko_KR">
+			<Text>해상 및 기갑 비활성화</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_3_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지에서 해상 및 기갑 유닛이 모두 생성되거나 사용되는 것을 차단합니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_4_NAME" Language="ko_KR">
+			<Text>기갑 증가</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_4_DESCRIPTION" Language="ko_KR">
+			<Text>야만인 주둔지에서 기갑 유닛이 생성될 확률이 증가합니다. 해상 유닛은 비활성화되며, 근접 유닛은 감소된 빈도로 생성됩니다.</Text>
+		</Replace>
+
+		<Replace Tag="LOC_JBARB_TYPE_5_NAME" Language="ko_KR">
+			<Text>해상 전용</Text>
+		</Replace>
+		<Replace Tag="LOC_JBARB_TYPE_5_DESCRIPTION" Language="ko_KR">
+			<Text>플레이스홀더</Text>
+		</Replace>
+
+	</LocalizedText>
+</GameData>
