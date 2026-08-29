@@ -38,6 +38,7 @@
 		<UpdateText id="RET_UpdateText">
 			<File>Text/RealEraTracker_Text.xml</File>
 		    <File>Text/RealEraTracker_Text_zh.xml</File>
+			<File>Text/RealEraTracker_Text_ko_KR.xml</File>
 		</UpdateText>
 		<!-- reports list loader -->
 		<UpdateDatabase id="RLL_Database">
@@ -61,6 +62,7 @@
 		<File>Serialize.lua</File>
 		<File>Text/RealEraTracker_Text.xml</File>
 		<File>Text/RealEraTracker_Text_zh.xml</File>
+		<File>Text/RealEraTracker_Text_ko_KR.xml</File>
 		<!-- reports list loader -->
 		<File>RLL/ReportsListLoader.sql</File>
 		<File>RLL/ReportsListLoader.lua</File>

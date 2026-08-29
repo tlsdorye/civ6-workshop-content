@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Real Era Tracker Korean text -->
+<GameData>
+  <LocalizedText>
+    <Replace Tag="LOC_RET_WINDOW_TITLE" Language="ko_KR">
+      <Text>시대 점수 보고서</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_BUTTON_LABEL" Language="ko_KR">
+      <Text>시대 점수</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_WORLD" Language="ko_KR">
+      <Text>세계</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_REPEATABLE" Language="ko_KR">
+      <Text>반복 가능</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_FAVORED" Language="ko_KR">
+      <Text>즐겨찾기</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_COUNT" Language="ko_KR">
+      <Text>횟수</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_CHECKBOX_HIDE_NOT_ACTIVE" Language="ko_KR">
+      <Text>비활성항목 숨기기</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_CHECKBOX_SHOW_ONLY_EARNED" Language="ko_KR">
+      <Text>획득한 점수 항목만 보이기</Text>
+    </Replace>
+    <Replace Tag="LOC_RET_CHECKBOX_HIDE_NOT_AVAILABLE" Language="ko_KR">
+      <Text>다른 시대 또는 현재 불가능한 항목 숨기기 </Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
