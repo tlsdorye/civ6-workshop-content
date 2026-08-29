@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+<LocalizedText>
+	<Replace Tag="LOC_OPTIONS_HOTKEY_UI_REPORTS" Language="ko_KR">
+		<Text>보고서 화면 전환</Text>
+	</Replace>
+	<Replace Tag="LOC_OPTIONS_HOTKEY_UI_REPORTS_HELP" Language="ko_KR">
+		<Text>보고서 화면 표시 여부를 전환합니다.</Text>
+	</Replace>
+</LocalizedText>
+</GameData>

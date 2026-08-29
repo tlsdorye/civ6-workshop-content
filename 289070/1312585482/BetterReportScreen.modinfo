@@ -24,6 +24,7 @@
 		</UpdateDatabase>
 		<UpdateText id="BRS_FrontEnd_Text">
 			<File>Config/BRS_Config_Text.xml</File>
+			<File>Config/BRS_Config_Text_ko_KR.xml</File>
 		</UpdateText>
 	</FrontEndActions>
 	<InGameActions>
@@ -58,6 +59,7 @@
         </ImportFiles>
 		<UpdateText id="BRS_UpdateText">
 			<File>Config/BRS_Config_Text.xml</File>
+			<File>Config/BRS_Config_Text_ko_KR.xml</File>
 			<File>Text/BetterReportScreen_Text.xml</File>
 			<File>Text/BetterReportScreen_Text_de_DE.xml</File>
 			<File>Text/BetterReportScreen_Text_es_ES.xml</File>
@@ -114,6 +116,7 @@
 		<!-- Config files -->
 		<File>Config/BRS_Config.xml</File>
 		<File>Config/BRS_Config_Text.xml</File>
+		<File>Config/BRS_Config_Text_ko_KR.xml</File>
 		<!-- Shared files -->
 		<File>BetterReportScreen_Database.sql</File>
         <File>reportscreen.lua</File>

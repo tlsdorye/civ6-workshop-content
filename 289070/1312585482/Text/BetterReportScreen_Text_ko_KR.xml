@@ -19,6 +19,12 @@
 	<Replace Tag="LOC_HUD_REPORTS_TAB_MINORS" Language="ko_KR"> <!-- LOC_CITY_STATES_CITY_STATES -->
 		<Text>도시 국가</Text>
 	</Replace>
+	<Replace Tag="LOC_HUD_REPORTS_TAB_CITIES" Language="ko_KR">
+		<Text>도시</Text>
+	</Replace>
+	<Replace Tag="LOC_HUD_REPORTS_TAB_CITIES2" Language="ko_KR">
+		<Text>[ICON_Power]도시</Text>
+	</Replace>
 	<!-- Column headers -->
 	<Replace Tag="LOC_BRS_HEADER_BUILDINGNAME" Language="ko_KR">
 		<Text>건물/특수지구</Text>
@@ -169,8 +175,17 @@
     </Replace>
     <Replace Tag="LOC_BRS_HAVING_DISTRICTS" Language="ko_KR"> <!-- LOC_CITY_YIELD_FROM_NUM_DISTRICTS_TOOLTIP -->
 		<!-- {Value: number + #.#;-#.# } from having {1_Num : plural 1?{1} district; other?{1} districts;}. -->
-		<Text>특수지구 소유에서 가 제공됩니다 {1_Num}</Text>
+		<Text>특수지구 {1_Num}개로부터 제공</Text>
     </Replace>
+	<Replace Tag="LOC_BRS_CO2" Language="ko_KR">
+		<Text>CO2</Text>
+	</Replace>
+	<Replace Tag="LOC_BRS_BARRIER" Language="ko_KR">
+		<Text>방벽</Text>
+	</Replace>
+	<Replace Tag="LOC_BRS_BARRIER_MAINTENANCE" Language="ko_KR">
+		<Text>홍수 방벽 유지비</Text>
+	</Replace>
 
 </LocalizedText>
 
