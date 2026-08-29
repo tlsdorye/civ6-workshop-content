@@ -31,11 +31,11 @@ function BBM_FeatureGenerator.Create(args)
 	end
 
 	-- Set feature traits.
-	local iJunglePercent = args.iJunglePercent or 40;
-	local iForestPercent = args.iForestPercent or 18;
-	local iMarshPercent = args.iMarshPercent or 3;
-	local iOasisPercent = args.iOasisPercent or 1;
-	local iReefPercent = args.iReefPercent or 8;
+	local iJunglePercent = args.iJunglePercent or 50;
+	local iForestPercent = args.iForestPercent or 23;
+	local iMarshPercent = args.iMarshPercent or 4;
+	local iOasisPercent = args.iOasisPercent or 2;
+	local iReefPercent = args.iReefPercent or 10;
 	local maxFloodplainSize = MapConfiguration.GetValue("BBMMaxFloodplainsSize") or 10;
 	iJunglePercent = iJunglePercent + (rainfall * 2);
 	iForestPercent = iForestPercent + rainfall;
@@ -210,7 +210,7 @@ function BBM_FeatureGenerator:AddFeaturesFromContinents()
 	end
 
 	-- Place fissures near continent divides
-	local iDesiredFissures = self.iNumLandPlots / 200;
+	local iDesiredFissures = self.iNumLandPlots / 166;
 	if (iDesiredFissures > 0 and #aPossibleFissureIndices > 0) then
 		aShuffledIndices =  GetShuffledCopyOfTable(aPossibleFissureIndices);
 		for i, index in ipairs(aShuffledIndices) do

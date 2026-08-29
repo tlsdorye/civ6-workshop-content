@@ -22,7 +22,7 @@ local tValidResources		= {}
 	end
 
 local iWidth, iHeight		= Map.GetGridSize()
-local iKelpPercent			= 25 + (MapConfiguration.GetValue("rainfall") or 0)
+	local iKelpPercent			= 31 + (MapConfiguration.GetValue("rainfall") or 0)
 local iKelpCount			= 0
 local iKelpablePlots		= 0
 local tKelpablePlots		= {}
