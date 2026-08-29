@@ -42,6 +42,33 @@ VALUES
 			"Toggles visibility of the {LOC_SUK_GLOBAL_RELATIONS_SCREEN_TITLE} Panel"
 		),
 --====================================================================================================================
+--------------------------------------------------------------------------------------------------------------------------
+		(
+			"LOC_SUK_GLOBAL_RELATIONS_SCREEN",
+			"ko_KR",
+			"외교 관계[NEWLINE][NEWLINE]세계 각국의 외교 관계를 확인할 수 있습니다."
+		),
+		(
+			"LOC_SUK_GLOBAL_RELATIONS_SCREEN_TITLE",
+			"ko_KR",
+			"외교 관계"
+		),
+		(
+			"LOC_OPTIONS_HOTKEY_CATEGORY_SUK_HOTKEYS",
+			"ko_KR",
+			"사용자 인터페이스 (Sukritact’s Mods):"
+		),
+		(
+			"LOC_OPTIONS_HOTKEY_SUK_GLOBALRELATIONS",
+			"ko_KR",
+			"{LOC_SUK_GLOBAL_RELATIONS_SCREEN_TITLE} 화면 전환"
+		),
+		(
+			"LOC_OPTIONS_HOTKEY_SUK_GLOBALRELATIONS_HELP",
+			"ko_KR",
+			"{LOC_SUK_GLOBAL_RELATIONS_SCREEN_TITLE} 화면의 가시성 전환"
+		),
+--------------------------------------------------------------------------------------------------------------------------
 --====================================================================================================================
 		(
 			"LOC_SUK_GLOBAL_RELATIONS_SCREEN",
