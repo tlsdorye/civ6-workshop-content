@@ -131,5 +131,42 @@
       <Text>확인</Text>
     </Replace>
 
+    <!-- Settings Panel -->
+    <Replace Tag="LOC_BTS_SETTINGS_PANEL_HEADER" Language="ko_KR">
+      <Text>Better Trade Screen - 설정</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_APPROXIMATE_TRADER_PATH" Language="ko_KR">
+      <Text>상인 경로 근사치 사용</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_APPROXIMATE_TRADER_PATH_TOOLTIP" Language="ko_KR">
+      <Text>실제 상인이 이동하는 경로 대신 직선거리를 사용해 상인 이동 경로를 근사합니다. 도시가 많을 때 교역 패널이 더 빨리 열릴 수 있지만, 특정 상황에서는 교역로 지속 기간(턴 수)이 매우 부정확해질 수 있습니다.</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_SHOW_SORT_PRIORITIES" Language="ko_KR">
+      <Text>정렬 우선순위 표시</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_SHOW_SORT_PRIORITIES_TOOLTIP" Language="ko_KR">
+      <Text>각 버튼에 정렬을 위한 산출량 우선순위를 표시합니다. 식량과 생산력처럼 여러 산출량을 기준으로 정렬할 때 유용합니다.</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_SHOW_ALL_ROUTE_PATHS" Language="ko_KR">
+      <Text>모든 교역로 경로 표시</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SETTING_SHOW_ALL_ROUTE_PATHS_TOOLTIP" Language="ko_KR">
+      <Text>교역로 선택 패널에서 선택한 경로뿐 아니라 모든 교역로 경로를 표시합니다. 비활성화하면 패널이 더 빨리 열릴 수 있습니다.</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SHOW_TRADER_PATH_ON_SELECTION" Language="ko_KR">
+      <Text>선택 시 상인 이동 경로 표시</Text>
+    </Replace>
+
+    <Replace Tag="LOC_BTS_SHOW_TRADER_PATH_ON_SELECTION_TOOLTIP" Language="ko_KR">
+      <Text>활성화하면 상인을 선택할 때 이동 경로와 출발 도시, 목적지 도시를 표시합니다. 내 상인의 경로만 표시됩니다.</Text>
+    </Replace>
+
   </LocalizedText>
 </GameData>
