@@ -25,5 +25,29 @@
     <Row Tag="LOC_GREATWORKSVIEW_PRODUCT_TT"        Language="en_US"> <Text>Show locations with Product slots</Text>    </Row>
     <Row Tag="LOC_CUI_GWV_THEMING_HELPER"           Language="en_US"> <Text>Theming</Text>                              </Row>
     <Row Tag="LOC_CUI_GWV_THEMING_HELPER_TOOLTIP"   Language="en_US"> <Text>Pick three Great Works / Artifacts of the same color and different numbers to complete a theme.</Text>  </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ORDER_BY_TYPE"     Language="ko_KR"> <Text>유형별</Text>                              </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ORDER_BY_TYPE_TT"  Language="ko_KR"> <Text>건물 유형별 정렬로 전환합니다.</Text>  </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ORIG_ORDER"        Language="ko_KR"> <Text>기존 순서</Text>                             </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ORIG_ORDER_TT"     Language="ko_KR"> <Text>도시별 기존 정렬 순서로 전환합니다.</Text>    </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ALLOWY"            Language="ko_KR"> <Text>Y축 허용</Text>                              </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ALLOWY_TT"         Language="ko_KR"> <Text>창이 세로로 확장되는 것을 허용합니다.</Text>    </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_DISALLOWY"         Language="ko_KR"> <Text>Y축 차단</Text>                           </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_DISALLOWY_TT"      Language="ko_KR"> <Text>세로로 확장하지 않습니다.</Text>                </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_ART"               Language="ko_KR"> <Text>예술품</Text>                                  </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_ART_TT"            Language="ko_KR"> <Text>예술품 슬롯이 있는 위치를 표시합니다.</Text>        </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_ARTIFACT"          Language="ko_KR"> <Text>유물</Text>                             </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_ARTIFACT_TT"       Language="ko_KR"> <Text>유물 슬롯이 있는 위치를 표시합니다.</Text>   </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_MUSIC"             Language="ko_KR"> <Text>음악</Text>                                </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_MUSIC_TT"          Language="ko_KR"> <Text>음악 슬롯이 있는 위치를 표시합니다.</Text>      </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_RELIC"             Language="ko_KR"> <Text>성유물</Text>                               </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_RELIC_TT"          Language="ko_KR"> <Text>성유물 슬롯이 있는 위치를 표시합니다.</Text>      </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_WRITING"           Language="ko_KR"> <Text>저서</Text>                              </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_WRITING_TT"        Language="ko_KR"> <Text>저서 슬롯이 있는 위치를 표시합니다.</Text>    </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_HEROIC"            Language="ko_KR"> <Text>영웅 성유물</Text>                               </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_HEROIC_TT"         Language="ko_KR"> <Text>영웅 성유물 슬롯이 있는 위치를 표시합니다.</Text> </Row>
+    <Row Tag="LOC_GREATWORKSVIEW_PRODUCT"           Language="ko_KR"> <Text>제품</Text>                              </Row> 
+    <Row Tag="LOC_GREATWORKSVIEW_PRODUCT_TT"        Language="ko_KR"> <Text>제품 슬롯이 있는 위치를 표시합니다.</Text>    </Row>
+    <Row Tag="LOC_CUI_GWV_THEMING_HELPER"           Language="ko_KR"> <Text>테마 구성</Text>                              </Row>
+    <Row Tag="LOC_CUI_GWV_THEMING_HELPER_TOOLTIP"   Language="ko_KR"> <Text>색상이 같고 숫자가 다른 세 개의 걸작 또는 유물을 선택하면 테마가 완성됩니다.</Text>  </Row>
   </LocalizedText>
 </GameData>
