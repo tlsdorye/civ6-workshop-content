@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+	<EnglishText>
+        <Row Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES">
+            <Text>[ICON_RESOURCE_TOYS] Number of Luxury Resources Owned: ({1_Type} type)</Text>
+        </Row>
+        <Row Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME">
+            <Text>[NEWLINE][NEWLINE]Own Extra Luxury Resources[NEWLINE]</Text>
+        </Row>
+        <Row Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME">
+            <Text>[NEWLINE][NEWLINE]Surplus luxury resources of other players</Text>
+        </Row>
+        <Row Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME">
+            <Text>[NEWLINE][NEWLINE]Team Strategic Resources</Text>
+        </Row>
+        <Row Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER">
+            <Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
+        </Row>
+        <Row Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER">
+            <Text>+{1_Num} [Icon_FoodLarge] Food</Text>
+        </Row>
+        <Row Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER">
+            <Text>{1_Num} [Icon_Citizen] Population</Text>
+        </Row>
+	</EnglishText>
+</GameData>

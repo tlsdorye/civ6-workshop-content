@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Author: Plati
+-->
+<GameInfo>
+	<IconTextureAtlases>
+		<Row Name="ICON_ATLAS_GREAT_PERSON_INDIVIDUAL_JNR_SUSHRUTA" 			IconSize="160" 	IconsPerRow="1" 	IconsPerColumn="1" 	Filename="6T_SCIENTIST.dds" />
+	</IconTextureAtlases>
+	<IconDefinitions>
+		<!-- Great People -->
+		<Row Name="ICON_GREAT_PERSON_INDIVIDUAL_JNR_SUSHRUTA" 									Atlas="ICON_ATLAS_GREAT_PERSON_INDIVIDUAL_JNR_SUSHRUTA" Index="0" />
+	</IconDefinitions>
+</GameInfo>

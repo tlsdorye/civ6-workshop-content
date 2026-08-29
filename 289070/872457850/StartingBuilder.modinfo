@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="129b79ff-afee-4dff-90db-baee14d9564a" version="1">
+  <Properties>
+    <Name>Starting Builder</Name>
+    <Description>This mod makes it so you spawn with a builder in addition to the starting warrior and settler.</Description>
+    <Teaser>Makes you start with a builder.</Teaser>
+    <Authors>NoShotz</Authors>
+    <AffectsSavedGames>1</AffectsSavedGames>
+	<CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  <InGameActions>
+    <UpdateDatabase id="NewAction">
+      <File priority="1">StartingBuilder.xml</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>StartingBuilder.xml</File>
+  </Files>
+</Mod>

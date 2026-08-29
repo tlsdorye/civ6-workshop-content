@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="4ff49711-dec2-4950-a9bb-05f4748b1324" version="1">
+  <Properties>
+    <Name>LOC_MOD_DOOTOON_AI_2025_NAME</Name>
+    <Description>LOC_MOD_DOOTOON_AI_2025_DESCRIPTION</Description>
+    <Authors>Dootoon</Authors>
+    <CompatibleVersions>1.2,2.0</CompatibleVersions>
+  </Properties>
+  
+  <InGameActions>
+  
+        <UpdateDatabase id="Smart_AI">
+	  <Properties>
+        <LoadOrder>100</LoadOrder>
+      </Properties>
+      <File>Core/AI.sql</File>
+	</UpdateDatabase>
+
+  </InGameActions>
+  
+  <Files>
+	<File>Core/AI.sql</File>
+  </Files>
+  
+    <LocalizedText>
+    <Text id="LOC_MOD_DOOTOON_AI_2025_DESCRIPTION">
+      <ko_KR>
+[newline]두툰 AI 2025
+[newline]
+[newline]AI가 개선되는 모드입니다. 2025년 버전 입니다.
+[newline]자세한 패치 내용은 모드를 구독하신 창작마당이나, 검색창에 '두툰모드'를 검색하여 나오는 네이버 블로그를 참고 해주세요.
+      </ko_KR>
+      <en_US>
+[newline] Dootoon's AI 2025
+[newline]
+[newline] This mod improves AI.
+[newline] For detailed patch information, please refer to the workshop where you have subscribed to the mod.
+      </en_US>
+    </Text>
+    <Text id="LOC_MOD_DOOTOON_AI_2025_NAME">
+      <ko_KR>[COLOR_FLOAT_GOLD]두툰AI 2025[ENDCOLOR]</ko_KR>
+      <en_US>[COLOR_FLOAT_GOLD]Dootoon's AI 2025[ENDCOLOR]</en_US>
+    </Text>
+  </LocalizedText>
+  
+</Mod>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod id="3767d1a4-8b43-4f96-9f0f-28f3649ffaa4" version="1">
+  <Properties>
+    <Name>Colorized Era Score</Name>
+    <Teaser>Era Score color-coded in Timeline.</Teaser>
+    <Description>v6 A very small tweak to the History Timeline to show Era Score color-coded: the higher the score, the more they stand out.</Description>
+    <Authors>Plerion</Authors>
+    <SpecialThanks>eudaimonia</SpecialThanks>
+    <AffectsSavedGames>0</AffectsSavedGames>
+    <CompatibleVersions>2.0</CompatibleVersions>
+  </Properties>
+
+  <ActionCriteria>
+    <Criteria id="Expansion1AndBeyond" any="1">
+      <RuleSetInUse>RULESET_EXPANSION_1,RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+    <Criteria id="Expansion2AndBeyond" any="1">
+      <RuleSetInUse>RULESET_EXPANSION_2</RuleSetInUse>
+    </Criteria>
+  </ActionCriteria>
+
+  <InGameActions>
+    <ImportFiles id="CES_Expansion1_Files" criteria="Expansion1AndBeyond">
+      <Properties>
+        <LoadOrder>11</LoadOrder>
+      </Properties>
+      <File>UI/Expansion1/HistoricMoments.lua</File>
+    </ImportFiles>
+    <ImportFiles id="CES_Expansion2_Files" criteria="Expansion2AndBeyond">
+      <Properties>
+        <LoadOrder>12</LoadOrder>
+      </Properties>
+      <File>UI/Expansion2/HistoricMoments.lua</File>
+    </ImportFiles>
+  </InGameActions>
+
+  <Files>
+    <!-- UI - Expansion1 -->
+    <File>UI/Expansion1/HistoricMoments.lua</File>
+    <!-- UI - Expansion2 -->
+    <File>UI/Expansion2/HistoricMoments.lua</File>
+  </Files>
+</Mod>

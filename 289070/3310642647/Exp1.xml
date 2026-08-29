@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- GameData1 -->
+<!-- Author: 02925 -->
+<!-- DateCreated: 9/10/2024 11:40:57 AM -->
+<GameData>
+  <LocalizedText>
+	<!-- Expansion1 -->
+	<Replace Tag="LOC_HISTORY_NEW_MOMENT" Language="ko_KR">
+		<Text>{1_PlayerCiv} 문명이 역사를 만들었습니다</Text>
+	</Replace>
+	<Replace Tag="LOC_MOMENT_FIND_NATURAL_WONDER_FIRST_IN_WORLD_INSTANCE_DESCRIPTION" Language="ko_KR">
+      <Text>{ActingPlayerCivName}의 탐험가들이 주요 문명 중 처음으로 {FeatureType} 경관을 목격했습니다!</Text>
+    </Replace>
+	<Replace Tag="LOC_MOMENT_CITY_TRANSFERRED_DISLOYAL_FOREIGN_CITY_DESCRIPTION" Language="ko_KR">
+      <Text>타 문명의 도시가 우리에게 충성을 맹세하며 우리 제국에 합류하기로 결정했습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_MOMENT_GREAT_PERSON_CREATED_PATRONAGE_FAITH_OVER_HALF_DESCRIPTION" Language="ko_KR">
+      <Text>[ICON_GreatPerson] 위인이 자신의 특별한 재능을 나누기 위해 우리 땅으로 찾아왔습니다. 위인 영입 비용의 절반 이상을 [ICON_Faith] 신앙으로 보탠 덕분입니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_SPIRIT_OF_TUCAPEL_GAINING_CITIES" Language="ko_KR">
+		<Text>라우타로는 충성심을 통한 영토 확보를 인정함</Text>
+	</Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_IRON_CONFEDERACY_MANY_ALLIANCES" Language="ko_KR">
+		<Text>파운드메이커는 당신의 동맹을 만드려는 성향에 좋아함</Text>
+	</Replace>
+	<Replace Tag="LOC_CASUS_BELLI_WAR_OF_RETRIBUTION_DESCRIPTION" Language="ko_KR">
+		<Text>상대국이 최근에 플레이어에 대한 약속을 어겼어야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_AUTOCRACY_NAME" Language="ko_KR">
+		<Text>전제정치 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_CLASSICAL_REPUBLIC_NAME" Language="ko_KR">
+		<Text>고전 공화제 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_MONARCHY_NAME" Language="ko_KR">
+		<Text>군주제 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_THEOCRACY_NAME" Language="ko_KR">
+		<Text>신권 정치 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_MERCHANT_REPUBLIC_NAME" Language="ko_KR">
+		<Text>상인 공화제 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_POLICY_FASCISM_NAME" Language="ko_KR">
+		<Text>파시즘 유산</Text>
+	</Replace>
+	<Replace Tag="LOC_ABILITY_THEOCRACY_LEGACY_RELIGIOUS_BUFF_MODIFIER_DESCRIPTION" Language="ko_KR">
+		<Text>신권 정치 유산에서 +5</Text>
+	</Replace>
+	<Replace Tag="LOC_ABILITY_FASCISM_LEGACY_ATTACK_BUFF_MODIFIER_DESCRIPTION" Language="ko_KR">
+		<Text>파시즘 유산에서 +5</Text>
+	</Replace>
+	<Replace Tag="LOC_ABILITY_FASCISM_ATTACK_BUFF_DESCRIPTION" Language="ko_KR">
+		<Text>파시즘 정부로부터 공격 시 [ICON_Strength] 전투력 +5.</Text>
+	</Replace>
+	<Replace Tag="LOC_ABILITY_ECONOMIC_GOLDEN_AGE_PLUNDER_IMMUNITY_DESCRIPTION" Language="ko_KR">
+		<Text>이 유닛의 [ICON_TradeRoute] 교역로는 적 유닛이 약탈할 수 없습니다. 이 능력은 주화 개혁 황금기로 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY_XP1" Language="ko_KR">
+		<Text>도시의 궁전과 각 정부 청사 건물마다 모든 종류의 생산량 +1을 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_GOVT_INHERENT_BONUS_FASCISM_XP1" Language="ko_KR">
+		<Text>모든 유닛이 공격 시 [ICON_Strength] 전투력 +5를 얻습니다. 전쟁 피로도가 15% 감소합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PROMOTION_SPY_SMEAR_CAMPAIGN_DESCRIPTION" Language="ko_KR">
+		<Text>2레벨이 더 높은 수준으로 추문을 날조합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_UNITCOMMAND_PARADROP_DESCRIPTION" Language="ko_KR">
+		<Text>낙하산 착륙</Text>
+	</Replace>
+	<Replace Tag="LOC_CIVILIZATION_VILNIUS_BONUS_XP1" Language="ko_KR">
+		<Text>가장 높은 활성화 상태인 동맹 레벨이 1 증가할 때마다 극장가 특수지구의 인접 보너스가 +50%씩 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_VILNIUS_DESCRIPTION" Language="ko_KR">
+		<Text>가장 높은 활성화 상태인 동맹 레벨이 1 증가할 때마다 극장가 특수지구의 인접 보너스가 +50%씩 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_SCOTTISH_ENLIGHTENMENT_DESCRIPTION" Language="ko_KR">
+      <Text>행복한 도시는 [ICON_SCIENCE] 과학 +5%, [ICON_PRODUCTION] 생산력 +5%를 추가로 제공합니다. 행복한 도시는 캠퍼스에서 [ICON_GreatScientist] 위대한 과학자 점수 +1, 산업구역에서 [ICON_GreatEngineer] 위대한 기술자 점수 +1을 추가로 생성합니다. 황홀한 도시는 이러한 모든 효과들이 두 배로 제공됩니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_MAPUCHE_TOQUI_DESCRIPTION" Language="ko_KR">
+		<Text>[ICON_Governor] 총독이 정착한 도시에서 [ICON_CULTURE] 문화 +5%, [ICON_Production] 생산력 +5%를 제공하고, 해당 도시에서 훈련된 모든 유닛들에 전투 경험치 +10%를 제공합니다. 이러한 수치는 마푸체가 건설하지 않은 도시에서 3배로 증가합니다. 플레이어의 [ICON_Governor] 총독이 있는 도시에서 9타일 이내에 있는 모든 도시는 턴당 플레이어 문명을 향한 충성심 +4를 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_LAUTARO_ABILITY_DESCRIPTION_ALT" Language="ko_KR">
+		<Text>황금기나 영웅기인 문명 또는 자유 도시를 상대로 전투 시 [ICON_Strength] 전투력 +10을 얻습니다. 적 도시의 영토 내에서 적 유닛을 처치하면 해당 도시가 20의 충성심을 잃습니다. 해당 문명이 황금기 또는 영웅기에 있는 경우 해당 도시는 40의 충성심을 잃습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_ABILITY_TOQUI_COMBAT_BUFF_VS_GOLDEN_AGE_DESCRIPTION" Language="ko_KR">
+		<Text>황금기인 문명 또는 자유 도시를 상대로 [ICON_Strength] 전투력 +10[NEWLINE] </Text>
+	</Replace>
+	<Replace Tag="LOC_UNIT_MAPUCHE_MALON_RAIDER_DESCRIPTION" Language="ko_KR">
+      <Text>마푸체 특유의 르네상스 시대 유닛입니다. 우호적 영토에서 4타일 이내에 있으면 [ICON_Strength] 전투력 +5를 획득합니다. 약탈에 [ICON_Movement] 이동력을 1만 소모합니다. 군마에서 업그레이드할 수 없지만 기병대로 업그레이드할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_HWARANG_DESCRIPTION" Language="ko_KR">
+      <Text>도시에 정착한 [ICON_Governor] 총독은 최초 진급을 포함하여 각 진급 횟수당 도시에 [ICON_Culture] 문화 및 [ICON_Science] 과학 +3%를 제공합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DISTRICT_SEOWON_DESCRIPTION" Language="ko_KR">
+      <Text>한국 특유의 과학 발전을 위한 특수지구로 캠퍼스 특수지구를 대체하며 건설 비용이 더 저렴합니다. [ICON_SCIENCE] 과학 +4를 제공합니다. 인접한 특수지구 타일마다 [ICON_Science] 과학 -1이 적용됩니다. 언덕에 지어야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_MONGOLIAN_ORTOO_DESCRIPTION" Language="ko_KR">
+		<Text>[ICON_TradeRoute] 교역로 연결을 시작하면 목적지에 즉시 [ICON_TradingPost] 교역소가 설립됩니다. 상대 문명의 어떤 도시에든 [ICON_TradingPost] 교역소가 설립되어 있을 경우 [ICON_VisLimited] 외교 시정 레벨이 한 단계 상승합니다. 모든 몽골 유닛은 상대보다 높은 [ICON_VisLimited] 외교 시정 레벨로 얻는 전투력 보너스를 두 배로 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_UNIT_MONGOLIAN_KESHIG_DESCRIPTION" Language="ko_KR">
+		<Text>몽골 특유의 중세 시대 원거리 기병대 유닛입니다. 시민 및 지원 유닛을 호위하여 더 높은 [ICON_Movement] 이동 속도로 움직이도록 할 수 있습니다. 궁수나 기마병에서 업그레이드할 수 없지만 전장포로 업그레이드됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_ORDU_DESCRIPTION" Language="ko_KR">
+      <Text>마구간을 대체하는 몽골 특유의 건물입니다. 이 도시에서 훈련된 경기병과 중기병, 케식에게 [ICON_MOVEMENT] 이동력 +1을 제공하는 능력을 부여합니다. 도시에서 훈련된 모든 부류의 기병 및 공성 유닛이 얻는 전투 경험치가 +25% 증가합니다. 병영이 있는 주둔지 특수지구에는 지을 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_MONGOLIAN_KESHIG_DESCRIPTION" Language="ko_KR">
+		<Text>시민 및 지원 유닛을 호위하여 더 높은 [ICON_Movement] 이동 속도로 움직이도록 할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_LEADER_POUNDMAKER_ABILITY_DESCRIPTION" Language="ko_KR">
+		<Text>모든 동맹 유형이 시야를 공유합니다.[NEWLINE]플레이어의 도시에서 출발하는 [ICON_TradeRoute] 교역로는 목적지의 야영지나 목장 하나당 파운드메이커에게 [ICON_Food] 식량 +1을 제공합니다.[NEWLINE]플레이어 도시로의 [ICON_TradeRoute] 교역로는 목적지의 야영지나 목장 하나당 파운드메이커에게 [ICON_Gold] 금 +1을 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_RADIO_ORANJE_DESCRIPTION" Language="ko_KR">
+		<Text>플레이어가 소유한 도시로 향하는 플레이어의 [ICON_TradeRoute] 교역로는 출발 도시에 턴당 충성심 +2을 제공합니다. 외국 도시로 향하거나 외국 도시에서 오는 [ICON_TradeRoute] 교역로들은 플레이어에게 [ICON_Culture] 문화 +2을 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_IMPROVEMENT_POLDER_DESCRIPTION" Language="ko_KR">
+		<Text>네덜란드 특유의 간척지를 지을 수 있는 건설자의 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_FOOD] 식량+1, [ICON_Production] 생산력 +1, [ICON_Housing] 주거공간 +0.5를 제공합니다. 다른 간척지 시설에 인접해 있으면 [ICON_FOOD] 식량 +1을 추가 제공합니다. 기술 발전표와 사회 제도 진보에 따라 [ICON_PRODUCTION] 생산력과 [ICON_GOLD] 금, [ICON_FOOD] 식량이 추가됩니다. 3개 이상의 통과 가능한 지상 타일에 인접한 해안이나 호수 타일에 배치해야 합니다. 타일의 [ICON_Movement] 이동 비용이 3으로 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_UNIT_DE_ZEVEN_PROVINCIEN_DESCRIPTION" Language="ko_KR">
+      <Text>프리깃을 대체하는 네덜란드 특유의 르네상스 시대 유닛입니다. 프리깃보다 강력합니다. 방어력을 갖춘 특수지구를 공격 시 [ICON_Strength] 전투력 +7을 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_DUTCH_ZEVEN_PROVINCIEN_DESCRIPTION" Language="ko_KR">
+      <Text>방어 가능한 특수지구 공격 시 [ICON_Strength] 전투력 +7.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_AMABUTHO_DESCRIPTION" Language="ko_KR">
+		<Text>보다 이른 시기에 군단(용병 사회 제도)과 군대(민족주의 사회 제도)를 구성할 수 있습니다. 군단 및 군대에 추가로 [ICON_STRENGTH] 기본 전투력 +5를 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_ZULU_ISIBONGO_DESCRIPTION" Language="ko_KR">
+		<Text>도시에 주둔군 유닛이 있으면 턴당 충성심 +3을 얻으며, 주둔군이 군단 또는 군대일 경우 턴당 충성심 +5를 얻습니다. 유닛으로 도시를 정복하면, 해당 유닛은 군단 또는 군대로 업그레이드됩니다(단, 적합한 사회 제도가 잠금 해제되어 있을 경우).</Text>
+	</Replace>
+	<Replace Tag="LOC_UNIT_ZULU_IMPI_DESCRIPTION" Language="ko_KR">
+		<Text>줄루 특유의 중세 시대 유닛으로 파이크병을 대체합니다. 측면 협동 공격 보너스가 +100% 증가하고 생산 및 유지 비용이 낮습니다. 경험치를 +25% 더 빨리 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_IKANDA_DESCRIPTION" Language="ko_KR">
+		<Text>주둔지를 대체하는 줄루 특유의 특수지구입니다. 건설 비용이 더 저렴하고 [ICON_Housing] 주거공간 +1을 제공합니다. 사회 제도나 기술 전제 조건이 충족되면 바로 군단 및 군대를 생성할 수 있습니다. 이칸다의 건물들은 [ICON_GOLD] 금 +2, [ICON_SCIENCE] 과학 +1을 획득합니다. 군단 및 군대 생산이 +25% 더 빠릅니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_IMPROVEMENT_MEKEWAP_DESCRIPTION" Language="ko_KR">
+      <Text>크리 특유의 메케와프를 지을 수 있는 건설자 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_PRODUCTION] 생산력 +1 및 [ICON_Housing] 주거공간 +1을 제공합니다. 사치 자원이 인접해 있으면 [ICON_GOLD] 금 +1을 제공합니다. 인접 보너스 자원 2개마다 [ICON_FOOD] 식량 +1을 제공합니다. 공공 행정 발견 시 [ICON_HOUSING] 주거공간 +1이 추가됩니다. 기술 발전표와 사회 제도 진보에 따라 [ICON_PRODUCTION] 생산력과 [ICON_GOLD] 금, [ICON_FOOD] 식량이 추가됩니다. 보너스 자원이나 사치 자원 옆에 배치해야 합니다. 다른 메케와프 옆에 지을 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_UNIT_CREE_OKIHTCITAW_DESCRIPTION" Language="ko_KR">
+      <Text>크리 특유의 고대 시대 유닛으로 정찰병을 대체합니다. 강력한 정찰 유닛이며 생산 비용이 더 비쌉니다. 1개의 무료 진급을 갖추고 시작합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_GENGHIS_KHAN_CAVALRY_CAPTURE_CAVALRY_DESCRIPTION" Language="ko_KR">
+		<Text>처치한 기병 유닛 포획 능력 (징기스칸)</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_RELIGION_CITY_STATES_DESCRIPTION" Language="ko_KR">
+      <Text>전투에서 승리를 거두면 물리친 유닛 전투력의 50%에 준하는 [ICON_FAITH] 신앙이 제공됩니다(일반 속도 기준). 문명의 대중 종교와 같은 종교를 믿는 도시 국가로 [ICON_ENVOY] 사절을 보내면 두 명의 [ICON_ENVOY] 사절로 계산됩니다(대중 종교가 있어야 합니다). </Text>
+    </Replace>
+	<Replace Tag="LOC_UNIT_GEORGIAN_KHEVSURETI_DESCRIPTION" Language="ko_KR">
+      <Text>중갑병을 대체하는 조지아 특유의 중세 시대 유닛입니다. [ICON_Strength] 전투력이 더 높습니다. 언덕 지형에서 전투 시 [ICON_Strength] 전투력 +7을 획득합니다. 언덕 지형에서 [ICON_Movement] 이동력 페널티가 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_BUILDING_TSIKHE_DESCRIPTION_XP2" Language="ko_KR">
+      <Text>르네상스 성벽을 대체하는 조지아 특유의 건물입니다. 르네상스 성벽보다 [ICON_Production] 생산 비용이 낮으며, 외곽 방어력이 더 높습니다. 보존 사회 제도로 발전 후 [ICON_TOURISM] 관광 +3이 제공됩니다. [ICON_Faith] 신앙 +4를 제공합니다. 황금기 중에는 [ICON_TOURISM] 관광 및 [ICON_FAITH] 신앙이 +100% 증가합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_BUILDING_GOV_TALL_DESCRIPTION" Language="ko_KR">
+		<Text>[ICON_Governor] 총독이 있는 도시에 [ICON_Amenities] 쾌적도 +2 및 [ICON_Housing] 주거공간 +4을 제공합니다.[NEWLINE][ICON_Governor] 총독이 없는 도시는 충성심 -2가 적용됩니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_WIDE_DESCRIPTION" Language="ko_KR">
+		<Text>이 도시에서 개척자 생산에 대한 [ICON_Production] 생산력이 50% 증가합니다.[NEWLINE]새로운 도시에 무료 건설자를 제공합니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_CONQUEST_DESCRIPTION" Language="ko_KR">
+		<Text>적 도시를 점령하면 5턴 동안 모든 도시에 [ICON_Production] 생산력 보너스 20%가 부여됩니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_SPIES_DESCRIPTION" Language="ko_KR">
+		<Text>스파이 및 스파이 최대치 +1을 제공합니다.[NEWLINE]모든 스파이 작전의 성공 확률이 증가합니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_FAITH_DESCRIPTION" Language="ko_KR">
+		<Text>[ICON_Faith] 신앙으로 지상 유닛을 구입할 수 있는 능력을 부여합니다.[NEWLINE]시설 및 특수지구 약탈 시 [ICON_Faith] 신앙 보너스를 제공합니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_MILITARY_DESCRIPTION" Language="ko_KR">
+		<Text>모든 유닛은 적 유닛 제거 시, 최대 20의 체력을 회복합니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_CULTURE_DESCRIPTION" Language="ko_KR">
+		<Text>모든 유형이 가능한 걸작 슬롯 4개를 제공합니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_SCIENCE_DESCRIPTION" Language="ko_KR">
+		<Text>건설자가 모든 건설 횟수를 사용하여 특수지구 프로젝트에 [ICON_Production] 생산력 보너스를 제공할 수 있는 능력을 획득합니다. 턴당 도시마다 1회씩 사용할 수 있습니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GOV_CITYSTATES_DESCRIPTION" Language="ko_KR">
+		<Text>도시 국가 징병에 소모되는 [ICON_Gold] 금이 절반으로 감소합니다.[NEWLINE]플레이어가 종주국인 경우 도시 국가의 유닛(징병된 유닛 포함)이 [ICON_Strength] 전투력 +4를 얻습니다.[NEWLINE]보상으로 [Icon_Governor] 총독 타이틀 +1을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_AQUATICS_CENTER_DESCRIPTION" Language="ko_KR">
+		<Text>9타일 이내의 각 도심부가 [ICON_Amenities] 쾌적도 보너스를 받습니다. 이 보너스는 한 도시에 1회만 적용되며, 도심부 9타일 이내에 이 건물 여러 개가 건설되어도 추가 보너스를 제공하지 않습니다. 해안이나 호수 타일 혹은 이와 인접한 타일에 지어진 이 도시의 각 불가사의에 [ICON_Tourism] 관광 +2를 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_GREAT_LIBRARY_DESCRIPTION" Language="ko_KR">
+		<Text>모든 고대 및 고전 시대 기술에 [ICON_TechBoosted] 상승이 부여됩니다. 다른 플레이어가 [ICON_GreatScientist] 위대한 과학자를 영입하면 무작위 [ICON_TechBoosted] 기술 상승이 제공됩니다. 도서관이 있는 캠퍼스 특수지구 옆 평지에 지어야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_KILWA_KISIWANI_DESCRIPTION" Language="ko_KR">
+		<Text>건설하면 [ICON_ENVOY] 사절 +3을 획득합니다. 도시 국가의 종주국인 경우, 이 도시는 해당 도시 국가의 보너스 유형에 해당하는 산출이 +15% 증가합니다. 같은 유형의 도시 국가 2개 이상의 종주국일 경우, 모든 도시에 해당 유형의 산출량이 +15% 증가합니다. 해안가에 인접한 평지 타일에 건설해야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_CITY_GET_UNIT_PRODUCTION_MODIFIER" Language="ko_KR">
+		<Text>유닛 생산 시 {Value : number +#.#;-#.#}%</Text>
+	</Replace>
+	<Replace Tag="LOC_CITY_GET_BUILDING_PRODUCTION_MODIFIER" Language="ko_KR">
+		<Text>건물, 특수지구 및 불가사의 생산 시 {Value : number +#.#;-#.#}%</Text>
+	</Replace>
+	<Replace Tag="LOC_CITY_GET_BUILDING_NON_WONDER_PRODUCTION_MODIFIER" Language="ko_KR">
+		<Text>건물 생산 시 {Value : number +#.#;-#.#}%</Text>
+	</Replace>
+	<Replace Tag="LOC_GOVERNOR_ACTION_AVAILABLE" Language="ko_KR">
+		<Text>[ICON_Governor] 총독을 진급하거나 임명할 수 있습니다.</Text>
+	</Replace>
+  </LocalizedText>
+</GameData>

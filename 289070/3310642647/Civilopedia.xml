@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- GameData1 -->
+<!-- Author: 02925 -->
+<!-- DateCreated: 9/10/2024 11:43:17 AM -->
+<GameData>
+  <LocalizedText>
+	<!-- Civilopedia -->
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_12_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>현재의 [ICON_Citizen] 인구가 도시의 [ICON_Housing] 주거공간 수보다 2명 이상 적으면 모든 잉여 [ICON_Food] 식량은 인구 증가에 기여합니다. 도시의 [ICON_Citizen] 인구가 [ICON_Housing] 주거공간 수보다 1명만 적으면 성장 속도가 50%로 감소합니다. [ICON_Citizen] 인구가 [ICON_Housing] 주거공간 수치에 도달하면 정상 속도의 25%로만 성장합니다. 도시는 이 속도로 [ICON_Housing] 주거공간 수보다 5명 많은 [ICON_Citizen] 시민까지 성장할 수 있으며 이후에는 성장이 완전히 멈춥니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_13_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>굶주림을 피하려면 도시는 매 턴 [ICON_Citizen] 시민('[ICON_Citizen] 인구'와 같은 말) 1명당 [ICON_Food] 식량 2가 필요합니다. 도시는 [ICON_Citizen] 시민을 도시 주변의 토지에서 '작업'하도록 배치하여 [ICON_Food] 식량과 기타 산출물을 획득합니다. 이때 시민은 도시로부터 3칸 내에 있으면서 문명의 국경 내에 있는 타일에만 배치할 수 있습니다. 단, 다른 도시의 시민이 이미 일하고 있는 타일에는 배치할 수 없습니다. 자연경관이 위치한 타일에서는 작업을 할 수 없습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_13_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>기본 세팅으로 놔두면 도시는 최대한 많은 수의 [ICON_Citizen] 시민을 [ICON_Food] 식량 필요량을 채우기 위해 배치합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_15_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>도심부 옆에 송수로 타일을 추가하여 도시의 담수 상태를 업그레이드할 수 있습니다. 송수로는 강, 호수나 산과 인접해야 하며 도심부와도 역시 인접해야 타일에만 배치할 수 있습니다. 송수로 특수지구를 완성하면 도시의 물에 의한 [ICON_Housing] 주거공간이 2만큼 또는 최대 6까지(둘 중 큰 값) 증가합니다. 따라서 강, 호수 또는 오아시스와 인접한 경우에는 7이 되며, 나머지 경우에는 6이 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_10_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>숲 또는 열대우림과 같은 지형이 있다면 해당 지형 특성을 제거할 수 있는 기술을 보유해야 해당 지형 위에 특수지구를 배치할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_9" Language="ko_KR">
+		<Text>인접한 각 자연경관, 시립 공원, 스핑크스, 아이스하키 링크에서 +2</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_10" Language="ko_KR">
+		<Text>인접한 각 산, 숲, 해안, 호수 또는 오아시스에서 +1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_11" Language="ko_KR">
+		<Text>인접한 각 성지, 극장가, 유흥단지, 워터 파크, 보존, 운하, 댐 특수지구 또는 불가사의에서 +1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_12" Language="ko_KR">
+		<Text>인접한 각 샤토, 파에리다에자, 골프 코스, 암굴 교회, 나스카 라인에서 +1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_13" Language="ko_KR">
+		<Text>강이 지나는 타일인 경우 +1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_14" Language="ko_KR">
+		<Text>인접한 각 열대우림, 습지 또는 범람원에서 -1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_15" Language="ko_KR">
+		<Text>인접한 각 산업구역, 주둔지, 비행장 또는 우주 공항에서 -1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_16" Language="ko_KR">
+		<Text>인접한 각 야만인 전초기지, 광산, 채석장, 유정, 해양 유정 굴착 장치 및 활주로에서 -1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_17" Language="ko_KR">
+		<Text>인접한 각 약탈당한 타일에서 -1</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_11_CHAPTER_CONTENT_PARA_18" Language="ko_KR">
+		<Text>자연경관 타일인 경우 5, 산에 위치한 타일인 경우 4 (자연경관, 산 타일은 인접 타일의 매력도 영향을 받지 않음)[NEWLINE][NEWLINE]물 타일은 매력도 수치를 가지지 않음</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_6_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>각 불가사의는 유일무이합니다. 다수의 문명이 같은 불가사의 건설을 시도할 수는 있지만, 가장 먼저 해당 불가사의를 완료하는 문명만이 혜택을 받을 수 있습니다. 불가사의 건설에 실패한 문명은 [ICON_Production] 생산력 일부를 환급받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_8_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시는 주변 토지를 기반으로 번창합니다. [ICON_Citizen] 시민은 토지에서 '작업'하고 타일에서 나오는 [ICON_Food] 식량, [ICON_Gold] 금, [ICON_Production] 생산력, [ICON_Science] 과학 및 다양한 여러 자원을 수확합니다. [ICON_Citizen] 시민은 도시에서 국경 내에 속하는 3타일 이내 거리에서 작업할 수 있습니다. 도시는 성장하면서 주변 토지에 [ICON_Citizen] 시민을 자동으로 배치하여 [ICON_Food] 식량, [ICON_Production] 생산력 및 [ICON_Gold] 금을 균형 있게 생산하도록 합니다. 특정 도시를 [ICON_Gold] 금 또는 [ICON_Production] 생산력에 치중하게 하고 싶다면 도시의 [ICON_Citizen] 시민이 다른 타일에서 작업하도록 명령할 수도 있습니다. 도시 선택 창에서 [ICON_Citizen] 시민 관리 아이콘을 눌러 시민이 작업할 특정 타일을 선택하십시오. </Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_16_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>만족도는 한 도시에 거주하는 시민의 만족을 나타내며 도시의 [ICON_Citizen] 인구가 요구하는 만큼의 [ICON_Amenities] 쾌적도를 보유했는지로 측정됩니다. 1명의 [ICON_Citizen] 인구에서부터 [ICON_Amenities] 쾌적도 1이 요구되며 이후 [ICON_Citizen] 인구 2명이 늘 때마다 [ICON_Amenities] 쾌적도 1이 요구됩니다.[NEWLINE][NEWLINE]만족함 (쾌적도 초과치 +0~2) : 아무런 보정치가 적용되지 않습니다.[NEWLINE][NEWLINE]행복함 (쾌적도 초과치 +3~4) : 인구 성장률 +10%, 식량 제외한 모든 생산량 +10% 효과가 부여됩니다.[NEWLINE][NEWLINE]황홀함 (쾌적도 초과치 +5 이상) : 인구 성장률 +20%, 식량 제외한 모든 생산량 +20% 효과가 부여됩니다.[NEWLINE][NEWLINE]마찬가지로 [ICON_Amenities] 쾌적도가 너무 낮으면 [ICON_Citizen] 시민들이 불만족을 느끼고 성장률 및 생산률에 마이너스 보정치가 적용됩니다.[NEWLINE][NEWLINE]불만족함 (쾌적도 -1~2) : 인구 성장률 -15%, 식량 제외한 모든 생산량 -10%[NEWLINE][NEWLINE]불행함 (쾌적도 -3~4) : 인구 성장률 -30%, 식량 제외한 모든 생산량 -20%[NEWLINE][NEWLINE]불안정함 (쾌적도 -5~6) : 인구 성장 불가, 식량 제외한 모든 생산량 -30%[NEWLINE][NEWLINE]폭동 (쾌적도 -7 이상) : 인구 성장 불가, 식량 제외한 모든 생산량 -40%[NEWLINE][NEWLINE]사회불안 이상 수준에서는 성장이 중단되고 도시에 반란군 부대가 출현할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_17_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Amenities] 쾌적도는 다양한 방식으로 획득할 수 있습니다. 각 사치 자원 유형은 자원이 가장 절실한 제국 4곳의 도시에 최대 4의 [ICON_Amenities] 쾌적도(도시 1곳당 1의 쾌적도)를 기여합니다. 사치 자원만 개발된다면(예: 향신료 타일 위에 건설한 재배지 시설) 할당이 자동으로 이루어집니다. 유흥단지 특수지구에 건설된 원형 경기장은 해당 도시에 [ICON_Amenities] 쾌적도를 제공합니다. 동물원과 경기장 역시 [ICON_Amenities] 쾌적도를 제공하지만, 이들은 광범위한 구역에 제공합니다. 일부 불가사의 또한 [ICON_Amenities] 쾌적도를 제공합니다. 더 나아가 [ICON_Amenities] 쾌적도를 제공하는 일부 종교 교리와 정책도 존재합니다. 특정 [ICON_GreatPerson] 위인도 [ICON_Amenities] 쾌적도를 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_9_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>전문가는 일반 타일이 아닌 특수지구 타일에서 작업하도록 하는 또다른 [ICON_Citizen] 시민 배치 방법입니다. 일반적으로 전문가는 일반 타일에서 찾기 힘든 산출량을 얻을 수 있는 좋은 방법이지만 전문가를 장기간에 걸쳐 지원하기 위해서는 도시의 안정적인 [ICON_Food] 식량 기반이 필요합니다. 전문가는 후반부 게임에서 도시가 성장하고 작업 가능한 일반 타일 수보다 [ICON_Citizen] 인구 수가 초과될 경우에 특히 유용합니다. 각기 다른 효과를 가진 여러 유형의 전문가가 존재합니다. [ICON_Citizen] 일반 시민을 제외한 모든 전문가 유형은 도시에 배치 가능한 수가 제한됩니다. 이러한 한도는 전문가 유형과 관련된 특수지구의 건물 수에 따라 결정됩니다. 건물 페이지에서 특수지구의 추가적인 [ICON_Citizen] 시민 생산량에 합산되는지 확인하십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_2_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>사치 자원은 [ICON_Amenities] 쾌적도를 제공하고 타일의 생산량에 약간의 보너스를 부여하여 문명의 만족도를 높여줍니다. 특정 사치 자원 종류는 한 원천에서만 [ICON_Amenities] 쾌적도를 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_7_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>매력도: 각 타일의 매력 수준을 표시합니다.[NEWLINE][NEWLINE]대륙: 각 대륙의 지리적 범위를 표시합니다.[NEWLINE][NEWLINE]특수지구 배치: 불가사의와 특수지구를 배치할 수 있는 위치를 표시하며, 특수지구가 얻는 인접 보너스 역시 표시합니다. 이 렌즈는 특수지구나 불가사의 건설 시에만 나타납니다.[NEWLINE][NEWLINE]정부: 지도 전역에 정부 분포를 표시합니다.[NEWLINE][NEWLINE]정치: 각 타일의 소유자를 표시합니다.[NEWLINE][NEWLINE]종교: 지도 전역에 대중 종교와 종교 신자 분포를 표시합니다. 이는 종교 유닛을 선택할 때마다 나타납니다.[NEWLINE][NEWLINE]개척자: 각 타일의 충성심 페널티 외에 권장 도시 부지 및 수자원 가용성을 표시합니다.[NEWLINE][NEWLINE]관광: 타일이 끌어들이는 [ICON_Tourism] 관광객 수를 표시합니다.[NEWLINE][NEWLINE]제국: 도시 경계와 인접 보너스를 제공하는 특수지구 위치를 표시합니다.[NEWLINE][NEWLINE]전력. 지역의 전력 범위와 함께 도시의 동력원을 표시합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>전쟁을 선포할 수 있는 여러 방법이 있습니다. 첫 번째 방법은 군사 유닛을 다른 문명의 유닛으로 이동시키는 것입니다. 그러면 전쟁 개시를 원하는지 묻는 팝업 메시지가 표시됩니다. 아니면 외교 창에서 전쟁을 선포할 수도 있습니다. 창 안에서는 항상 기습적으로 전쟁을 선포할 수 있는 옵션이 있지만, 동맹국을 상대로는 전쟁을 선포할 수 없습니다. 기습적으로 전쟁을 선포하면 문명에 상당한 수준의 [ICON_STAT_GRIEVANCE] 적대감 페널티가 적용됩니다. 이러한 페널티를 일정 수준 줄이고 싶다면 먼저 상대 문명을 공개 비난하십시오. 그러면 곧 공식으로 전쟁을 선포할 수 있는 옵션이 외교 창에 표시됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_2_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>또한, 군사 비상, 도시 국가 비상, 핵 비상 및 배신 비상과 같은 비상에 참여할 경우, 비상의 대상을 상대로 전쟁을 선포하게 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>지속해서 전쟁을 일으키는 국가는 생산성과 국민의 만족도가 감소하며 다른 문명과의 전투마다 전쟁 피로도가 증가합니다. 이러한 피로도는 외국 영토에서 전투가 발생하거나 아군 유닛이 사망하거나 다른 문명에서 정당하지 않다고 판단하는 전쟁에 참여할 경우 더욱 악화됩니다. 아군 유닛이 핵무기로 사망할 경우도 더욱 악화하지만, 전쟁 피로도 증가의 가장 큰 요인은 플레이어가 직접 핵무기를 사용한 경우입니다. 플레이어가 축적하는 모든 전쟁 피로도는 시대에 따라 증가하며 개전 이유 없이 전쟁을 선포한 경우에도 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>모든 유닛의 체력은 100이며, 유닛이 피해를 입을 때마다 체력이 감소합니다. 또한 체력이 감소하면 일정 비율로 [ICON_Strength] 전투력도 감소합니다. 체력을 모두 잃은 유닛은 파괴됩니다. 유닛이 어떤 행동도 수행하지 않고 턴을 넘기면 체력이 회복되며, 턴당 체력 회복량은 다음과 같습니다: 문명 내 도심부나 특수지구 내에서 20, 우호적 영토 내에서 15, 중립 지역에서 10, 라이벌 영토 내에서 5. 단, 해군 및 승선 유닛은 우호적 영토 내에서만 회복이 가능합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_5" Language="ko_KR">
+      <Text>[ICON_Bombard] 포격 전투력은 유닛이 특수지구에 대항하는 공격력입니다. [ICON_Bombard] 포격 전투력을 지닌 유닛 또한 유닛을 공격할 수 있지만, 효과는 감소합니다. 지상 유닛은 [ICON_Bombard] 포격 및 [ICON_Ranged] 원거리 전투력을 동시에 가질 수 없습니다. 하지만 해상 유닛은 기본적으로 [ICON_Bombard] 포격 및 [ICON_Ranged] 원거리 유닛 둘 다로 기능할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_6" Language="ko_KR">
+		<Text>유닛의 [ICON_Range] 사정거리에 따라 유닛이 원거리 공격을 할 수 있는 거리가 결정됩니다. [ICON_Range] 사정거리가 '2'라면 바로 인접한 타일에 있거나 1타일 떨어져 있는 목표물을 공격할 수 있습니다. 만약에 [ICON_Range] 사정거리가 '1'이라면 목표물이 공격 유닛에 인접해 있어야 합니다. 단, 원거리 공격을 위해서는 시야가 확보되어야 합니다. 일반적으로 원거리 유닛과 대상 사이에는 산이나 언덕과 같은 장애물이 없어야 합니다. 언덕 또는 공중에 위치한 유닛은 막힌 지형 너머까지 볼 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_5_CHAPTER_CONTENT_PARA_7" Language="ko_KR">
+		<Text>일부 유닛에는 [ICON_AntiAir_Large] 대공 전투 수치가 있습니다. 이러한 유닛은 대공 범위 내의 공중 공격을 자동으로 방어합니다. [ICON_AntiAir_Large] 대공 전투력은 공격하는 전투기와의 전투를 평가하는 데 사용됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_6_CHAPTER_CONTENT_TITLE" Language="ko_KR">
+		<Text>유닛 병종에 따른 특성</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_6_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>유닛들은 병종에 따라 다른 특성을 가지고 있으며, 특정 상황에서 보너스나 페널티를 받을 수 있습니다. 또한 병종들은 다른 진급 체계를 가지고 있어 진급 후 병종에 따라 더욱 다양하고 강력한 능력들을 사용할 수 있습니다.[NEWLINE][NEWLINE]근접 유닛은 대기병 유닛과 전투 시 [ICON_Strength] 전투력 보너스 +5를 받습니다.[NEWLINE][NEWLINE]대기병 유닛은 경기병, 중기병, 궁기병 유닛과 전투 시 [ICON_Strength] 전투력 보너스 +10을 받습니다.[NEWLINE][NEWLINE][ICON_Ranged] 원거리 유닛은 특수지구나 해상 유닛을 공격 시 [ICON_Ranged] 원거리 전투력 페널티 -17을 받습니다.[NEWLINE][NEWLINE][ICON_Bombard] 공성 유닛은 지상 유닛을 공격 시 [ICON_Bombard] 포격 전투력 페널티 -17을 받습니다.[NEWLINE][NEWLINE]경기병, 중기병 유닛은 적의 통제 구역을 무시할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_7_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>무력과 함께 통합 작전군, 지도력과 지형의 직관적인 활용을 겸비하면 적 군대의 크기와 적 무기의 수준과 관계없이 그들을 파괴할 힘이 있습니다. 병력을 언덕, 열대우림, 숲, 산호초 타일에 배치하면 방어할 때 [ICON_Strength] 전투력 보너스 +3을 받으며, 강을 사이에 두고 적의 공격을 방어할 때는 [ICON_Strength] 전투력 보너스 +5를 받을 수 있습니다. 지형을 유리하게 활용하면 뚜렷한 방어 혜택을 얻을 수 있습니다. 적군이 지형을 통과하여 접근하는 동안 지켜보면 그들의 전투 작전 또는 습격 목표를 가늠하는 데 도움이 될 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_7_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>지형은 물론 플레이어에게 해가 될 수도 있습니다. 범람원이나 습지는 방어 시 [ICON_Strength] 전투력 -2의 부정적인 영향을 주므로 해당 지역에서는 전투를 피해야 합니다. 방어할 수 없는 지형에 있으면서 적을 공격하여 무찌를 수도 없는 경우, 요새를 짓거나 요새화를 하는 것도 적을 몰아내는 데 도움이 될 수 있습니다. 적의 측면을 공격하는 것을 잊지 마십시오. 적은 측면 협동 공격에 가장 약하기 때문에 플레이어에게 유리하게 작용할 수 있습니다! 균형 잡힌 군 병력을 적절한 지형에 배치하면서 위대한 장군을 사용한다면 승리는 보장됩니다!</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_7_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>요새화 보너스: 방어에 치중해야 하는 상황일 경우, 요새화를 통해 방어 시 [ICON_Strength]전투력 보너스를 얻을 수 있습니다. 요새화는 2턴에 걸쳐 진행되며 요새화 중에 움직이거나 공격하는 등 다른 행동을 하면 요새화 상태가 해제됩니다. 유닛은 요새화를 한 턴 하면 방어 시 [ICON_Strength] 전투력 보너스 +3, 두 턴 이상부터는 +6을 받습니다. 요새를 지으면 자동으로 2턴간 요새화한 것과 같은 효과를 얻을 수 있습니다.[NEWLINE][NEWLINE]측면 협동 공격 및 지원 보너스: 전장에서 승리를 보장하기 위해서는 적군을 전략적으로 상대하는 것은 물론, 전장의 유닛이 다른 유닛으로부터 지원받는 것도 중요합니다. 문명 VI에서는 이 부분을 측면 협동 공격 및 지원 보너스로 표현했습니다. 플레이어가 군사 전통 사회 제도를 완성하면 해당 문명의 병력은 이러한 보너스 혜택을 받기에 충분히 발전한 것으로 간주됩니다.[NEWLINE][NEWLINE]측면 협동 공격: 적 근접 유닛을 공격할 때 해당 유닛이 인접한 2개 이상의 우호적 근접 유닛으로 포위되어 있으면 측면이 노출된 것으로 간주되며, 공격 근접 유닛은 추가 측면 협동 공격 근접 유닛마다 전투력 보너스 +2를 받습니다.[NEWLINE][NEWLINE]지원: 적의 근접 공격을 방어하는 경우 방어 유닛은 인접한 우호 유닛마다 전투력 보너스 +2를 받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_8_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>부족 마을을 발견했거나 전투에서 생존한 유닛은 '경험치'(XP)를 획득합니다. 유닛이 특정 경험치에 도달하면 '레벨 업'과 동시에 진급할 수 있습니다. 진급한 유닛은 특정 방식으로 향상됩니다. 진급한 턴에는 이동이나 공격 등 추가 행동을 할 수 없으며, 진급을 선택할 때 유닛의 체력이 50 회복됩니다. 진급이 선택될 때까지 유닛은 더 이상 경험치를 획득할 수 없습니다.[NEWLINE][NEWLINE]유닛이 경험치 15를 획득하면 첫 레벨 업을 할 수 있지만 레벨이 올라갈 수록 필요한 경험치가 많아지며, 1진급을 획득한 후에는 야만인이나 자유 도시 유닛과의 전투에서 얻는 경험치가 1로 고정됩니다.[NEWLINE][NEWLINE]정찰 계열 유닛은 다른 유닛과는 다르게 전투뿐 아니라 자연 경관을 발견할 때(XP 10), 부족 마을과 접촉할 때(XP 5)에도 경험치를 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_9_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>도시의 전투력은 플레이어 문명이 생산한 가장 강한 근접 유닛의 [ICON_Strength] 전투력에서 10을 뺀 수치나, 주둔 중인 군사 유닛의 [ICON_Strength] 전투력을 기반으로 합니다.[NEWLINE][NEWLINE]성벽은 도시나 주둔지 특수지구에 보호물을 추가하여 점령하기 어렵게 합니다. 이 보호물은 갑옷과 같아, 도시를 공격으로부터 보호합니다. 성벽의 단계가 하나씩 올라갈 때마다 도시 전투력은 3씩 증가합니다. 근접 유닛은 성벽에 일반적인 피해량의 15%만 가할 수 있으며, 원거리 유닛은 피해량의 50%만 가할 수 있습니다. 폭격 유닛만이 성벽에 일반적인 피해량의 100%를 가할 수 있으므로 요새화된 도시의 점령을 위해서는 이 유닛이 필수적입니다. 성벽이 손상되면 효과가 감소하며 공격할 때마다 특수지구의 체력이 피해를 입기 시작합니다. 성벽 체력을 회복하려면 도시의 생산 대기열에 있는 특수지구 건물 수리와 같은 프로젝트를 수행해야 하는데, 이는 해당 특수지구가 3턴 간 피해를 입지 않은 경우 선택 가능합니다. 도시에 성벽이 건설되면 '도시 원거리 전투력' 수치를 사용하여 적 유닛에 원거리 공격을 가할 수 있습니다.[NEWLINE][NEWLINE]도시의 원거리 전투력은 플레이어 문명이 생산한 가장 강한 원거리 유닛의 [ICON_Ranged] 원거리 전투력을 기반으로 합니다.[NEWLINE][NEWLINE]도시는 약탈당하지 않은 각 전문 특수지구마다 도시 전투력에 +2씩 추가 보너스를 받기에 대도시는 그만큼 점령하기 어려워집니다. 또한, 지형 및 다른 몇 가지 보정치가 도시 전투력을 증가시킬 수 있습니다. 예를 들어 도시가 언덕에 있다면 지형 보너스로 전투력 +3을 획득하며, 도시가 [ICON_Capital] 수도일 경우 역시 +3의 보너스를 받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_9_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>도시는 또한 공격하는 유닛에게 포위될 수 있습니다. 도심부와 주둔지와 같은 다른 방어 가능한 특수지구는 주위 6개 타일 모두 적 유닛이 점령했거나, 적의 통제 지역이거나, 자연 경관 또는 산이어서 이동할 수 없는 경우 포위된 것으로 간주합니다. 특수지구는 일반적으로 턴당 자동으로 체력을 회복하지만, 이런 상황에서는 체력이 회복되지 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_10_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시를 정복할 때는 근접 공격이 가능한 유닛으로 도시를 점령해야 합니다. 유닛이 적 도시에 진입한 후에는 두 가지 선택을 내릴 수 있습니다. 즉, 도시를 파괴([ICON_Capital] 수도가 아닌 경우)하거나 합병하여 제국에 편입시킬 수 있습니다. 해당 도시가 만약 다른 문명이나 도시 국가의 도시였다면 원래 소유자에게 반환할 수도 있습니다.[NEWLINE][NEWLINE]도시를 점령하면 도시의 일부 [ICON_Citizen] 인구가 감소하며, 도시에서 생산하는 [ICON_Culture] 문화, [ICON_Science] 과학, [ICON_Faith] 신앙 생산량에서 -75% 페널티를, [ICON_Production] 생산력과 [ICON_Gold] 금 생산량에서 -50%의 페널티를 받습니다. 도시가 다시 정상적인 기능을 하기 위해서는 원 도시 소유자와의 전쟁이 끝나야 합니다.[NEWLINE][NEWLINE]도시를 파괴하면 즉시 도시가 사라지며, 도시 점령할 때보다 3배 높은 심각한 적대감 페널티를 받게 됩니다.[NEWLINE][NEWLINE]도시를 원래 소유자에게 반환할 경우에는 다소의 적대감을 감소시킬 수 있습니다. 도시 국가를 해방하는 경우, 즉시 다수의 사절을 얻고 해당 도시 국가의 종주국이 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>대형을 활용하면 유닛을 동시에 쉽게 이동할 수 있습니다. 이는 적대적인 지역에서 시민 유닛을 호위하거나 더욱 강력한 군단 및 군대로 만드는 경우에 유용할 수 있습니다. 군사 유닛은 언제든지 지원 유닛 또는 시민 유닛과 대형을 형성할 수 있습니다. 해군 유닛 역시 승선 중인 지상 유닛과 대형을 형성할 수 있습니다. 지원 유닛은 전투 시 또 다른 군사 유닛과 연결되어 효과를 극대화할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_12_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>산업 시대부터는 민족주의 사회 제도를 완료한 후에 여러 동일한 유닛을 결합하여 더욱 강력한 단일 유닛으로 만들 수 있습니다. 동일한 유형의 군사 유닛 2개를 결합하면 군단을 형성하고 기본 [ICON_Strength] 전투력 +10을 부여할 수 있습니다. 현대 시대의 사회 제도 동원령을 연구한 후에는 동일한 유닛 3개를 결합하여 군대를 형성하고 기본 [ICON_Strength] 전투력 +7을 더 부여할 수 있습니다. 단, 이 방식으로 유닛을 결합하더라도 체력은 증가하지 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_COMBAT_13_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>주둔군이 없는 시설이나 특수지구 내 건물은 모두 약탈할 수 있습니다. 이 행동으로 해당 시설 또는 건물은 작동이 멈추며 약탈 유닛은 특정 유형의 '약탈품'을 보상으로 받습니다. 회복량을 제외하면, 이 약탈 보상은 게임을 진행하면서 규모가 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도로는 전 세계를 이동하는 데 필요한 중요한 요소입니다. 도로는 상인 유닛이 건설하며, 모든 도로는 유닛이 지형 기반 이동력 페널티를 무시할 수 있게 합니다. 기술이 발달함에 따라 점점 더 향상된 도로와 다리를 건설할 수 있는 능력이 잠금 해제됩니다.[NEWLINE][NEWLINE]고대 시대 도로는 도로 타일에서 다른 도로 타일로 이동 시 지형이나 특성에 상관없이 [ICON_Movement] 이동 비용을 1로 감소시키지만, 강을 건널 때의 이동 비용은 감소하지 않습니다.[NEWLINE][NEWLINE]고전 시대 도로부터는 강 위로 다리를 건설하여 다른 타일과 똑같이 이동 비용 혜택을 받을 수 있습니다.[NEWLINE][NEWLINE]산업 시대 도로는 도로 타일에서 다른 도로 타일로 이동할 때 [ICON_Movement] 이동 비용이 0.75로 감소합니다.[NEWLINE][NEWLINE]현대 시대 도로는 도로 타일에서 다른 도로 타일로 이동할 때 소비되는 [ICON_Movement] 이동력을 0.5로 줄입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_2_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>도로는 상인에 의해 건설되지만 공병이 직접 건설할 수도 있습니다. 철도는 증기력 기술 연구 후 공병만 건설할 수 있으며, 건설 시 [ICON_RESOURCE_IRON] 철 1, [ICON_RESOURCE_COAL] 석탄 1이 소모됩니다. 철도 타일에서 다른 철도 타일로 이동하는 유닛은 [ICON_Movement] 이동 비용이 0.25로 감소합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MOVEMENT_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>게임 초반에는 지상 유닛이 물 타일에 진입할 수 없습니다. 하지만 항해 기술을 익힌 후에는 건설자가 해안 타일로 이동할 수 있습니다. 천문 항법 이후에는 상인이 승선할 수 있습니다. 또한, 조선 기술을 익힌 후에는 모든 유닛이 승선할 수 있습니다. 유닛을 승선시키려면 해안 타일로 유닛을 이동한 다음 '승선' 명령을 클릭하십시오. 승선 후에는 유닛이 물로 이동해야 합니다.[NEWLINE][NEWLINE]승선한 지상 유닛은 수송선에 탑승한 것으로 간주되고 지상에 있을 때와 같은 전투 능력을 가지지 않습니다. 승선한 지상 유닛은 해상에 있는 적에게 공격하거나 반격할 수 없으며, 육지의 적을 공격할 때는 페널티로 전투력이 -10 감소합니다. 또한 승선 중에는 우호적인 해상에서만 체력을 회복할 수 있기 때문에 적 해상 유닛의 공격에 훨씬 더 취약해집니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_AIRCOMBAT_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+      <Text>공중 폭격기는 정찰 임무를 수행할 수 없지만 대신 아군 공군 기지에 '배치된' 것으로 간주되며 해당 기지에서 공격을 수행할 수 있습니다. 전투기와 달리 폭격기는 공중전에는 가담하지 않지만, 목표물을 향해 직접 이동하여 공격을 감행합니다.[NEWLINE][NEWLINE]전략 폭격: 폭격기는 목표 지점에 지상 유닛이 주둔하지 않은 경우 특수지구 건물과 도시 시설을 직접 '공격'할 수 있습니다. 성공하면 이 공격의 결과는 지상 유닛의 약탈 행동과 동일하지만, 공격하는 공중 유닛은 약탈 행동으로 인한 이득을 얻을 수 없다는 점이 다릅니다. 폭격이 성공적이기 위해서는 전투기 및 대공 지원 유닛 방어로 인한 피해를 받은 후 공격하는 공중 유닛의 체력이 50% 이상이어야 합니다.[NEWLINE][NEWLINE]우선순위 목표: 공중 유닛은 동일한 위치에 있는 적 전투 유닛을 먼저 처치하지 않고도 지원 유형 유닛을 공격할 수 있도록 해 주는 우선순위 목표 능력을 갖추고 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_SCIENCE_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Science] 과학은 [ICON_Citizen] 시민([ICON_Citizen] 마다 0.5), 궁전, 정책, 일부 종교 교리, 일부 자원, 불가사의, 교역로 및 캠퍼스 특수지구와 산하 건물을 비롯한 다양한 요소를 통해 획득할 수 있습니다. 문명 백과사전을 살펴보고 [ICON_Science] 과학 획득 방법에 대해 알아보십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Culture] 문화는 [ICON_Citizen] 시민([ICON_Citizen] 마다 0.3), 불가사의, 정책, 지도자 능력, 자연경관, 도시 국가, 종교, [ICON_TradeRoute] 교역로와 극장가 특수지구를 통해 획득할 수 있습니다. [ICON_Culture] 문화 획득에 대한 자세한 정보는 문명 백과사전을 참조하십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CULTURE_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>문화 폭탄이란 인접한 타일에 대한 권한을 탈취하여 플레이어의 제국에 추가하는 행동으로, 심지어 다른 플레이어가 소유 중인 타일도 가능합니다. 이런 방식으로 타일을 얻기 위해선 반드시 타일이 확장하는 도시에서 3타일 이내에 있어야 합니다. 이미 완료된 특수지구나 불가사의가 위치한 타일의 소유권은 문화 폭탄으로 이전되지 않지만, 특수지구나 불가사의가 아직 미완료 상태라면 해당 타일의 소유권은 이전되고 건설 현장은 파괴됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLD_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Gold] 금은 문명의 생명줄과 같습니다. 물론 '돈으로 사랑을 살 수는 없겠지만' 핵미사일을 탑재한 잠수함은 구입할 수 있으니 나쁘지 않죠.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLD_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Gold] 금을 소비할 수 있거나 소비해야 하는 경우가 많습니다. 유닛, 핵무기, 특수지구와 건물들은 턴당 지불해야 하는 유지비가 있습니다. 또한 개별 타일을 구매하여 문명의 영토를 확장하거나 [ICON_Gold] 금을 사용하여 유닛과 건물을 구입할 수도 있습니다. 구식 유닛을 업그레이드할 때도 [ICON_Gold] 금이 소비됩니다. [ICON_Gold] 금은 다른 문명과의 외교 시에도 교환할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLD_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>국고가 비어 적자 예산으로 운영 중인 경우에는 0을 기준으로 [ICON_Gold] 금이 10만큼 떨어질 때마다 [ICON_Amenities] 쾌적도에 -1의 페널티가 부여됩니다. 또한 [ICON_Gold] 금이 -10에 도달하면 유닛 1개가 해체되고 [ICON_Gold] 금이 -20에 도달하면 유닛 2개가 해체되며 이후로도 지속됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_Faith] 신앙은 종교의 통화이며, 불가사의, 정책, 지도자 능력, 자연경관, 도시 국가, 교리, [ICON_TradeRoute] 교역로, 그리고 물론 성지 특수지구 및 관련 건물을 통해 획득할 수 있습니다. [ICON_Faith] 신앙 획득에 대한 자세한 정보는 문명 백과사전을 참조하십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_GreatProphet] 위대한 선지자를 획득 또는 구입하면 종교를 창시할 수 있습니다. 성지 특수지구를 건설하거나 그 안에 종교 건물을 건설하면 [ICON_GreatProphet] 위대한 선지자 점수가 축적되며, 이 점수가 충분히 모이면 [ICON_GreatProphet] 위대한 선지자를 문명에 데려올 수 있습니다.  혹은 불가사의 스톤헨지를 완성해도 [ICON_GreatProphet] 위대한 선지자를 획득할 수 있습니다.[NEWLINE][NEWLINE][ICON_GreatProphet] 위대한 선지자를 획득한 후에는 유닛을 성지로 보내어 종교를 창시하십시오. [ICON_GreatProphet] 위대한 선지자는 한 번만 영입할 수 있습니다.[NEWLINE][NEWLINE]또한 [ICON_GreatProphet] 위대한 선지자의 수는 지도의 크기에 따라 제한되어 있으므로 모든 문명이 종교를 창시할 수는 없습니다! 종교를 창시하고 싶다면 남들보다 서둘러 [ICON_GreatProphet] 위대한 선지자를 획득해야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>종교를 창시한 후에는 종교 교리를 상징할 수 있는 이름과 문양을 선택하라는 메시지가 표시됩니다. 역사적인 종교를 선택하거나 플레이어만의 종교를 만들 수 있습니다! 새로 창시된 종교는 두 가지의 종교 교리(신자 교리 및 플레이 스타일에 맞게 변경 가능한 다른 세 가지 추가 유형의 종교 교리 중 하나)로 이루어집니다. 종교를 창시하면 즉시 성지가 있는 모든 도시가 해당 종교로 개종됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_5_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>신자 교리는 특정한 유형의 산출량 또는 다른 고유한 보너스를 제공합니다. 이는 해당 종교를 따르는 모든 도시 및 문명에 적용됩니다.[NEWLINE][NEWLINE]창시자 교리는 신자 수에 따른 보너스를 제공합니다. 신자란 모든 도시에서 해당 종교를 따르는 시민을 의미하고, 그 종교가 도시의 대중 종교인지 여부와는 상관없습니다. 이 보너스는 해당 종교를 창시한 문명에만 적용됩니다.[NEWLINE][NEWLINE]예배 교리는 성지에 짓거나 [ICON_Faith] 신앙으로 구매할 수 있는 특별한 유형의 건물을 제공합니다. 예배 건물마다 다른 혜택이 있습니다. 이는 해당 종교를 따르는 모든 도시에 적용됩니다.[NEWLINE][NEWLINE]종교 강화 교리는 자체적인 종교 영향력을 강화하거나 선교사 및 사도의 비용을 낮춰 종교 전파를 돕습니다. 이 보너스는 해당 종교를 창시한 문명에만 적용됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>종교 '전투' 유닛의 종류는 선교사, 사도, 구루 및 이단심문관, 이렇게 네 가지입니다. 종교 유닛은 도시에서 [ICON_Faith] 신앙을 소비하여 구매할 수 있으며, 생성된 도시의 대중 종교를 따릅니다. 종교 유닛의 주 용도는 자신의 종교를 다른 도시에 전파하는 것입니다. 그러려면 유닛을 도심부에 인접하게 이동시키거나 플레이어 도시라면 도심부 안으로 이동하여 종교 전파 행동을 수행합니다. 종교 전파는 종교 유닛의 현재 [ICON_Religion] 신앙력의 2배만큼의 영향력을 해당 도시에 부여하여 시민들을 플레이어 종교로 개종시킵니다.[NEWLINE][NEWLINE]도시의 신자 수는 해당 도시의 누적된 전체 종교 영향력 대비 플레이어 종교의 영향력의 비율에 따라 결정됩니다. 예를 들어 인구 6인 도시에 누적된 A 종교 영향력이 300, B 종교 영향력이 200, 무신론자 영향력이 100이라면 해당 도시에는 A 종교 신자 3명, B 종교 신자 2명, 무신론자 1명이 있게 됩니다.[NEWLINE][NEWLINE]도시 시민의 과반수가 특정 종교의 신자가 되면, 해당 종교는 그 도시의 대중 종교가 됩니다. 도시의 대중 종교가 있다면 인구가 1명 늘어날 때마다 해당 종교의 영향력도 50 늘어납니다. 만약 도시의 대중 종교가 없는 상태로 인구가 1 늘어나면, 무신론자의 영향력이 50씩 늘어납니다. 따라서 종교가 없는 상태로 오랫동안 성장한 도시는 더욱 개종시키기 어렵습니다.[NEWLINE][NEWLINE]또한 대중 종교를 가진 도시는 10타일 내에 있는 다른 도시들에 턴당 종교 영향력 +2를 행사하며, 도시에 성지가 있을 경우 턴당 +4, 도시가 성도일 경우 +8을 행사합니다. 이러한 영향력은 천천히 도시를 해당 종교로 개종시킬 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>선교사는 성소와 대중 종교를 보유한 모든 도시에서 [ICON_Faith] 신앙으로 구입할 수 있으며 인접한 도심부에 종교를 전파할 수 있습니다. 선교사는 도시의 다른 종교의 영향력을 10% 제거합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>사도는 선교사보다 강하며 사원과 대중 종교가 있는 어느 도시에서나 [ICON_Faith] 신앙으로 구매할 수 있습니다. 사도는 도시의 다른 종교의 영향력을 25% 제거합니다. 사도는 생성 시 전파 횟수 증가 또는 도시에서 다른 종교 제거 등 독특한 진급을 선택할 수 있기에 더욱 특별합니다.[NEWLINE][NEWLINE]사도는 자신의 종교 전파 외에도 몇 가지 독특한 행동을 할 수 있습니다. 플레이어 종교에 교리를 추가하는 교리 전도, 이단심문관을 구매할 수 있게 하는 종교 재판 시작을 수행할 수 있습니다. 추가로, 사도는 다른 종교 유닛을 상대로 신학 전투를 시작할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>이단심문관은 사도의 종교 재판 시작 행동을 통해 잠금 해제해야 하는 특별한 유닛입니다. 종교 재판이 한 번 시작되면 끝이 날 수 없기에, 위 행동은 한 번만 수행하면 됩니다. 종교 재판을 시작한 사도의 종교를 따르는 모든 도시에서 이단심문관을 [ICON_Faith] 신앙으로 구매할 수 있습니다. 이단심문관은 자국에서만 활동할 수 있으며 종교 전파에 효과적이지 못하지만, 대신에 사용자 소유 도시의 모든 다른 종교의 영향력을 75% 제거합니다. 이들은 또한 다른 종교 유닛을 상대로 신학 전투를 시작할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_6_CHAPTER_CONTENT_PARA_6" Language="ko_KR">
+		<Text>종교는 [ICON_TradeRoute] 교역로를 통해 전파될 수도 있습니다. 도시에 대중 종교가 있다면 [ICON_TradeRoute] 교역로가 형성될 때마다 두 도시 간의 종교 교류가 이루어집니다. 시작지 도시는 목적지 도시에 턴당 영향력 +1을 주며, 반대로 목적지 도시에서도 시작지 도시에 턴당 영향력 +0.5를 줍니다. 이 정보는 상인을 보낼 도시를 선택할 때 [ICON_TradeRoute] 교역로 산출량 메뉴에 표시됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_7_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>신학 전투는 종교 유닛끼리 상대하는 것 말고는 군사 유닛으로 진행하는 전투와 같습니다. 서로 자신의 전투력에 따라 피해를 입힙니다. 종교 유닛의 신학 전투력은 다음과 같은 경우에 보너스를 받습니다.[NEWLINE][NEWLINE][ICON_Bullet] 측면 협동 공격 및 지원 보너스[NEWLINE][ICON_Bullet] 사도의 변론가 진급 : +20[NEWLINE][ICON_Bullet] 신권 정치 정부 : +5[NEWLINE][ICON_Bullet] 사회 제도 개혁 교회에서 잠금 해제되는 종교 교단 경제 정책: +5[NEWLINE][ICON_Bullet] 2레벨 이상의 종교 동맹 시 동맹 종교를 제외한 종교 유닛에 대해 +10[NEWLINE][ICON_Bullet] 자기 종교를 따르는 도시 영토 내에서 +5[NEWLINE][ICON_Bullet] 자기 종교를 따르는 성도 영토 내에서 +15</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_7_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>종교 유닛이 피해를 입으면 종교 전파 행동의 효과에도 페널티를 받는데, 이는 더 적은 수의 신자 개종을 의미합니다. 신학 전투에서 종교 유닛 체력이 0으로 감소할 경우 사망하게 됩니다. 이런 방식으로 종교 유닛이 처치될 경우 10타일 내 모든 도시에서 사도의 최대 체력만큼 패배한 유닛의 종교 영향력이 감소하고, 승리한 유닛의 종교 영향력이 동일한 수치만큼 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FAITH_7_CHAPTER_CONTENT_PARA_5" Language="ko_KR">
+		<Text>또한 종교 유닛은 전투 유닛의 공격에 취약합니다. '이단 비판'은 전투 유닛이 적 종교 유닛과 같은 타일에 있을 때 취할 수 있는 행동이며, 교역로를 약탈하는 것과 방식이 유사합니다. 종교 유닛이 적대적 군사 유닛에게 처치되는 경우, 6타일 이내의 도시에서 종교 영향력이 감소하며, 감소하는 영향력의 양은 신학 전투 패배 시 감소량의 절반입니다. 하지만 이 경우 신학 전투에서처럼 처치한 군사 유닛의 종교의 영향력이 증가하지는 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>다른 플레이어와 교환 거래를 하기 위해서는 지도자를 선택 후 외교 패널에서 거래 진행을 선택하면 됩니다. 해당 지도자와의 협상 목록에 진입합니다.[NEWLINE][NEWLINE]목록 왼편에는 플레이어가 교환할 수 있는 항목이 있고, 목록 오른편에는 상대 플레이어가 교환할 수 있는 항목이 있습니다. [ICON_Gold] 금에서 도시까지 어떤 물건이든 교환할 수 있습니다! 상대 지도자 편의 목록에서 항목을 선택하여 교환을 요청하고, 플레이어 편의 목록에서 맞바꿀 항목을 선택합니다.[NEWLINE][NEWLINE]상대 지도자가 거래를 받아들일 수 있다고 판단하는 경우, 목록에 제시된 교환을 확정하는 '거래 수락' 버튼이 나타납니다. 플레이어 편에서 거래에 제시한 모든 항목을 잃게 되고 상대 지도자의 항목을 얻게 됩니다.[NEWLINE][NEWLINE]지도자가 거래를 받아들이지 않는 경우 '거래에 공평을 기하십시오' 버튼을 눌러 상대 지도자가 공정하다고 판단하는 제안을 제시하도록 합니다. 그들의 제안을 플레이어가 다시 수정하여 받아들일지 확인할 수 있습니다. 또한, 지도자에게 특정 항목을 요구하면서 '무엇을 원하오?'를 선택하여 그들이 교환하기 원하는 항목을 확인할 수 있습니다.[NEWLINE][NEWLINE]플레이어가 항목을 제안하면서 교환으로 원하는 물품이 없는 경우, '선물 증정' 버튼을 선택하여 해당 항목을 지도자에게 무료로 줄 수 있습니다. 선물을 싫어하는 이가 있을까요? 혹은 '무엇을 줄 수 있소?' 버튼을 선택하여 지도자에게 교환으로 제시할 항목을 요청할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>거래 또는 요구를 할 때, 몇몇 항목은 영구적으로 제공하지만 몇몇 항목은 해당 지도자에게 대여만 됩니다. [ICON_Gold] 금, 걸작, [ICON_GreatWork_Relic] 성유물, [ICON_GreatWork_Artifact] 유물 및 생포한 스파이는 제공하면 돌려받기 위해 다시 교환해야 하는 영구적인 교환품입니다. 반면에 자원과 턴당 금의 제공은 기간이 정해져 있기에, 거래가 만기 되면 플레이어가 권한을 다시 회수합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_7_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>지도자와의 상호 작용에 따라 외교 패널에 논의 옵션이 있을 수도 있습니다. 이 옵션을 선택하면 지도자에게 더 이상 하지 않을 약속을 요청할 수 있는 행동들의 목록이 보이는데, 해당 지도자가 한 번이라도 이미 진행했었던 행동만 보입니다. 플레이어 근처에 새로 도시를 정착하지 않을 것, 플레이어에게 종교를 전파하지 않을 것, 플레이어에 대한 스파이 행동을 멈출 것, 플레이어가 종주국인 도시 국가 공격을 멈출 것 등을 요청할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_11_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>방위 협정은 한 쪽이 전쟁 선포 대상이 되었을 때 서로 도와주기로 하는 두 지도자 간의 협정입니다. 방위 협정의 구성원이 공격 대상이 되는 경우 다른 구성원은 공격 문명에 자동으로 전쟁을 선포합니다. 두 지도자가 동맹인 경우에는 지도자 간의 방위 협정이 자동으로 형성됩니다. 방위 협정은 더 이상 외교 거래의 항목으로 제공되지 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>Casus Belli(개전 이유)는 '전쟁을 위한 주장'을 의미하는 라틴어 표현입니다. 법률적으로는 국가가 다른 국가와의 전쟁을 허가하는 합법적으로 인정되는 사유입니다. 문명 VI에서는 다른 문명과 전쟁을 시작할 수 있는 공표된 사유를 의미하고, 외교의 적대감으로 표현되는 플레이어 문명에 관한 다른 문명의 태도에 영향을 줍니다(적대감 섹션 참조).</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>개전 이유는 행동에 대한 [ICON_STAT_GRIEVANCE] 적대감 페널티가 감소되거나 제거되도록 하는 전쟁 명분을 나타냅니다. 공식 전쟁, 기습 전쟁은 [ICON_STAT_GRIEVANCE] 적대감 페널티가 감소하지 않으며 개전 이유에 해당하지 않습니다. 첫 번째 개전 이유는 초기 제국을 연구하면 제공되고, 다른 개전 이유들은 다른 사회 제도들을 연구함에 따라 사용 가능해집니다. 이러한 개전 이유들은 하단에 설명되어 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>공식 전쟁([ICON_STAT_GRIEVANCE] 적대감 100): 적을 공개 비난하고 5턴을 기다린 후, 대상의 외교 화면에서 공식 전쟁 옵션이 활성화될 때 공식 전쟁을 선포할 수 있습니다. 공식 전쟁은 개전 이유가 없는 전쟁으로, 일반적인 적대감 페널티가 수반됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>기습 전쟁([ICON_STAT_GRIEVANCE] 적대감 150): 기습 전쟁은 거의 아무 때나 선포할 수 있지만, 이 경우 혹독한 적대감 페널티가 수반됩니다. 공식 전쟁 중의 행동으로 인해 발생하는 적대감에 비해 50%가 추가로 생성됩니다. 기습 전쟁 도중에 도시를 파괴하면 특히 더 혹독한 적대감 페널티가 수반됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_5" Language="ko_KR">
+		<Text>합동 전쟁: 다른 문명과 함께 대상 문명에 합동 전쟁을 선포할 수 있습니다. 합동 전쟁은 공식 전쟁으로 선포할 수도 있고, 어느 한 쪽이 개전 이유를 이용할 수 있다면 그에 해당하는 전쟁을 선포할 수도 있습니다. 합동 전쟁의 동맹 문명 모두 외국 무역 사회 제도를 연구해야 합니다. 합동 전쟁 협정은 30턴 동안 지속됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_6" Language="ko_KR">
+		<Text>징벌 전쟁([ICON_STAT_GRIEVANCE] 적대감 50): 초기 제국 사회 제도를 연구했고 지난 30턴 이내에 다른 문명이 플레이어에게 한 약속을 어긴 경우 징벌 전쟁을 선포할 수 있습니다. 대상 문명을 공개 비난하고 5턴이 지난 후 전쟁을 선포할 수 있습니다. 징벌 전쟁 중에는 전쟁 선포 및 도시 점령에 관한 해당 시대의 적대감 페널티가 50% 감소합니다. 하지만 도시를 파괴하면 200%의 적대감 페널티를 얻습니다. 적이 플레이어에게 한 약속을 어겼을지라도, 플레이어가 복수를 위해 적 도시를 잿더미로 만들어도 된다는 얘기는 아닙니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_7" Language="ko_KR">
+		<Text>재정복 전쟁([ICON_STAT_GRIEVANCE] 적대감 0): 방어술 사회 제도를 연구했고, 다른 문명이 플레이어가 건립한 도시를 점령하고 있는 경우 재정복 전쟁을 선포할 수 있습니다. 먼저 대상 문명을 공개 비난하고 5턴이 지나야 전쟁을 선포할 수 있습니다. 이 개전 이유는 특이하게도 전쟁 선포 시 추가적인 적대감 페널티를 생성하지 않지만 정복당한 도시 외에 적의 다른 도시를 추가로 점령할 경우 일반적인 적대감 페널티를 얻습니다. 또한 재정복 대상 도시를 성공적으로 탈환한다면 도시를 파괴하더라도 페널티가 부여되지 않습니다. 혹시 한 번 점령당한 도시가 눈에 거슬리나요? 플레이어가 폭정을 벌여도 아무도 막을 수 없으니, 원하는 대로 진행하시기 바랍니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_8" Language="ko_KR">
+		<Text>보호 전쟁([ICON_STAT_GRIEVANCE] 적대감 0): 방어술 사회 제도를 연구했고, 동맹 도시 국가가 주요 문명의 전쟁 선포 대상이 된 경우 보호 전쟁을 선포할 수 있습니다. 먼저 대상 문명을 공개 비난하고 5턴이 지나야 전쟁을 선포할 수 있습니다. 대상 문명에 전쟁 선포에 따른 적대감 페널티는 없지만, 적 도시를 점령하면 공식 전쟁과 동일한 적대감 페널티가 부여됩니다. 보호 전쟁 중에 적 도시를 파괴하면 추가적인 적대감 페널티가 수반됩니다. 이는 플레이어의 보호 전쟁이 영토 탈취를 위한 합법적인 근거로 인정되지 않기 때문입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_9" Language="ko_KR">
+		<Text>성전([ICON_STAT_GRIEVANCE] 적대감 50): 외교부 사회 제도를 연구했고 대상 문명과 플레이어 문명의 종교가 다를 때, 대상 문명을 공개 비난한 후 5턴을 기다리면 성전을 선포할 수 있습니다. 성전 중에는 적대감 페널티가 50%만 적용됩니다. 적 도시를 파괴하고자 하는 경우 성전은 외교적 손실이 가장 적은 방법 중 하나입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_10" Language="ko_KR">
+		<Text>해방 전쟁([ICON_STAT_GRIEVANCE] 적대감 0): 외교부 사회 제도를 연구했고 친구나 동맹이 도시를 정복당한 경우 해방전쟁을 선포할 수 있습니다. 대상 문명을 공개 비난하고 5턴이 지난 후 전쟁을 선포할 수 있습니다. 대상 문명과의 전쟁 선포에 따른 적대감 페널티는 없지만, 점령당한 도시 외에 적의 다른 도시를 점령하면 공식 전쟁과 동일한 적대감 페널티가 부여됩니다. 적 도시를 파괴하면 매우 혹독한 적대감 페널티가 부여됩니다. 자유의 이름으로 도시를 파괴하는 행위는 전 세계 문명들에게 특히 더 끔찍한 일이기에 게임 내에서 가장 외교적 손실이 큰 적대감 페널티입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_11" Language="ko_KR">
+		<Text>식민지 전쟁([ICON_STAT_GRIEVANCE] 적대감 50): 민족주의 사회 제도를 연구한 경우 플레이어 문명보다 기술적인 측면에서 두 시대 뒤처진 문명을 대상으로 식민지 전쟁을 선포할 수 있습니다. 대상 문명을 공개 비난하고 5턴이 지난 후 전쟁을 선포할 수 있습니다. 이 개전 이유는 전쟁 선포 및 도시 점령에 관한 적대감 페널티를 감소시킵니다. 도시를 파괴할 경우 전 세계가 플레이어의 대상 문명에 대한 '개화 의지'를 믿지 않게 되어 공식 전쟁 적대감 페널티가 전부 적용됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_12" Language="ko_KR">
+		<Text>영토 확장 전쟁([ICON_STAT_GRIEVANCE] 적대감 75): 동원령 사회 제도를 연구한 경우 다른 문명을 대상으로 영토 전쟁을 선포할 수 있습니다. 대상 문명의 도시 2곳이 플레이어 도시 2곳에서 10타일 이내 있어야 합니다. 대상 문명을 공개 비난하고 5턴이 지나야 합니다. 이 개전 이유는 전쟁 선포 및 도시 점령에 관한 공식 전쟁 적대감 페널티를 약간 감소시킵니다. 이 개전 이유 하에서는 도시 파괴에 대한 적대감 페널티가 감소되므로 플레이어가 확장하고자 하는 지역의 적 도시를 제거하고자 한다면 이 개전 이유가 유용합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_13" Language="ko_KR">
+		<Text>황금기 전쟁([ICON_STAT_GRIEVANCE] 적대감 25): 전투 준비! 집중 전략을 선택했고 대상 문명을 공개 비난한 경우 황금기 전쟁을 선포할 수 있습니다. 이 개전 이유는 대상 문명을 공개 비난한 후 바로 사용할 수 있습니다. 이 기간에는 전쟁 선포 및 도시 페널티에 관한 적대감 페널티가 크게 감소하므로 라이벌로부터 영토를 빼앗는 데 가장 외교적 손실이 적은 방법입니다. 그러나, 도시를 파괴하면 공식 전쟁과 마찬가지로 동일한 적대감 비용이 발생합니다. 황금기에 있으면 다른 문명의 존중을 받게 되지만 아무렇게나 활개 치고 다닐 수 있는 것은 아닙니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_3_CHAPTER_CONTENT_PARA_14" Language="ko_KR">
+		<Text>이데올로기 전쟁([ICON_STAT_GRIEVANCE] 적대감 50): 이데올로기 사회 제도를 연구했고 대상 문명과 다른 3단계 정부를 가진 경우 이데올로기 전쟁을 선포할 수 있습니다. 대상 문명을 공개 비난하고 5턴을 기다려야 합니다. 이데올로기 전쟁 중에는 적대감 페널티가 50%만 적용됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_4_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>플레이어는 상대 문명들에 대한 외교 시정 레벨을 해당 문명별로 각각 상승시켜야 합니다. 상대보다 높은 외교 시정 레벨을 가진 플레이어는 상대의 이동에 대한 정보를 알게 되므로 한 레벨 차이가 날 때마다 전투력 보너스 +3을 획득합니다. 외교 시정 레벨은 다음과 같은 다양한 동향 출처를 통해 얻을 수 있습니다:</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시 국가와 교류하려면 우선은 도시 국가를 찾아야 합니다. 유닛 중 하나가 도시 국가를 발견하면 도시 국가에서는 해당 도시 국가의 유형을 알려주며, 플레이어가 해당 도시 국가를 처음으로 발견했다면 자동으로 해당 도시 국가의 [ICON_Envoy] 사절 1명을 획득합니다. 도시 국가와 만난 후에는 해당 도시 국가의 '퀘스트'를 맡아 수행할 수 있으며, 이 퀘스트를 달성하면 해당 도시 국가의 [ICON_Envoy] 사절 1명을 얻을 수 있습니다. 해당 도시 국가와 교류를 하고 싶다면, 도시 자체를 클릭하거나 도시 국가 패널을 열면 됩니다. </Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시 국가로부터 획득할 수 있는 보너스는 도시 국가에 파견한 [ICON_Envoy] 사절 수에 따라 다릅니다. [ICON_Envoy] 사절은 정부나 정책으로부터 턴당 우호도 점수를 모아 일정 점수를 채워 획득하거나, 특정 사회 제도를 완료하여 즉시 획득할 수 있습니다. 사절을 획득하게 되면 파견할 도시 국가를 선택하라는 메시지가 표시됩니다. 여러 명의 [ICON_Envoy] 사절을 보유한 경우 원하는 도시 국가로 나눠 파견할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITYSTATES_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시 국가에 3개 이상의 [ICON_Envoy] 사절을 보냈고, 가장 많은 [ICON_Envoy] 사절을 보유한 문명은 도시 국가의 종주국으로 간주됩니다. 종주국은 오직 하나이며 동점은 허용되지 않습니다. 아무도 도시 국가의 [ICON_Envoy] 사절을 보유하지 않는 경우에는 종주국도 없습니다. 종주국은 여러 가지의 상당한 혜택을 얻게 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_CITY_STATES_SUZERAIN_DIPLOMATIC_BONUS" Language="ko_KR">
+		<Text>종주국 외교 보너스:[NEWLINE][ICON_Bolt]매 턴마다 [ICON_FAVOR] 외교적 환심 +1을 얻습니다.[NEWLINE][ICON_Bolt]도시 국가는 플레이어를 따라 전쟁 및 평화 상태로 전환됩니다.[NEWLINE][ICON_Bolt]도시 국가의 영토가 우호적이 됩니다. 플레이어 유닛은 영토에 진입할 수 있고, 체력을 회복하거나 업그레이드를 진행할 수 있습니다.[NEWLINE][ICON_Bolt]건설자 유닛이 도시 국가 타일을 개발할 수 있습니다.[NEWLINE][ICON_Bolt]도시 국가 주변의 타일 3개까지 볼 수 있습니다.[NEWLINE][ICON_Bolt] [ICON_Gold] 금을 지급하여 도시 국가의 군대를 일시적으로 조종할 수 있습니다.[NEWLINE][ICON_Bolt]도시 국가의 다음과 같은 모든 자원에 대한 소유권을 얻습니다:</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>상인 유닛을 잠금 해제하려면 외국 무역을 연구해야 하며, 도시에서 유닛을 생산해야 합니다. 상인 유닛은 별도의 지도 레이어에 위치하며 지도의 일반적인 요소와 거의 상호작용하지 않습니다. 상인 유닛은 다른 유닛과 자유롭게 겹칠 수 있으며 문화 경계를 무시합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>플레이어가 소유한 도시에 위치한 상인 유닛은 교역로 범위 안에 있는 다른 도시 사이에 [ICON_TradeRoute] 교역로를 건설할 수 있습니다. 단, 이미 같은 곳으로 향하는 [ICON_TradeRoute] 교역로가 없어야 하며(예를 들어 이미 로마에서 아테네로 향하는 [ICON_TradeRoute] 교역로를 보유한 경우 두 번째 교역로를 로마에서 아테네로 보낼 수 없음), 플레이어가 최대 [ICON_TradeRoute] 교역로 수에 도달하지 않은 상태여야 합니다. </Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>플레이어는 한정된 수의 [ICON_TradeRoute] 교역로만을 유지할 수 있습니다. 최대치는 주로 소유한 시장과 등대 건물의 수로 결정되지만, 다른 방법으로 증가될 수도 있습니다. 다만 같은 도시 내의 시장과 등대 건물에서 얻는 [ICON_TradeRoute] 교역로는 중첩되지 않는 것에 주의하십시오. 둘 중 처음 짓는 건물에서만 혜택을 받을 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TRADE_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>국내 [ICON_TradeRoute] 교역로는 주로 목적지 도시 내의 특수지구에 따라 출발 도시에 턴마다 [ICON_Food] 식량 혹은 [ICON_Production] 생산력을 제공합니다.[NEWLINE][NEWLINE]국제 [ICON_TradeRoute] 교역로는 주로 목적지 도시 내의 특수지구에 따라 출발 도시에 턴마다 관련된 산출물을 제공합니다. 예를 들어 성지를 보유한 도시와 교역을 진행할 경우 [ICON_Faith] 신앙이 제공되고 극장가 특수지구를 보유한 도시와 거래할 경우 [ICON_Culture] 문화가 제공됩니다. 또한 종교 및 [Icon_Tourism] 관광이 [Icon_TradeRoute] 교역로를 따라 전파될 수도 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>정부를 활용하면 다른 종류의 정책을 선택할 수 있도록 하는 다른 조합의 슬롯을 제공하고, 명확한 보너스를 제공함으로써 플레이 스타일에 맞게 문명을 커스터마이즈할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>사회 제도표를 통해 잠금 해제 가능한 정부는 시간이 흐르면서 변경됩니다. 초반에는 슬롯 수가 적은 단순한 정부만 보유할 수 있지만 나중 시대에 도달하면 다양한 조합의 추가 슬롯을 가진 정부들이 잠금 해제됩니다. 뿐만 아니라 정부는 자체적인 특수 보너스를 취할 수 있습니다. 예를 들어 신권 정치 정부는 신학 전투에서 [ICON_Religion] 신앙력을 추가하며 총독이 있는 도시에서 시민당 [ICON_Faith] 신앙을 제공하고, 활성화된 경우 [ICON_Faith] 신앙으로 구매하는 비용이 감소합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_1_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>마지막으로, 모든 정부는 정부 체제가 바뀔 때 유산 보너스를 얻게 됩니다. 예를 들어 신권 정치 정부에서 탈피한 이후에도 신학 전투 시 [ICON_Religion] 신앙력을 추가하는 유산 보너스를 얻게 됩니다. 정부는 언제든지 변경할 수 있지만, 이전에 도입한 정부로 회귀할 경우 무정부 상태로 전환됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVT_2_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>정책에는 여섯 가지 유형이 있으며 각 유형은 특정 정부의 해당하는 슬롯에 장착 가능합니다. 이러한 개별 정책을 슬롯에 장착하면 정책 카드 설명대로의 혜택을 얻고 게임 진행을 개선할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_GreatPerson] 위인은 적절한 유형의 점수를 충분히 생성하여 획득할 수 있습니다. 현재 얻을 수 있는 위인은 모든 플레이어가 볼 수 있으며 모든 플레이어가 위인 점수 현황을 보면서 경쟁할 수 있습니다. 야만인 또는 도시 국가를 제외한 주요 문명만 [ICON_GreatPerson] 위인을 획득할 수 있습니다. 각 유형의 [ICON_GreatPerson] 위인들의 점수는 별도로 계산됩니다. 예를 들어 [ICON_GreatScientist] 위대한 과학자 점수는 [ICON_GreatArtist] 위대한 예술가 점수로 계산할 수 없습니다. 특정 [ICON_GreatPerson] 위인을 획득하는 데 필요한 점수는 해당 [ICON_GreatPerson] 위인이 속한 시대에 따라 다릅니다. 르네상스 시대의 [ICON_GreatScientist] 위대한 과학자는 현대 시대의 [ICON_GreatScientist] 위대한 과학자 점수보다 훨씬 비용이 적게 듭니다. 위인 점수는 다양한 방식으로 획득할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GREATPEOPLE_2_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>각 특수지구와 특수지구 안의 건물들은 관련 [ICON_GreatPerson] 위인 유형에 대한 점수를 제공합니다. 이 과정은 느리지만 꾸준히 점수를 취할 수 있는 방법입니다. 특수지구는 또한 도시의 [ICON_Production] 생산력을 프로젝트에 사용할 수 있으며, 완료되면 [ICON_GreatPerson] 위인 점수에 기여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_NUKES_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>원자 무기가 폭발하면 폭발 반경의 모든 타일에 몇 가지 현상이 발생합니다. 해당 타일에서 '작업하던' [ICON_Citizen] 시민이 제거되고 해당 타일을 점령한 유닛이 파괴되며 모든 시설이 약탈당합니다. 해당 타일의 모든 특수지구와 건물 역시 약탈을 당하며 수리해야만 다시 사용할 수 있습니다. 영향을 받은 모든 타일은 방사성 낙진으로 오염됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_6_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>플레이어의 문명이 다른 문명의 내국인 관광객 수보다 많은 수의 방문 관광객을 끌어들였다면, 해당 문명보다 문화적으로 우세한 상태입니다. 다른 모든 문명에 대해 문화적 우세를 얻은 문명은 문화 승리를 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>문화 승리를 달성하려면 [ICON_Tourism] 관광이 필요합니다. [ICON_Tourism] 관광은 종교 관광(성도 건설 및 유물)과 일반 관광으로 나뉩니다. 일부 사회 제도(계몽주의)와 불가사의(리오의 예수상)은 종교 관광에 특정하게 영향을 미칩니다. [ICON_Tourism] 관광은 성도, [ICON_GreatWork_Relic] 성유물, 걸작, 불가사의, [ICON_GreatWork_Artifact] 유물, 해변 리조트, 스키 리조트, 국립공원, 록밴드 등 다양한 방법으로 생성할 수 있습니다. 이렇게 생성한 [ICON_Tourism] 관광은 플레이어가 만난 문명들에게 매턴마다 누적되며, 일정량 이상 누적되면 해당 문명에서 관광객이 방문하게 됩니다.[NEWLINE][NEWLINE]불가사의를 건설하는 것이 아마도 [ICON_Tourism] 관광을 처음 획득하는 방법이 될 것입니다. 각 불가사의는 턴당 [ICON_Tourism] 관광 +2를 제공하며, 해당 불가사의가 처음 건설 가능한 시대부터 지난 각 시대마다 +1을 추가로 제공합니다. 그러므로 스톤헨지와 같은 고대 불가사의는 게임 종료 시점에 [ICON_Tourism] 관광 +9를 제공할 수 있습니다.[NEWLINE][NEWLINE][ICON_Tourism] 관광 산출량의 배율 역시 다양한 방법으로 증가시킬 수 있습니다:[NEWLINE][NEWLINE][ICON_BULLET]상대 문명과의 [ICON_TradeRoute] 교역로를 보유하면 +25%[NEWLINE][ICON_BULLET]상대 문명이 국경 개방 시 +25%[NEWLINE][ICON_BULLET]컴퓨터 기술을 연구 시 +25%[NEWLINE][ICON_BULLET]환경주의 사회 제도를 발견 시 +25%[NEWLINE][ICON_BULLET]단, 상대 문명과 다른 정부 체계를 가지고 있을 시에는 특정 배율로 감소합니다. (ex. 플레이어가 민주주의 정부이고 상대 문명이 공산주의 정부일 경우 해당 문명에 대해 -40%)[NEWLINE][NEWLINE]그 외 위인, 정책 카드 등 다양한 방법으로 [ICON_Tourism] 관광 산출량의 배율을 증가시킬 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_2_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>걸작은 5가지 유형으로 나뉩니다. [ICON_GreatWork_Writing] 저서, [ICON_GreatWork_Landscape] 예술품과 [ICON_GreatWork_Music] 음악은 [ICON_GreatPerson] 위인을 통해 생성되고, [ICON_GreatWork_Artifact] 유물은 고고학자들이 사적지에서 발견하며, [ICON_GreatWork_Relic] 성유물은 순교자 능력이 있는 사도가 신학 전투 중에 사망할때 생성됩니다. 성유물은 부족 마을, 도시 국가 캔디, 잔 다르크의 퇴장 등 다른 곳에서도 획득할 수 있습니다. 확보한 걸작은 적절한 걸작 슬롯이 있는 건물 또는 불가사의에 보관할 수 있습니다. 걸작의 산출량은 다음과 같습니다.[NEWLINE][NEWLINE]걸작 [ICON_GreatWork_Writing] 저서에서 [ICON_Culture] 문화 +2, [ICON_Tourism] 관광 +2 (인쇄술 연구 시 2배)[NEWLINE][NEWLINE]걸작 [ICON_GreatWork_Landscape] 예술품에서 [ICON_Culture] 문화 +3, [ICON_Tourism] 관광 +2 [NEWLINE][NEWLINE]걸작 [ICON_GreatWork_Music] 음악에서 [ICON_Culture] 문화 +4, [ICON_Tourism] 관광 +4[NEWLINE][NEWLINE][ICON_GreatWork_Artifact] 유물에서 [ICON_Culture] 문화 +3, [ICON_Tourism] 관광 +3[NEWLINE][NEWLINE][ICON_GreatWork_Relic] 성유물에서 [ICON_Faith] 신앙 +4, [ICON_Tourism] 관광 +8</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_3_CHAPTER_CONTENT_TITLE" Language="ko_KR">
+		<Text>종교적 관광</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>종교적 관광을 생성하는 방법은 성도 및 성유물이 해당됩니다. [ICON_GreatWork_Relic] 성유물은 [ICON_Faith] 신앙 +4, [ICON_Tourism] 관광 +8을 생성합니다. 플레이어의 문명이 종교를 창시했을 경우 플레이어의 성도는 [ICON_Tourism] 관광 +8을 제공합니다.[NEWLINE][NEWLINE]하지만 이와 같은 종교적 관광은 상대가 계몽주의를 발견한 경우 -50%, 플레이어가 종교를 창시한 상태일 때 상대 문명과 종교가 다른 경우 -50% 감소합니다. 불가사의 리오의 예수상을 완성하면 계몽주의로 인한 종교적 관광 감소 효과를 제거할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_5_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>미술관이나 고고학 박물관과 같은 특정 건물에서는 걸작 테마를 지정하여 상당한 [ICON_Culture] 문화와 [ICON_Tourism] 관광 상승을 이룰 수 있습니다. 테마 보너스를 획득하려면 미술관에서 동일한 유형의 다른 작가들의 [ICON_GreatWork_Landscape] 예술품 3개를 전시하거나, 고고학 박물관에서 동일한 시대의 다른 문명들의 [ICON_GreatWork_Artifact] 유물 3개를 전시하십시오. 테마 보너스를 지정하면 걸작 및 유물의 모든 산출량이 2배가 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_4_CHAPTER_CONTENT_TITLE" Language="ko_KR">
+		<Text>리조트, 국립공원</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>해변 리조트, 스키 리조트는 각각 라디오 기술, 프로 스포츠 사회 제도를 연구한 후 지을 수 있는 특별한 시설입니다. 이들은 타일의 매력도와 같은 양의 [ICON_Tourism] 관광을 생성합니다.[NEWLINE][NEWLINE]국립공원 조성은 [ICON_Tourism] 관광과 [ICON_Amenities] 쾌적도를 상당히 높일 수 있습니다. 국립공원은 박물학자를 통해 지정되며, 박물학자는 도시에서 보존 사회 제도 연구 후 [ICON_Faith] 신앙으로 구매할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_TOURISM_4_CHAPTER_CONTENT_PARA_5" Language="ko_KR">
+		<Text>국립공원의 [ICON_Tourism] 관광 산출은 공원 내 각 타일의 매력도 합계와 동일합니다. 해당 공원을 소유하는 도시는 [ICON_Amenities] 쾌적도 2, 그리고 플레이어 문명 내에 가장 가깝게 위치한 도시 4곳은 [ICON_Amenities] 쾌적도 1을 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>전 세계 문화의 중심이 되고 싶다면 문화 승리를 추구하십시오. 다른 각 문명의 [ICON_Tourism] 내국인 관광객 수를 초과하는 총 [ICON_Tourism] 방문 관광객 수를 보유한 첫 번째 문명이 문화 승리를 거두게 됩니다.[NEWLINE][NEWLINE]각 문명의 [ICON_Tourism] 내국인 관광객은 자신의 문명 내에서 관광 중인 관광객을 의미하며 문명의 [ICON_Culture] 누적 문화 생산량에 비례하여 생성됩니다. 문명의 [ICON_Culture] 누적 문화가 100이 될 때마다 [ICON_Tourism] 내국인 관광객 1명이 발생합니다.[NEWLINE][NEWLINE][ICON_Tourism] 방문 관광객이란 플레이어가 다른 문명의 [ICON_Tourism] 내국인 관광객으로부터 끌어들이는 관광객이며, 상대 문명에 대한 [ICON_Tourism] 누적 관광량에 비례합니다. 상대 문명에게 200*(시작 문명의 수)만큼의 [ICON_Tourism] 누적 관광을 달성할 때마다 상대 문명의 내국인 관광객 1명이 플레이어 문명으로 방문하는 관광객이 됩니다. 예를 들어 문명 6개로 게임을 시작했다면, 상대에게 1200 관광이 누적될 때 상대의 내국인 관광객 1명이 줄고, 당신의 문명에 방문 관광객 1명이 늘어납니다. [ICON_Tourism] 관광은 상대를 만난 시점부터 누적되기 시작하며, 아직 만나지 않은 문명을 상대로는 [ICON_Tourism] 관광이 발생하지 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_4_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>[ICON_Tourism] 관광은 [ICON_TradeRoute] 교역로, 공유(또는 상반되는) 게임 후반 정부, 국경 개방, 플레이어 문명의 보관 중인 걸작 및 [ICON_GreatWork_Relic] 성유물, 그리고 성지, 국립공원, [ICON_GreatWork_Artifact] 유물, 불가사의, 록밴드 등 다양한 방법에 의해 생성하고 증가시킬 수 있습니다. 관광을 생성하는 자세한 방법은 문명 백과사전의 '관광' 섹션을 참고하십시오.</Text>
+	</Replace>
+	<!-- Civilopedia Ex1 -->
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_PRIDE_MOMENTS_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>역사적 순간이란 게임의 역사가 진행되는 동안 발생하는 중요한 이벤트를 의미하며, 새로운 형태의 정부를 최초로 선택하거나 특유 유닛을 생성하거나 자연경관을 발견하는 등의 경우가 포함됩니다. 게임이 진행되는 동안 볼 수 있는 수십 개의 역사적 순간은 세계 최초 혹은 플레이어가 최초로 이룩한 업적을 나타냅니다. 역사적 순간들은 시대별로 기준이 달라집니다. 예를 들어 고대 시대에 야만인 주둔지를 제거하는 것은 중요한 이정표이지만 현대 시대에 야만인 주둔지를 제거하는 것은 더이상 업적으로 간주되지 않습니다. 역사적 순간은 게임에서 언제든지 확인 가능하며, 왼쪽 상단 툴바의 연대표를 클릭하기만 하면 됩니다. [NEWLINE][NEWLINE]각 역사적 순간은 해당 시대의 시대 점수를 더해주며, 이를 통해 다음 시대에 황금기로 올라갈지, 아니면 암흑기로 떨어질지가 결정됩니다. 해당 시대에 다수의 역사적 순간을 획득할 경우 다음 시대에 황금기에 들어설 가능성이 높습니다. 어떤 역사적 순간을 세계 최초로 달성한 경우 더 많은 시대 점수를 획득할 수 있습니다.[NEWLINE][NEWLINE]역사적 순간을 달성할 수 있는 구체적인 방법들은 '역사적 순간' 섹션의 항목들을 참고하십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>게임이 한 시대에서 다음 시대로 넘어가면서, 문명은 황금기에 진입하거나 암흑기에 빠질 수 있습니다. 다른 문명보다 앞서고 있거나, 다수의 역사적 순간을 맞이한 경우 다음 시대에 황금기에 진입할 가능성이 높습니다. 뒤처지기 시작하면 암흑기에 빠질 수 있습니다. [NEWLINE][NEWLINE]황금기는 백성이 크게 번영을 누리는 시대이며 충성심이 평소보다 느리게 감소합니다. 플레이어의 도시들이 플레이어의 문명에 남아 있으려고 할 뿐만 아니라 주변의 도시들이 플레이어의 문명으로 전향할 수도 있습니다. 또한, 다음 시대를 위한 집중 전략을 선택할 수 있습니다. 집중 전략은 문명의 특정 부분에 적용되는 강력한 보너스입니다. 하지만 황금기로 진입할 경우 다음 시대에 황금기에 도달하기는 더 어려워지며, 암흑기에 쉽게 빠질 수 있습니다.[NEWLINE][NEWLINE]암흑기는 백성에게 힘든 시기입니다. 충성심이 평소보다 빠르게 와해되며, 문명 변방에 위치한 도시가 이탈하여 독립 도시가 되거나, 다른 플레이어에게 정복되어 해당 상대 문명에 흡수될 수 있습니다. [ICON_GOVERNOR] 총독을 사용하거나 전략적으로 도시를 잃는 방법을 선택하여 이를 예방하는 데 도움을 얻을 수 있습니다. 잃은 도시는 나중에 다시 정복할 수 있을 것입니다.[NEWLINE][NEWLINE]암흑기에 빠진다고 해서 걱정하거나 언짢게 생각할 필요는 없습니다. 영웅기에 진입할 수 있는 기회가 주어지기 때문입니다. 황금기 진입을 위한 요구 점수는 암흑기에 있을 때 좀 더 낮으며, 이 때 황금기 요구 점수를 충족하면 영웅기로 진입합니다. 영웅기에서는 세 가지 집중 전략을 선택할 수 있습니다! 이 경우 본인의 능력을 충분히 활용한다면 황금기에서 황금기로 넘어가는 다른 플레이어보다 실질적으로 앞설 수도 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>암흑기를 피하기 위한 요구 점수는 넘어섰지만, 황금기에 진입하기 위해 필요한 점수가 부족한 경우에는 정상기에 진입합니다. 정상기에도 해당 시대의 집중 전략을 선택할 수 있지만, 다른 보너스나 페널티가 부여되진 않습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOLDEN_AGES_1_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>암흑기에는 특수한 암흑기 정책 또한 사용할 수 있습니다. 이러한 와일드카드 정책은 암흑기에서 벗어날 수 있는 옵션을 제공하지만, 대가가 따를 수 있습니다. 예를 들어 고립주의 정책은 국내 [ICON_TradeRoute] 교역로에 대한 보너스를 부여하지만, 개척자를 생산 또는 구매하거나 새 도시를 건설할 수는 없습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>충성심은 문명에 대한 도시의 헌신을 확인할 수 있는 척도입니다. 모든 도시에는 0~100의 충성심 값이 있으며, 여기에는 도시의 [ICON_Citizen] 시민이 얼마나 플레이어 문명의 일원으로 남고 싶어 하는지가 반영되어 있습니다.[NEWLINE]충성심이 75 아래로 떨어지면 도시의 산출량과 성장에 -25%의 페널티가 적용됩니다.[NEWLINE]충성심이 50 아래로 떨어지면 도시의 산출량 -50%, 성장에 -75%의 페널티가 적용됩니다.[NEWLINE]충성심이 25 아래로 떨어지면 도시의 산출량이 -100% 감소하며 인구 성장이 없어집니다.[NEWLINE]충성심이 0에 도달하면 도시가 소유주를 대상으로 반란을 일으키고 자유 도시가 됩니다.[NEWLINE]자유 도시는 어떤 문명에도 속하지 않으며 군사 침입에 대한 방어를 시도합니다. 자유 도시의 충성심이 0으로 떨어지면 독립에 대한 실험이 실패하고 문명에 대한 합류를 시도합니다. 자유 도시가 어떤 문명에 합류를 요청할지는 자유 도시가 독립 상태에 있는 동안 누가 가장 많은 영향력을 발휘했는지에 따라 다릅니다. 이 방식으로 자유 도시가 평화로운 방식으로 플레이어의 문명이나 다른 문명에 합류할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>충성심은 여러 요인에 따라 턴마다 변화하지만 가장 중요한 요인은 도시 또는 도시 근처에 거주하는 [ICON_Citizen] 인구의 영향력입니다. 플레이어 [ICON_Citizen] 인구의 영향력이 다른 문명의 영향력보다 큰 경우 도시의 충성심이 상승합니다(턴당 최대 +20). 다른 문명의 영향력이 더 큰 경우에는 도시의 충성심이 감소합니다(턴당 최대 -20). 각 [ICON_Citizen] 시민은 기본적으로 1의 영향력을 발휘하지만 이 수치는 바뀔 수 있습니다. 예를 들어 [ICON_Capital] 수도의 [ICON_Citizen] 시민은 1의 영향력을 추가로 발휘합니다. 황금기와 영웅기는 모든 [ICON_Citizen] 시민의 영향력이 0.5 상승하는 반면 암흑기에는 0.5의 영향력이 감소합니다. 이러한 [ICON_Citizen] 시민의 영향력은 9타일 이내의 도시에 영향을 미치지만 먼 타일당 효과는 10% 감소합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>도시의 [ICON_GOVERNOR] 총독과 만족도 수준 역시 도시의 턴당 충성심에 영향을 미치는 중요한 요인입니다.[NEWLINE][ICON_GOVERNOR] 총독은 배치되는 순간부터 충성심 +8을 올려줍니다.(정착하기 전이라도)[NEWLINE]쾌적도를 높게 유지하여 행복한 도시가 된다면 +3, 황홀한 도시라면 +6의 충성심을 얻습니다. 반대로 쾌적도가 낮아 불만족하거나(-3) 불행한 도시(-6)는 충성심을 잃습니다.[NEWLINE]또한, 군사력으로 정복된 도시는 원래 소유주에 대해 발생한 정복자의 적대감에 따라 충성심 페널티를 얻지만 점령 중 군사 유닛을 주둔시키면 충성심 +5의 효과를 얻어 이를 경감할 수 있습니다.[NEWLINE]도시에 식량이 부족하여 기근에 빠지면 턴당 충성심 -4가 적용됩니다.[NEWLINE]종교를 창시한 플레이어의 경우 도시가 해당 종교를 따를 경우 충성심 +3을 얻지만, 다른 플레이어의 종교를 따르면 턴당 충성심 -3을 잃게 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_LOYALTY_1_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>충성심 렌즈를 사용하면 다른 인근 도시의 영향력 원천을 비롯한 충성심 요인을 확인할 수 있습니다. 도시의 충성심에 영향을 미치는 요인에 대한 일체의 세부 정보는 도시 정보 패널의 충성심 및 총독 섹션에서 확인할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GOVERNORS_1_CHAPTER_CONTENT_PARA_7" Language="ko_KR">
+		<Text>총독 배정 변경:[NEWLINE]간혹 게임 플레이 도중 총독을 배정한 위치를 변경해야 할 때가 있습니다. 총독은 언제든지 다른 도시에 재배정할 수 있지만 다른 도시에 배정된 후에는 해당 도시에 정착할 때까지 시간이 소요됩니다. 이미 총독이 있는 도시에 총독이 배정된 경우 기존 총독은 도시에서 제거된 후 총독 목록에 다시 추가됩니다. 총독 목록에 추가된 총독은 새 위치에 언제든지 다시 배정할 수 있습니다.[NEWLINE][NEWLINE]총독은 문명 내의 도시에만 배정할 수 있지만 두 가지 예외가 있습니다. '외교관' 총독은 문명 내의 모든 도시뿐 아니라 도시 국가에도 배정할 수 있다는 특유성이 있습니다. 오스만 지도자 술레이만은 국내 도시 뿐 아니라 다른 주요 문명의 수도에도 배정할 수 있는 특유 총독인 '수상'을 보유하고 있습니다. '외교관'과 '수상' 모두 현재 플레이어가 전쟁 중인 국가에는 배정할 수 없습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ALLIANCES_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>동맹은 상이한 두 문명 간의 관계이며, 어떤 방식으로든 함께 협력하겠다는 상호적인 협의입니다. 동맹을 체결하려면 먼저 문명과 선포된 친선관계를 맺어야 하며, 두 문명 모두 공공 행정 사회 제도를 연구한 상태여야 합니다.[NEWLINE][NEWLINE]여러 동맹 유형이 있으며, 각 동맹은 유형에 따라 서로 다른 상호 혜택을 제공합니다. 레벨의 효과가 누적되기 때문에 동맹 레벨 3을 달성할 경우 레벨 1과 2의 효과까지 함께 얻습니다. 다른 플레이어와 동맹을 체결하면 턴마다 동맹 점수 1점을 얻습니다. 충분한 점수를 모으면 동맹 레벨이 상승하고 동맹으로부터 추가 혜택을 얻게 됩니다. 동맹에게 보내는 무역로가 있으면 턴당 0.25점을 추가로 얻을 수 있으며, 동맹이 플레이어에게 무역로를 보내도 턴당 0.25점을 추가로 얻을 수 있습니다. 교역을 진행하고 특정 정책을 슬롯에 배치하여 동맹 점수 획득 속도를 높일 수 있습니다.[NEWLINE][NEWLINE]모든 동맹은 유형과 상관없이 양쪽에 국경 개방 및 방위 협정을 제공합니다. 동맹국은 서로에게 전쟁을 선포할 수 없습니다.[NEWLINE][NEWLINE]한 문명과는 한 가지 유형의 동맹만 체결할 수 있습니다. 한 번 체결한 동맹 유형은 다른 문명과 체결할 수 없지만, 다른 유형의 동맹은 체결할 수 있습니다. 예를 들어 한국과 연구 동맹을 체결한 경우에는 크리와 새로운 연구 동맹을 체결할 수 없지만, 군사, 문화, 종교 또는 경제 동맹은 체결할 수 있습니다. 따라서 게임에서 체결할 수 있는 동맹의 수는 5개로 제한됩니다.[NEWLINE][NEWLINE]연구 동맹[NEWLINE][ICON_BULLET]1레벨: 동맹 간의 [ICON_TradeRoute] 교역로에서 추가 [ICON_Science] 과학을 제공합니다.[NEWLINE][ICON_BULLET]2레벨: 일반 속도에서 30턴마다 당신이 연구하지 않았지만 동맹국이 연구했거나 상승시킨 기술의 [ICON_TechBoosted] 유레카를 잠금 해제합니다.[NEWLINE][ICON_BULLET]3레벨: 당신 또는 동맹국 중 한 쪽이 완료한 기술을 연구 중이거나, 당신과 동맹국이 같은 기술을 연구 중인 경우 [ICON_SCIENCE] 과학 +10%를 얻습니다.[NEWLINE][NEWLINE]문화 동맹[NEWLINE][ICON_BULLET]1레벨: 서로에게 충성심 영향력을 가하지 않으며, 동맹 간의 [ICON_TradeRoute] 교역로에서 [ICON_CULTURE] 문화 보너스가 제공됩니다.[NEWLINE][ICON_BULLET]2레벨: 동맹국을 목적지로 출발하는 [ICON_TradeRoute] 교역로를 보유한 도시의 경우, 출발 도시의 각 [ICON_District] 특수지구마다 턴당 추가 [ICON_GreatPerson] 위인 점수를 부여합니다.[NEWLINE][ICON_BULLET]3레벨: 동맹국의 도시에서 [ICON_Tourism] 관광 +20%, [ICON_Culture] 문화 +10%를 얻습니다.[NEWLINE][NEWLINE]군사 동맹[NEWLINE][ICON_BULLET]1레벨: 두 동맹국이 함께 전쟁을 선포한 문명을 상대로 동맹국들이 [ICON_Strength] 전투력 보너스를 얻습니다.[NEWLINE][ICON_BULLET]2레벨: 동맹국들이 시야를 공유합니다. 동맹 중 하나가 전쟁 중일 경우 동맹국들이 군사 유닛에 대한 [ICON_Production] 생산 보너스 +15%를 얻습니다.[NEWLINE][ICON_BULLET]3레벨: 유닛이 무료 진급 보너스를 받은 상태로 시작합니다.[NEWLINE][NEWLINE]종교 동맹[NEWLINE][ICON_BULLET]1레벨: 동맹 도시가 상호 간에 종교 영향력을 가하지 않으며, 동맹 간의 [ICON_TradeRoute] 교역로에서 [ICON_Faith] 신앙 보너스가 제공됩니다.[NEWLINE][ICON_BULLET]2레벨: 두 동맹이 창시하지 않은 종교를 상대로 동맹국들이 [ICON_Religion] 종교 전투력 보너스 +10을 얻습니다.[NEWLINE][ICON_BULLET]3레벨: 동맹국의 종교를 따르는 [ICON_Citizen] 시민의 수마다 [ICON_Faith] 신앙 +1을 얻으며, 동맹국의 종교를 믿지 않는 도시에 종교 영향력 보너스를 얻습니다.[NEWLINE][NEWLINE]경제 동맹[NEWLINE][ICON_BULLET]1레벨: 동맹 간의 [ICON_TradeRoute] 교역로에서 [ICON_Gold] 금 보너스가 제공됩니다.[NEWLINE][ICON_BULLET]2레벨: 동맹이 종주국인 각 도시 국가마다 [ICON_ENVOY] 우호도 점수 1을 얻습니다.[NEWLINE][ICON_BULLET]3레벨: 동맹이 종주국인 모든 도시 국가의 종주국 보너스를 동맹이 공유합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_ALLIANCE_LV1_MILITARY_EFFECT_1" Language="ko_KR">
+		<Text>당신과 동맹국 모두와 전쟁 중인 플레이어를 상대로, [ICON_Strength] 전투력 +5</Text>
+	</Replace>
+	<Replace Tag="LOC_ALLIANCE_LV2_RELIGIOUS_EFFECT_1" Language="ko_KR">
+		<Text>동맹국의 종교가 아닌 다른 종교와 대항 시 [ICON_Religion] 신앙력 +10</Text>
+	</Replace>
+	<Replace Tag="LOC_ALLIANCE_LV2_CULTURAL_EFFECT_1" Language="ko_KR">
+		<Text>도시에서 동맹국으로 보낸 [ICON_TradeRoute] 교역로가 있으면 출발 도시의 [ICON_District] 특수지구들에서 턴당 추가 [ICON_GreatPerson] 위인 점수 1점을 부여합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_ALLIANCE_LV2_ECONOMIC_EFFECT_1" Language="ko_KR">
+      <Text>동맹국이 종주국인 각 도시 국가마다 [ICON_Envoy] 우호도 점수 보너스 +1</Text>
+    </Replace>
+	<Replace Tag="LOC_ALLIANCE_LV3_RESEARCH_EFFECT_1" Language="ko_KR">
+		<Text>당신 또는 동맹국 중 한 쪽이 완료한 기술을 연구 중이거나, 당신과 동맹국이 같은 기술을 연구 중인 경우 [ICON_SCIENCE] 과학 +10%</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>게임 내 비상은 다음과 같이 이루어집니다.[NEWLINE][NEWLINE][ICON_BULLET]군사 비상: 일부 승리 유형에서 선두를 달리고 있는 문명이 다른 문명의 도시를 갓 점령한 경우입니다. 비상 구성원은 대상으로부터 도시를 점령해야 합니다. 비상 구성원 유닛은 대상의 영토에서 [ICON_Movement] 이동력 보너스 +1을 얻으며, 비상 구성원은 서로 간에 평화, 국경 개방 및 시야 공유가 이루어집니다. 모든 비상 구성원은 대상과의 전쟁에 돌입하며, 비상 구성원 유닛과 전투 시, 대상 유닛의 [ICON_Strength] 전투력은 -2 감소합니다. 비상 구성원이 비상을 성공으로 이끌 경우, 향후 대상의 영토에서 체력 회복 보너스 +5를 얻습니다. 비상 종료 전까지 비상 구성원이 충분한 수의 도시를 점령하지 못하면 대상이 승리하고, 대상은 도시의 원거리 [ICON_Strength] 전투력에 대한 영구적인 보너스를 얻습니다. [NEWLINE][NEWLINE][ICON_BULLET]도시 국가 비상: 어느 한 문명이 도시 국가를 점령 및 차지한 경우입니다. 비상 구성원은 도시 국가를 해방 시켜야 합니다. 모든 비상 구성원은 대상과의 전쟁에 돌입하며, 비상 구성원은 서로 간에 평화, 국경 개방 및 시야 공유가 이루어집니다. 비상 구성원이 도시 국가를 해방시키면, 도시 국가의 각 [ICON_ENVOY] 사절에 대해 턴당 [ICON_GOLD] 금을 얻습니다. 대상이 도시 국가에 대한 지배력을 유지하는 경우 대상이 승리하고, 대상은 도시 국가의 각 [ICON_TradeRoute] 교역로에 대해 턴당 [ICON_GOLD] 금 보너스를 얻습니다. [NEWLINE][NEWLINE][ICON_BULLET]종교 비상: 어느 한 문명이 종교 전파 행동을 통해 다른 종교의 성도를 자신의 종교로 개종한 경우입니다. 비상 구성원은 여러 턴에 걸쳐 비상이 종료되기 전에 성도를 이 새로운 종교로부터 개종시켜야 합니다. 성공하면 각 비상 구성원은 성유물을 얻습니다. 비상 구성원이 비상이 끝나기 전에 적절한 수의 턴 동안 성도를 새 종교로부터 개종 시키지 못하는 경우, 대상이 승리하고, 대상의 종교는 폭발적인 영향력을 가지게 됩니다.[NEWLINE][NEWLINE][ICON_BULLET]핵 비상: 어느 한 문명이 도시에 핵무기를 사용한 경우입니다. 비상 구성원은 대상으로부터 도시를 점령해야 합니다. 비상 구성원 유닛은 대상의 영토에서 [ICON_Movement] 이동력 보너스 +1을 얻으며, 비상 구성원은 서로 간에 평화, 국경 개방 및 시야 공유가 이루어집니다. 모든 비상 구성원은 대상과 전쟁에 돌입하며, 비상 구성원 유닛과 전투 시, 대상 유닛의 [ICON_Strength] 전투력은 -2 감소합니다. 비상 구성원이 비상을 성공으로 이끌 경우, 대상의 군사 유닛은 비상 구성원과 전투 시, 영구적으로 -3의 더 큰 [ICON_Strength] 전투력 페널티를 가지게 됩니다. 비상 구성원이 실패하면, 모든 비상 구성원 도시는 충성심 영향력을 1만큼 덜 발휘합니다.[NEWLINE][NEWLINE][ICON_BULLET]배신 비상: 어느 한 문명이 높은 동맹 레벨을 유지했던 문명을 상대로 전쟁을 선포한 경우입니다. 비상 구성원은 대상으로부터 도시를 점령해야 합니다. 비상 구성원 유닛은 대상의 영토에서 [ICON_Movement] 이동력 보너스 +1을 얻으며, 비상 구성원은 서로 간에 평화, 국경 개방 및 시야 공유가 이루어집니다. 모든 비상 구성원은 대상과의 전쟁에 돌입하며, 대상과 전투 시, 대상 유닛의 [ICON_Strength] 전투력이 -3 감소합니다. 비상 구성원과 대상 간에 연결된 [ICON_TradeRoute] 교역로가 취소되고, 비상 구성원 서로 간 연결된 [ICON_TradeRoute] 교역로에서 [ICON_PRODUCTION] 생산력 +2가 제공됩니다. 비상 구성원이 비상을 성공으로 이끌 경우, 대상의 군사 유닛은 비상 구성원과 전투 시, 영구적으로 [ICON_Strength] 전투력 페널티 -3을 받습니다. 비상 구성원이 비상이 종료될 때까지 충분한 수의 도시를 점령하지 못하면 대상이 승리하고, 이 경우 비상 구성원과 전투 시의 대상의 전쟁 피로도가 영구적으로 감소합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_EMERGENCY_ALLIANCES_1_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>문명의 비상 참여 자격은 게임 내 다른 문명 및 도시 국가에 대한 외교 관계에 따라 결정됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_EMERGENCY_TARGET_REWARD_DESCRIPTION_MILITARY_CITY_STRIKE" Language="ko_KR">
+		<Text>도시 원거리 공격으로 비상 구성원 유닛 공격시 대상은 [ICON_Strength] 전투력 +2를 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FREE_CITIES_1_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>자유 도시는 충성심을 잃고 본래 문명을 떠난 도시입니다. 자유 도시는 게임의 주요 문명 중 하나와 다시 합류하려고 하며 도시 국가와 다릅니다. 자유 도시는 일반 도시와 마찬가지로 유지할 충성심을 가지고 있고, 다른 문명의 충성심 영향력을 받습니다. 충성심이 0으로 떨어진 자유 도시는 자유 도시가 독립한 이후로 가장 많은 충성심 영향력을 발휘한 문명에 합류합니다. 즉, 자신의 문명에 자유 도시를 끌어들이기 위해서는 다른 문명과 경쟁해야 합니다. 충성심 영향력을 극대화할 경우 가장 많은 충성심을 모아 도시를 확보할 수 있는 가능성이 높아집니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_FREE_CITIES_1_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>자유 도시는 약탈당한 시설을 수리하고 유닛을 생산하여 도시를 방어하며, 자체 방어를 위한 성벽을 건설할 수 있습니다. 어느 한 문명이 자유 도시를 공격할 경우, 자유 도시는 해당 문명의 도시에 보복을 시도할 것입니다. 이와 같은 경우가 아니라면, 자유 도시의 시민은 자체적인 활동을 추구하며 전 세계의 어떤 문명이 자신들에게 가장 매력적으로 다가올지 기다립니다.</Text>
+	</Replace>
+	<!-- Civilopedia Ex2 -->
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_POWER_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>도시의 건물이 최고의 성능을 발휘하려면 [ICON_Power] 전력이 필요합니다. 그리고 전력은 산업 시대와 그 이후에 특히 중요합니다. 전력이 충분하지 않은 도시는 생산도 잘 하지 못합니다. 잘 작동하는 도시라면 전력도 충분하게 공급되고 있을 것입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_POWER_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>필요한 전력을 충분히 공급할 수 있는 도시는 [ICON_Power] 전력 공급으로 간주됩니다. 필요한 전력을 충분히 공급할 수 없는 도시는 [ICON_PowerInsufficient] 전력 부족으로 간주됩니다. 도시는 둘 중 하나의 상태이며, 일부 건물에만 전력을 제공하고 일부는 제공되지 않게 할 수는 없습니다. 도시가 전력 부족인 경우 전력이 필요한 건물은 정상적인 생산량의 절반 미만을 생산합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_POWER_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>[ICON_RESOURCE_COAL] 석탄, [ICON_RESOURCE_OIL] 석유 및 [ICON_RESOURCE_URANIUM] 우라늄과 같은 자원으로 전력을 생산합니다. 플레이어가 이 자원을 제공하는 시설이 있고, 산업구역에 적절한 종류의 발전소를 건설하면 도시에서는 비축된 자원을 전력으로 자동 변환합니다. 발전소는 6타일 범위 내에서 필요한 모든 도시에 전력을 공급할 수 있습니다. 그러나 석탄, 석유 또는 우라늄을 사용하여 전력을 생산하면 지구 온난화가 발생할 수 있으므로 이 전력 생산 방식을 계속하려면 환경에 장기적인 부담이 될 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_CLIMATE_CHANGE_PARA_2" Language="ko_KR">
+		<Text>해안 지형은 네 개의 수위 중 하나로 표시됩니다.[NEWLINE][ICON_BULLET]1미터[NEWLINE][ICON_BULLET]2미터[NEWLINE][ICON_BULLET]3미터[NEWLINE][ICON_BULLET]해안 침수의 영향을 받지 않음.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_CLIMATE_CHANGE_PARA_4" Language="ko_KR">
+		<Text>세계의 이산화탄소 즉, CO2 수치가 증가함에 따라 폭풍, 강 홍수 및 가뭄 발생 가능성이 증가합니다. 또한, 이러한 현상은 CO2 농도가 낮을 때보다 더 심각할 수 있습니다. 기후 변화가 최고 수준에 이르면 사막화가 발생하기 시작합니다. 폭풍과 홍수가 발생하면 더 이상 생산량을 남기지 않으며 화산, 홍수 또는 폭풍으로부터 얻은 초기 비옥함은 폭풍과 가뭄으로 사라질 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_NUCLEAR_ACCIDENTS_PARA_2" Language="ko_KR">
+		<Text>원자력 발전소가 완성되면, 당분간의 턴 동안에는 문제 없이 [Icon_Power] 전력을 공급합니다. 원자력 발전소가 노후화되면 핵 사고가 발생할 확률이 증가합니다. 고향 도시의 프로젝트로 원자력 발전소에 대한 정비를 시행하여 자신을 보호할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_NUCLEAR_ACCIDENTS_PARA_3" Language="ko_KR">
+		<Text>핵 사고의 심각도는 세 단계로 나뉘며, 방사성 증기 유출, 방사능 유출, 노심 융해 순서로 심각도가 높습니다. 이런 사고가 발생하면 핵무기가 폭발한 경우처럼 방사능이 유출되고 타일에 방사능 낙진이 덮일 수 있습니다. 또한 시설, 건물, 유닛과 인구에 피해가 발생할 수도 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GRIEVANCES_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>[ICON_STAT_GRIEVANCE] 적대감은 게임 내 다른 문명의 바람에 반하는 행위나 적대적인 행위를 통해 누적되는 외교 페널티입니다. 각 문명은 다른 각 문명에 대한 [ICON_STAT_GRIEVANCE] 적대감을 기억하며, 다른 문명과 해당 문명의 외교 옵션을 얼마나 호의적으로 바라볼지 결정할 때 이를 고려합니다. 플레이어에 대한 [ICON_STAT_GRIEVANCE] 적대감이 높은 문명의 도시는 플레이어에 의한 충성심 영향력을 덜 받으며, 플레이어를 호의적으로 대할 가능성이 적고, 계속해서 적대감이 쌓이면 다른 제3자 문명 역시 플레이어를 전쟁광으로 여길 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GRIEVANCES_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>대부분의 [ICON_STAT_GRIEVANCE] 적대감은 여러 행동들의 결과가 큰 총합을 이루어 생성되지만, 적 도시를 소유할 경우 턴마다 특정한 양의 적대감이 생성되며, 적의 [ICON_Capital] 수도를 소유하고 있다면 턴당 [ICON_STAT_GRIEVANCE] 적대감이 3씩 증가합니다.[NEWLINE][NEWLINE]문명 간의 평화가 지속되는 기간에는 턴마다 [ICON_STAT_GRIEVANCE] 적대감이 0을 향해 감소합니다. 고대 시대에는 [ICON_STAT_GRIEVANCE] 적대감이 턴당 10씩 빠르게 감소하지만 시대가 지날 때마다 감소하는 턴당 적대감이 1씩 줄어들어 적대감이 느리게 감소합니다. 예를 들어 고전 시대에는 턴당 9, 중세 시대에는 턴당 8씩 감소하는 식입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GRIEVANCES_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>[ICON_STAT_GRIEVANCE] 적대감은 적 도시를 점령하거나 전쟁을 선포할 때 가장 많이 생성됩니다. 개전 이유를 사용하면 전쟁 도중의 행위로 생성된 [ICON_STAT_GRIEVANCE] 적대감이 어느 정도 완화됩니다. 상대의 도시를 점령할 때와 평화 협상에서 양도받을 때 각각 최대 50의 [ICON_STAT_GRIEVANCE] 적대감을 얻으며 개전 이유과 도시의 규모에 따라 수치는 작아질 수 있습니다. 상대의 도시를 파괴하면 도시 점령할 때의 3배의 [ICON_STAT_GRIEVANCE] 적대감 페널티를 얻습니다. 도시 국가에 전쟁을 선포하면 해당 도시 국가와 만난 적이 있는 모든 문명이 플레이어에게 [ICON_STAT_GRIEVANCE] 적대감 50을 가지며, 해당 도시 국가의 종주국 문명은 [ICON_STAT_GRIEVANCE] 적대감 100을 가집니다. 도시 국가를 정복하면 해당 도시 국가와 만난 적이 있는 다른 모든 문명이 플레이어에 대한 [ICON_STAT_GRIEVANCE] 적대감 50을 가지며, 도시 국가를 파괴하면 [ICON_STAT_GRIEVANCE] 적대감 100을 얻습니다.[NEWLINE][NEWLINE]특정 문명을 비난하면 플레이어에 대한 [ICON_STAT_GRIEVANCE] 적대감이 25 생성됩니다. 다른 문명의 요청을 무시하거나 거절할 경우 플레이어에 대한 해당 문명의 [ICON_STAT_GRIEVANCE] 적대감이 25 증가하며 지속적으로 같은 행동을 하면 25씩 적대감이 추가됩니다. 하지만 요청을 들어주기로 약속했다가 어길 경우에는 [ICON_STAT_GRIEVANCE] 적대감 100으로 더 높은 수준의 적대감이 생성됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_GRIEVANCES_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>또한 플레이어에게 분개한 문명과 관계를 형성하고 있는 제3자 또한 플레이어에게 [ICON_STAT_GRIEVANCE] 적대감을 가집니다. 제3자가 동맹국이라면 50%, 친선 관계라면 25%의 [ICON_STAT_GRIEVANCE] 적대감을 얻습니다. 예를 들어 플레이어가 미국에게 [ICON_STAT_GRIEVANCE] 적대감을 얻을 행동을 했고 미국이 영국과 동맹을 맺고 있을 경우, 영국 또한 플레이어에게 미국이 받은 [ICON_STAT_GRIEVANCE] 적대감의 50%만큼을 가집니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_CITIES_3_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>개척자를 선택하면 최적 도시 위치들이 지도에 아이콘으로 표시됩니다. 추가로, 두 번째 개척자부터는 개척자마다 개척자 렌즈를 보여줍니다. 이를 통해 지도에서 도시를 위한 가장 좋은 담수 원천의 위치와 이용 불가 타일에 대한 정보를 얻을 수 있습니다. 음수의 충성심 마커가 있는 위치는 다른 문명에 충성심을 가지게 되므로 조심해야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLO_12_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>동맹국: 동맹에 대해서는 자체적으로 문명 백과사전에 자세하게 설명된 항목이 있습니다. 동맹은 선포된 친선관계 사이에만 체결할 수 있으며, 동맹에 따른 혜택뿐만 아니라 파트너 간의 국경 개방 및 방위 협정까지 체결합니다. 동맹을 체결한 문명은 서로에게 전쟁을 선포할 수 없습니다. 동맹을 체결하려면 공공 행정 사회 제도를 보유해야 합니다.[NEWLINE][NEWLINE]선포된 친선관계: 지도자와 친선관계를 선포한 경우 서로에 전쟁을 선포할 수 없으며 서로 간의 거래에 보다 유리합니다. 동맹을 맺기 위해서는 이 관계가 필요합니다.[NEWLINE][NEWLINE]우호적: 이는 상대 지도자가 플레이어에 대해 긍정적인 견해를 갖고 있음을 의미합니다. 그들과의 거래가 유리할 가능성이 있습니다.[NEWLINE][NEWLINE]중립적: 플레이어가 해당 지도자를 감탄하게 하거나 마음 상하게 한 적이 없습니다. 그들과의 상호 작용은 일반적입니다.[NEWLINE][NEWLINE]우호적이지 않음: 어떤 이유에서든지 해당 지도자를 마음 상하게 한 적이 있습니다. 그들과의 거래는 불리할 것입니다. 플레이어가 그들에게 요구를 할 수 있습니다.[NEWLINE][NEWLINE]공개 비난: 해당 지도자는 세계의 다른 지도자들에게 플레이어가 그들을 불쾌하게 했음을 알렸습니다. 거래해 준다고 하더라도 거래가 불리할 것입니다. 그들에게 공식 전쟁을 선포할 수 있고 요구를 할 수 있습니다.[NEWLINE][NEWLINE]전쟁 중: 공개적 적대행위가 일어났고 이 지도자를 공격하거나 침략할 수 있지만, 적대감 및 전쟁 피로도 페널티가 축적됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_FAVOR_PARA_1" Language="ko_KR">
+		<Text>[ICON_Favor] 외교적 환심은 세계 의회에서 사용되는 화폐로, 외교 승리 달성을 위한 열쇠이자 세계 의회의 합의안 투표가 본인에게 유리하게 진행되도록 해줍니다. 외교적 환심은 정치적 영향력이나 채무를 나타냅니다. 플레이어는 과거의 외교 행위를 사용하여 세계 의회에 영향력을 발휘하거나, 다른 플레이어의 약속을 끌어내거나, 비상을 요청하거나, 심지어는 [ICON_Favor] 외교적 환심을 원하는 플레이어와 거래하여 재무적 이점을 얻을 수도 있습니다. 플레이어는 다른 문명과의 긍정적인 상호 작용, 그리고 세상 전체를 이롭게 하는 행동을 통해 [ICON_Favor] 외교적 환심을 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_FAVOR_PARA_2" Language="ko_KR">
+		<Text>일부 행동은 지속적인 소량의 [ICON_Favor] 외교적 환심을 제공합니다.[NEWLINE][ICON_BULLET]현재 정부 단계에 해당하는 턴당 [ICON_Favor] 외교적 환심을 얻습니다. (ex. 2단계 정부인 군주제를 채택하면 턴당 [ICON_Favor] 외교적 환심 +2)[NEWLINE][ICON_BULLET]자신이 종주국인 각 도시 국가마다 턴당 [ICON_Favor] 외교적 환심 +1을 얻습니다.[NEWLINE][ICON_BULLET]다른 문명과의 동맹 체결이 활성화되어 있을 경우 턴당 [ICON_Favor] 외교적 환심이 생성되며, 동맹 레벨과 동일한 수치만큼 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_FAVOR_PARA_3" Language="ko_KR">
+		<Text>하지만 다음과 같은 일부 행동은 [ICON_Favor] 외교적 환심 획득량을 감소시킵니다. [NEWLINE][ICON_BULLET]다른 국가들과 비교한 CO2 배출량에 따라 턴당 [ICON_Favor] 외교적 환심을 잃습니다.[NEWLINE][ICON_BULLET]전 세계가 플레이어에게 품고 있는 [ICON_Grievance] 적대감의 양에 따라 턴당 [ICON_Favor] 외교적 환심을 잃습니다. ([ICON_Grievance] 적대감 200 이상이면 턴당 -1, 이후 [ICON_Grievance] 적대감 50마다 -1)[NEWLINE][ICON_BULLET]점령한 원래 수도 수에 따라 턴당 [ICON_Favor] 외교적 환심 -5씩을 잃습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_FAVOR_PARA_4" Language="ko_KR">
+		<Text>그 외 아래 행동들은 한 번에 대량의 [ICON_Favor] 외교적 환심을 생성합니다. [NEWLINE][ICON_BULLET]도시 국가를 다른 문명에서 해방하는 경우 200[NEWLINE][ICON_BULLET]도시를 한 문명에서 해방하여 원래 문명에 반환하는 경우 100[NEWLINE][ICON_BULLET]완전히 멸망한 플레이어의 도시를 해방하여 해당 플레이어를 게임에 복귀시키는 경우 300[NEWLINE][ICON_BULLET]비상 및 점수 경쟁에서 일정 수준의 점수를 달성하는 경우</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_FAVOR_PARA_5" Language="ko_KR">
+		<Text>플레이어가 [ICON_Favor] 외교적 환심을 소비했지만 세계 의회에서 안건이 통과하지 못하거나 혹은 다른 문명에게 약속 요청을 했으나 거절당한 경우 소비한 일체의 외교적 환심이 다음 세션에 환급됩니다. 합의안이 통과는 되었지만 플레이어가 다른 선택지에 [ICON_Favor] 외교적 환심을 소비하여 투표했다면 소비한 [ICON_Favor] 외교적 환심의 절반이 환급됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_RESOLUTIONS_PARA_1" Language="ko_KR">
+		<Text>합의안은 세계 의회에서 체결된 공동 협정으로, 게임의 규칙을 변경합니다. 플레이어는 [ICON_Favor] 외교적 환심을 사용하여 현재 시대와 관련되어 있는 자동 생성된 합의안에 투표할 수 있습니다. 합의안에 투표할 때는 잠재적인 대상을 선택하고 대상이 영향을 받는 방식에 관한 두 가지 옵션 중에 선택하게 됩니다. 가장 많은 투표를 받은 옵션은 세계 의회의 다음 세션이 열릴 때까지 모든 플레이어에게 적용됩니다.[NEWLINE][NEWLINE]투표가 동률인 경우, 합의안에 투표할 때 가장 높은 비율의 [ICON_Favor] 외교적 환심을 사용한 문명이 승리합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_WORLD_CONGRESS_CHAPTER_DISCUSSIONS_PARA_1" Language="ko_KR">
+		<Text>점수 경쟁은 세계에 도움이 되는 이벤트와 프로젝트를 통해 문명이 존경을 획득할 기회입니다. 여기에는 세계 박람회와 기후 협정 등이 포함됩니다. 시행되면 점수 경쟁에 동의한 모든 플레이어가 그에 기여하기 위해 경쟁합니다. 가장 많이 기여한 플레이어는 매력적인 보상을 획득합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLOMATIC_VICTORY_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>외교 승리는 세계 의회에 숙달하여, 신뢰할 수 있는 친구, 공공 이익의 수호자 및 탁월한 협상가라는 평판을 얻은 문명이 달성할 수 있습니다. 상호 이익을 추구하는 플레이 스타일을 통해 [ICON_Favor] 외교적 환심을 획득하고 이를 행사하여 승자의 기준에 도달할 때까지 외교 승리 점수를 모으십시오. 외교 승리를 위한 기준은 외교 승리 점수 20점입니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLOMATIC_VICTORY_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>세계 의회가 소집되었을 때, 플레이어가 투표한 안건이 통과하면 외교 승리 점수를 얻습니다. 승리 목표/옵션 조합에 투표하기 위해 다른 플레이어와 함께 팀을 구성하거나 의회에 자신의 [ICON_Favor] 외교적 환심을 사용함으로써 강하게 설득할 수 있습니다. 플레이어가 투표한 옵션과 목표가 통과될 때마다 외교 승리 점수 1점을 받게 됩니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLOMATIC_VICTORY_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>세계 의회가 진행되다 보면 결국에는 외교 승리를 위한 여러 합의안이 나타납니다. 이런 합의안에서는 특정 문명에게 외교 승리 점수를 부여하거나 차감하는 것을 제안합니다. [ICON_Favor] 외교적 환심을 사용하여 본인이나 동맹이 승리에 다가갈 수 있도록 투표하거나 다른 효과를 사용하여 적을 방해하십시오.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DIPLOMATIC_VICTORY_CHAPTER_CONTENT_PARA_5" Language="ko_KR">
+		<Text>충분한 외교 승리 점수를 획득한 단일 문명은 즉시 외교 승리를 달성합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_1" Language="ko_KR">
+		<Text>과학 승리는 외계 행성에 이주지를 설립한 최초의 플레이어에 의해 달성됩니다. 플레이어는 점점 더 어려워지는 일련의 프로젝트를 완료해야 하며 그 난이도는 외계 행성 탐험대 프로젝트에서 최고점에 달합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_2" Language="ko_KR">
+		<Text>우선, 플레이어는 우주 공항 특수지구가 있는 도시에서 인공위성 프로젝트를 완료해야 합니다. 다음으로, 플레이어는 달 상륙 프로젝트를 완료하여야 하며, 그 다음 화성 이주지 프로젝트를 완료해야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_3" Language="ko_KR">
+		<Text>과학 승리의 마지막 단계는 외계 행성 탐험대입니다. 이 프로젝트가 완료되면, 플레이어는 매 턴마다 과학 승리를 향한 점수를 얻기 시작합니다. 승리를 위한 요구 점수는 게임 속도에 따라 다릅니다. 플레이어는 추가적인 프로젝트를 완료하여 턴마다 얻는 점수를 늘릴 수 있습니다. 라그레인지 레이저 스테이션 및 육상 레이저 스테이션 모두 매 턴마다 목표치를 향한 추가 점수를 제공합니다. 플레이어가 세계 의회에서 국제 우주 정거장 프로젝트의 승자라면 매 턴마다 과학 승리를 위한 요구 점수를 받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_VICTORY_3_CHAPTER_CONTENT_PARA_4" Language="ko_KR">
+		<Text>외계 행성 탐험대가 출발하고 나면, 플레이어가 과학 승리를 달성하지 못하도록 막는 방법은 다른 종류의 승리를 먼저 쟁취하거나 해당 플레이어를 정복하는 것 뿐입니다.</Text>
+	</Replace>
+  </LocalizedText>
+</GameData>

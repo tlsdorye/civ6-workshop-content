@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- GameData1 -->
+<!-- Author: 02925 -->
+<!-- DateCreated: 9/10/2024 11:38:48 AM -->
+<GameData>
+  <LocalizedText>
+	<!-- Caesar -->
+	  <Replace Tag="LOC_TRAIT_LEADER_CAESAR_DESCRIPTION" Language="ko_KR">
+		  <Text>어떤 도시를 처음 정복할 때마다, 혹은 야만인 전초기지에서 [ICON_GOLD] 금을 획득할 때 [ICON_GOLD] 금 +300을 얻습니다. 주조 연구 완료 후에는 얻는 [ICON_GOLD] 금이 500이 되며, 강철 연구 완료 후에는 700이 됩니다(일반 속도 기준). 야만인 상대 시 [ICON_Strength] 전투력 +5를 받으며 항상 일반 경험치를 얻습니다.</Text>
+	  </Replace>	  
+	  
+	<!-- GreatNegotiators -->
+	<Replace Tag="LOC_TRAIT_LEADER_LINCOLN_EXPANSION_DESCRIPTION" Language="ko_KR">
+      <Text>산업구역이 [ICON_Amenities] 쾌적도 +2 및 턴당 충성심 +3을 제공하지만, 재배지는 턴당 충성심 -2를 제공합니다. 산업구역 및 산업구역 건물을 건설하면 무료 근접 유닛을 받습니다. 이 무료 유닛은 생성 시 혹은 유지하는 데 자원이 필요하지 않으며 [ICON_Strength] 전투력 +5를 받습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_NZINGA_MBANDE_DESCRIPTION" Language="ko_KR">
+	  <Text>[ICON_Capital] 수도와 같은 대륙에 있는 도시([ICON_Capital] 수도도 포함)는 생산량 +10%를 받고, 다른 대륙에 있는 도시는 -15%를 받습니다.</Text>
+	</Replace>
+
+	<!-- GreatWarlords -->
+	<Replace Tag="LOC_TRAIT_LEADER_TOKUGAWA_XP_DESCRIPTION" Language="ko_KR">
+		<Text>국제 [ICON_TradeRoute] 교역로의 산출량과 [ICON_Tourism] 관광이 -25% 감소하지만, 국내 [ICON_TradeRoute] 교역로는 목적지 도시에 있는 각 전문 특수지구당 [ICON_Culture] 문화 +1, [ICON_Science] 과학 +1 및 [ICON_Gold] 금 +2를 제공합니다. 일본의 [ICON_Capital] 수도에서 6타일 이내에 있는 도시는 충성심이 100%이고 비행을 연구한 뒤 특수지구마다 [ICON_Tourism] 관광 +1을 받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_SULEIMAN_ALT_DESCRIPTION" Language="ko_KR">
+      <Text>[ICON_GLORY_GOLDEN_AGE] 황금기나 영웅기 중에 [Icon_Science] 과학과 [Icon_Culture] 문화가 +15% 증가합니다. [ICON_GLORY_GOLDEN_AGE] 황금기나 영웅기가 아닐 때 마찬가지로 [ICON_GLORY_GOLDEN_AGE] 황금기나 영웅기가 아닌 문명을 상대로 [ICON_Strength] 전투력이 +4 증가합니다.</Text>
+    </Replace>
+
+	<!-- GreatBuilders -->
+	<Replace Tag="LOC_TRAIT_LEADER_SEJONG_DESCRIPTION" Language="ko_KR">
+      <Text>새로운 시대의 첫 번째 기술을 완료할 때, 플레이어의 턴당 [ICON_SCIENCE] 과학의 2배에 해당하는 [ICON_CULTURE] 문화를 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_SEJONG_LEADING" Language="ko_KR">
+		<Text>세종대왕은 당신의 높은 과학과 문화에 낙담함</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_LUDWIG_DESCRIPTION" Language="ko_KR">
+		<Text>불가사의(완성되지 않은 경우 포함)가 각 인접한 특수지구마다 [ICON_CULTURE] 문화 +2를 얻습니다. 이 [ICON_CULTURE] 문화는 도시 생산량에 표시됩니다. 모든 [ICON_CULTURE] 문화 인접 보너스는 성을 연구한 후 [ICON_TOURISM] 관광을 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_THEODORA_DESCRIPTION" Language="ko_KR">
+      <Text>성지가 인접 보너스에 해당하는 [ICON_CULTURE] 문화를 제공합니다. 농장은 히포드롬과 성지에 [ICON_FAITH] 신앙 인접 보너스 +1을 제공합니다.</Text>
+    </Replace>
+
+	<!-- RulersOfTheSahara -->
+	<Replace Tag="LOC_TRAIT_LEADER_CLEOPATRA_ALT_DESCRIPTION" Language="ko_KR">
+		<Text>범람원 위의 자원이 [ICON_FOOD] 식량 +1 및 [ICON_CULTURE] 문화 +1을 받습니다. 소유한 범람원 타일이 인접 타일에 원래의 -1 대신 매력도 +1을 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_SUNDIATA_KEITA_DESCRIPTION" Language="ko_KR">
+		<Text>위인 영입에 드는 [ICON_GOLD] 금 비용이 20% 감소하고 말리가 건설한 도시의 시장이 [ICON_GreatWork_WRITING] 걸작 저서 슬롯 2개를 얻습니다. [ICON_GreatWork_WRITING] 걸작 저서가 [ICON_GOLD] 금 +4 및 [ICON_PRODUCTION] 생산력 +2를 제공합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_RAMSES_DESCRIPTION" Language="ko_KR">
+      <Text>건물 건설 완료 시 건설 비용의 15%, 불가사의 완공 시 건설 비용의 30%에 해당하는 [ICON_CULTURE] 문화를 얻습니다.</Text>
+    </Replace>
+
+	<!-- RulersOfEngland -->
+	<Replace Tag="LOC_TRAIT_LEADER_ELIZABETH_DESCRIPTION" Language="ko_KR">
+	  <Text>플레이어의 첫 번째 [ICON_GreatAdmiral] 위대한 제독을 획득하면 영국의 [ICON_TradeRoute] 교역로 최대치가 2만큼 증가합니다. 도시 국가와 연결된 [ICON_TradeRoute] 교역로는 교역 시작 도시의 전문 특수지구마다 [ICON_GOLD] 금 +3을 제공합니다. 해상 유닛을 통한 [ICON_TradeRoute] 교역로 약탈 수확량이 +100% 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_VICTORIA_ALT_DESCRIPTION" Language="ko_KR">
+      <Text>도시에 있는 각 산업구역 건물마다 해당 도시의 [ICON_PRODUCTION] 생산력이 10%씩 증가합니다. 모든 전략 자원이 [ICON_PRODUCTION] 생산력 +2를 제공합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_HARALD_ALT_XP_DESCRIPTION" Language="ko_KR">
+		<Text>모든 유닛의 [ICON_GOLD] 금 유지 비용이 2 감소합니다. 유닛 징병에 드는 비용이 75% 감소하고 징병된 유닛이 적 처치 시, 적 [ICON_STRENGTH] 전투력의 50%에 준하는 [ICON_CULTURE] 문화와 [ICON_FAITH] 신앙, [ICON_SCIENCE] 과학을 받습니다(일반 속도 기준). 목조교회에서 턴당 우호도 점수 +1을 얻습니다.</Text>
+	</Replace>
+
+	<!-- RulersOfChina -->
+	<Replace Tag="LOC_TRAIT_LEADER_WU_ZETIAN_DESCRIPTION" Language="ko_KR">
+		<Text>모든 공격 스파이 임무가 1레벨 상승한 상태로 진행됩니다. 공격 스파이 임무가 성공할 때마다 대상 도시가 그 턴에 획득한 [ICON_Faith] 신앙, [ICON_Culture] 문화, 그리고 [ICON_SCIENCE] 과학의 100% 또한 획득합니다. 방어술을 발견하면 무료 스파이 1명을 얻고 스파이 최대치가 증가합니다. [ICON_Faith] 신앙으로 스파이를 구매할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_YONGLE_XP_DESCRIPTION" Language="ko_KR">
+      <Text>모든 도시가 도시 [Icon_Production] 생산력의 50%를 [Icon_Food] 식량 또는 [Icon_Faith] 신앙으로, 혹은 100%를 [Icon_GOLD] 금으로 전환할 수 있는 프로젝트들을 받습니다. 인구가 10 이상인 도시는 턴마다 도시의 인구당 [Icon_Gold] 금 +2, [Icon_Science] 과학 +1 및 [Icon_Culture] 문화 +1을 받습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_QIN_MELEE_UNITS_DESCRIPTION" Language="ko_KR">
+      <Text>이 유닛은 인접한 야만인을 플레이어 편으로 전향시킬 수 있는 행동을 할 수 있지만, 이 행동을 하면 이 유닛은 제거됩니다. (진시황(통일한 자))</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_DESCRIPTION_NEGATIVE_INCOME" Language="ko_KR">
+      <Text>당신의 수입보다 지출이 많은 것에 슬퍼함</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

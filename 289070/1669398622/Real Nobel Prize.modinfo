@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="57E5BEEB-45BF-7F77-6062-46F233B1973F" version="1">
+  <Properties>
+    <Name>Real Nobel Prize</Name>
+    <Description>Nobel Prize competition is always available.[NEWLINE][NEWLINE]Version 1.0/</Description>
+    <Teaser>Nobel Prize competition is always available.</Teaser>
+    <Authors>Infixo</Authors>
+    <SupportsMultiplayer>1</SupportsMultiplayer>
+	<CompatibleVersions>2.0</CompatibleVersions>
+  </Properties>
+  <Dependencies>
+    <Mod id="4873eb62-8ccc-4574-b784-dda455e74e68" title="Expansion: Gathering Storm"/>
+  </Dependencies>
+  <InGameActions>
+    <UpdateDatabase id="RNP_Database">
+      <Properties>
+        <LoadOrder>100</LoadOrder>
+      </Properties>
+      <File>RealNobelPrize.sql</File>
+    </UpdateDatabase>
+  </InGameActions>
+  <Files>
+    <File>RealNobelPrize.sql</File>
+  </Files>
+</Mod>

@@ -1,0 +1,457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <LocalizedText>
+	<!-- GranColombia_Maya -->
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_MAYAB_DESCRIPTION" Language="ko_KR">
+	  <Text>담수와 해안 근처에 정착해도 추가 [ICON_HOUSING] 주거공간을 제공하지 않습니다. 대신에 각 농장이 추가로 [ICON_HOUSING] 주거공간 +1, [ICON_GOLD] 금 +1, 인접한 천문대마다 [ICON_PRODuction] 생산력 +1을 제공합니다. 도심부에 인접한 각 사치 자원마다 [ICON_AMENITIES] 쾌적도 +1을 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_MUTAL_DESCRIPTION" Language="ko_KR">
+      <Text>[ICON_Capital] 수도에서 6타일 이내에 있는 수도가 아닌 도시들은 모든 산출량이 +10% 증가하고 도시 건설 시 건설자를 얻습니다. 다른 비수도 도시들의 모든 산출량에는 -15%가 적용됩니다. [ICON_Capital] 수도 6타일 이내의 유닛에 [ICON_Strength] 전투력 +5를 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_LADY_SIX_SKY_NEIGHBOR" Language="ko_KR">
+      <Text>여섯하늘 여왕은 자신의 도시 근처에 정착한 것에 불쾌해함</Text>
+    </Replace>
+    <Replace Tag="LOC_DIPLO_MODIFIER_LADY_SIX_SKY_NOT_NEIGHBOR" Language="ko_KR">
+      <Text>여섯하늘 여왕은 자신의 제국에서 멀리 떨어져 정착한 것에 만족함</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_AGENDA_SIMON_BOLIVAR" Language="ko_KR">
+      <Text>시몬 볼리바르는 당신의 부대가 승급하는 것에 만족함.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_CAMPANA_ADMIRABLE_DESCRIPTION" Language="ko_KR">
+      <Text>게임이 새 시대에 진입하면 사령관을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_CAMPANA_ADMIRABLE_DESCRIPTION_XP1" Language="ko_KR">
+      <Text>게임이 새 시대에 진입하면 사령관을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_HACIENDA_DESCRIPTION" Language="ko_KR">
+	  <Text>그란 콜롬비아 특유의 하시엔다를 건설할 수 있는 건설자 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_GOLD] 금 +2, [ICON_PRODUCTION] 생산력 +1, [Icon_Housing] 주거공간 +0.5를 부여합니다. 인접한 재배지 2개마다 [ICON_Food] 식량 +1을 얻습니다(교환부품 연구 이후 모든 재배지마다 획득). 재배지와 하시엔다가 인접한 2개의 하시엔다마다 [ICON_Production] 생산력 +1을 얻습니다(신속한 배치 발견 이후 모든 하시엔다마다 획득). 평원, 평원 언덕, 초원, 초원 언덕에만 건설할 수 있습니다.</Text>
+	</Replace>	  
+	<Replace Tag="LOC_UNIT_COMANDANTE_GENERAL_DESCRIPTION" Language="ko_KR">
+      <Text>시몬 볼리바르만 이용할 수 있는 특별한 유형의 위인입니다. 각 사령관은 패시브 효과, 퇴장 효과를 포함한 특유 능력을 보유합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_JOSE_DE_SUCRE_SPAWN_UNIT_XP2" Language="ko_KR">
+      <Text>진급 레벨이 1인 현재 생산 가능한 가장 강력한 지상 전투 유닛을 즉시 생산합니다. 이 유닛은 자원 유지 비용이 들지 않습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_NARINO_TRADE" Language="ko_KR">
+      <Text>[ICON_TradeRoute] 교역로 최대치가 1 증가합니다. 가장 가까운 도시에 상인 유닛을 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_COMMANDANTE_CAVALRY_BUFF" Language="ko_KR">
+      <Text>2타일 이내의 기병 유형 유닛에 [ICON_Strength] 전투력 +4를 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_COMMANDANTE_GOVERNOR_TITLE" Language="ko_KR">
+      <Text>[ICON_Governor] 총독 타이틀 1개를 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_COMMANDANTE_UNIT_STRENGTH" Language="ko_KR">
+      <Text>지상 유닛 1기에 [ICON_Strength] 전투력 +7을 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREAT_PERSON_MONTILLA_UNIT_STR_VS_DISTRICTS" Language="ko_KR">
+      <Text>2타일 이내의 지상 유닛들이 특수지구 공격 시 [ICON_Strength] 전투력 +4를 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_COLOMBIAN_LLANERO_DESCRIPTION" Language="ko_KR">
+      <Text>기병대를 대체하는 그란 콜롬비아 특유의 산업 시대 유닛입니다. 유지 비용이 낮습니다. 인접한 각 야네로마다 [ICON_Strength] 전투력 +2를 얻습니다. 샤령관이 퇴장 능력을 활성화할 때 패시브 범위 내에 있으면 체력을 모두 회복합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_LAHORE_NIHANG_DESCRIPTION" Language="ko_KR">
+      <Text>고유한 진급 트리를 보유한 라호르 도시 국가 특유의 유닛입니다. [ICON_Faith] 신앙으로 구매할 수 있습니다. 병영, 무기고, 사관 학교 건물이 건설되어 있으면 [ICON_Strength] 전투력이 +15씩 증가합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PROMOTION_NIHANG_NO_WOUNDED_PENALTY_DESCRIPTION" Language="ko_KR">
+      <Text>부상을 입었을 때 전투력 페널티가 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PROMOTION_NIHANG_FLANKED_BONUS_DESCRIPTION" Language="ko_KR">
+      <Text>측면 공격을 당할 때 [ICON_Strength] 전투력 +7.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_TRAIT_SINGAPORE_DESCRIPTION" Language="ko_KR">
+      <Text>도시에서 [ICON_TradeRoute] 교역로를 보낸 각각의 외국 문명마다 해당 도시가 [ICON_Production] 생산력 +2를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_SINGAPORE_BONUS" Language="ko_KR">
+      <Text>도시에서 [ICON_TradeRoute] 교역로를 보낸 각각의 외국 문명마다 해당 도시가 [ICON_Production] 생산력 +2를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_VATICAN_CITY_BONUS" Language="ko_KR">
+      <Text>[ICON_GreatPerson] 위인을 활성화하면 창시한 종교(또는 대중 종교)의 종교 영향력 400을 6타일 이내의 도시로 전파합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_LEADER_TRAIT_VATICAN_CITY_DESCRIPTION" Language="ko_KR">
+      <Text>[ICON_GreatPerson] 위인을 활성화하면 창시한 종교(또는 대중 종교)의 종교 영향력 400을 6타일 이내의 도시로 전파합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_BATEY_DESCRIPTION" Language="ko_KR">
+      <Text>바테이를 건설할 수 있는 건설자 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_Culture] 문화 +1을 제공합니다. 인접한 보너스 자원 및 유흥단지마다 [ICON_Culture] 문화 +1을 얻습니다(탐험 발견 시 [Icon_Culture] 문화 +2로 증가). 비행 연구 후 [Icon_Tourism] 관광을 제공합니다. 다른 바테이에 인접하거나 언덕 위에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_CAGUANA_DESCRIPTION" Language="ko_KR">
+      <Text>건설자가 이제 바테이 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE][ICON_Culture] 문화 +1을 제공합니다. 인접한 보너스 자원 및 유흥단지마다 [ICON_Culture] 문화 +1을 얻습니다(탐험 발견 시 [Icon_Culture] 문화 +2로 증가). 비행 연구 후 [Icon_Tourism] 관광을 제공합니다. 다른 바테이에 인접하거나 언덕 위에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_CAGUANA_BONUS" Language="ko_KR">
+      <Text>건설자가 이제 바테이 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE][ICON_Culture] 문화 +1을 제공합니다. 인접한 보너스 자원 및 유흥단지마다 [ICON_Culture] 문화 +1을 얻습니다(탐험 발견 시 [Icon_Culture] 문화 +2로 증가). 비행 연구 후 [Icon_Tourism] 관광을 제공합니다. 다른 바테이에 인접하거나 언덕 위에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_TARUGA_BONUS" Language="ko_KR">
+      <Text>모든 도시들은 도시에 있는 각 개발된 전략 자원 종류마다 [ICON_SCIENCE] 과학 +5%를 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_TARUGA_DESCRIPTION" Language="ko_KR">
+      <Text>모든 도시들은 도시에 있는 각 개발된 전략 자원 종류마다 [ICON_SCIENCE] 과학 +5%를 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_FEATURE_FOUNTAIN_OF_YOUTH_NAME" Language="ko_KR">
+      <Text>젊음의 샘</Text>
+    </Replace>
+	<Replace Tag="LOC_FEATURE_BERMUDA_TRIANGLE_DESCRIPTION" Language="ko_KR">
+      <Text>3타일 자연경관입니다. 인접 타일에 [ICON_Science] 과학 +5를 제공합니다. 이 자연경관에 들어온 유닛은 멀리 떨어진 임의의 해양 타일로 순간이동합니다. 해상 유닛은 거기에 더해 '신비한 해류' 능력([ICON_Movement] 이동력 +1) 또한 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_FEATURE_FOUNTAIN_OF_YOUTH_DESCRIPTION" Language="ko_KR">
+      <Text>1타일 자연경관입니다. [ICON_Science] 과학 +4, [ICON_Faith] 신앙 +4, 담수를 제공합니다. 이곳에 들어온 지상 전투 유닛은 '생명수' 능력(모든 영토에서 체력 +10 회복)을 부여받습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_FEATURE_PAITITI_DESCRIPTION" Language="ko_KR">
+      <Text>통과할 수 없는 3타일 자연경관입니다. 인접 타일에 [ICON_Gold] 금 +3과 [ICON_Culture] 문화 +2를 제공합니다. 이 타일을 보유한 도시는 수출 국제 [ICON_TradeRoute] 교역로에서 [ICON_Gold] 금 +4를 받습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_ENVIRONMENTAL_EFFECTS_CHAPTER_FLARES_PARA_1" Language="ko_KR">
+      <Text>태양 표면 폭발은 지도 전체에 영향을 줍니다. 태양 표면 폭발이 발생한 턴에는 [ICON_POWER] 전력 발전소가 파괴되고, 고급 유닛과 시설이 피해를 입으며, [ICON_POWER] 전력을 사용하는 건물들, 산업구역, 캠퍼스, 우주 공항 특수지구가 약탈당합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_RANDOM_EVENT_SOLAR_FLARE_EFFECT_DESCRIPTION" Language="ko_KR">
+      <Text>(-) 고급 유닛 및 시설, [ICON_POWER] 전력 관련 건물, 캠퍼스 특수지구, 산업구역 특수지구, 우주 공항 특수 지구에 피해를 입힐 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_RANDOM_EVENT_COMET_STRIKE_EFFECT_DESCRIPTION" Language="ko_KR">
+      <Text>(-) 충돌 흔적만 남기고, 도심부를 비롯해 충돌 지점의 모든 요소를 파괴합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_WELCOME_PARA_1" Language="ko_KR">
+      <Text>플레이어는 게임 설정에서 대재앙 게임 모드를 활성화할 수 있습니다. 이 게임 모드에서는 자연재해 심각도를 변경하고, 새로운 점수 경쟁과 유닛을 도입하고, 궁극적으로 혜성 강타를 일으켜 온 세상과 문명이 종말을 맞는 걸 볼 수 있습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_SOOTHSAYER_PARA_1" Language="ko_KR">
+      <Text>대재앙 게임 모드에는 예언자라는 신규 유닛이 등장합니다. 이 유닛은 자연재해를 일으킬 수 있는 능력을 지니고 있습니다. 예언자를 적절한 위치로 이동시킨 후 자연재해 유발 동작을 사용하여 인근 타일에 홍수, 폭풍, 화재, 화산 폭발을 일으킬 수 있습니다. 이로 인해 기후 변화를 가속하는 CO2가 소량 생성됩니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MEGADISASTERS_CHAPTER_NEW_DISASTERS_PARA_1" Language="ko_KR">
+      <Text>대재앙 게임 모드에서만 볼 수 있는 두 가지의 새로운 자연재해가 나타납니다. [NEWLINE][ICON_BULLET] 태양 플레어: 태양 복사 폭탄이 지구를 강타해 전력 관련 건물과 시설에 피해를 입히고, 특정 특수지구를 약탈하고, 게임 후반용 유닛에 피해를 입힙니다. [NEWLINE][ICON_BULLET] 혜성 강타: 혜성이 지구에 떨어져 도시를 비롯한 충돌 지점의 모든 요소를 파괴합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PROMOTION_SOOTHSAYER_MESSENGER_DESCRIPTION" Language="ko_KR">
+      <Text>횟수 +1과 [ICON_Movement] 이동력 +2를 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROMOTION_SOOTHSAYER_INQUISITOR_DESCRIPTION" Language="ko_KR">
+      <Text>횟수 +1과 스텔스 능력을 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROMOTION_SOOTHSAYER_ZEALOT_DESCRIPTION" Language="ko_KR">
+      <Text>횟수 +2를 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROMOTION_SOOTHSAYER_INCANTATION_DESCRIPTION" Language="ko_KR">
+      <Text>횟수 +1을 얻습니다. 인접 유닛에 [ICON_Strength] 전투력 +5를 부여합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PROMOTION_SOOTHSAYER_PLAGUE_BEARER_DESCRIPTION" Language="ko_KR">
+      <Text>횟수 +1을 얻습니다. 인접 적 도시는 자동으로 포위됩니다.</Text>
+    </Replace>
+
+	  
+	<!-- Ethiopia -->
+	<Replace Tag="LOC_GOVT_INHERENT_BONUS_AUTOCRACY_ETHIOPIA" Language="ko_KR">
+      <Text>도시의 궁전과 각 정부 청사 건물, 외교 지구 건물마다 모든 종류의 생산량 +1을 제공합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DISTRICT_DIPLOMATIC_QUARTER_EXPANSION2_DESCRIPTION" Language="ko_KR">
+      <Text>플레이어의 문명은 외교를 통해 외국 문명에서 보낸 각 대표단 또는 대사관마다 [ICON_FAVOR] 외교적 환심 +1을 얻습니다. 도심부에 인접하여 건설되면 [ICON_ENVOY] 사절 +1을 얻습니다. 적 스파이가 이 특수지구 및 인접한 특수지구들을 목표로 임무 시 2단계 낮은 수준으로 수행합니다. 플레이어의 제국에 한 번에 하나만 존재할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DIPLO_MODIFIER_ETHIOPIAN_HIGHLANDS" Language="ko_KR">
+      <Text>메넬리크는 당신이 도시를 언덕과 떨어진 곳에 짓길 원함.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_ETHIOPIAN_HIGHLANDS_POSITIVE" Language="ko_KR">
+      <Text>메넬리크는 자신을 위해 언덕을 남겨놓은 것에 만족함.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_ETHIOPIA_DESCRIPTION" Language="ko_KR">
+	  <Text>에티오피아의 국제 교역로가 출발지의 자원당 [ICON_Faith] 신앙 +0.5를 부여합니다. 개발된 자원은 도시가 소유한 같은 자원의 개수마다 [ICON_Faith] 신앙 +1을 제공합니다. [ICON_Faith] 신앙으로 고고학 박물관과 고고학자를 구매할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_MENELIK_DESCRIPTION" Language="ko_KR">
+      <Text>언덕에 세운 도시는 [ICON_FAITH] 신앙 생산량의 15%에 준하는 [ICON_SCIENCE] 과학과 [ICON_CULTURE] 문화를 얻습니다. 유닛이 언덕에서 [ICON_STRENGTH] 전투력 +4를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_ROCK_HEWN_CHURCH_EXPANSION2_DESCRIPTION" Language="ko_KR">
+	  <Text>에티오피아 특유의 암굴 교회를 건설할 수 있는 건설자 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_Faith] 신앙 +1을 제공합니다. 인접한 산 및 언덕마다 [ICON_Faith] 신앙 +1을 제공합니다. 비행 연구 후 [ICON_FAITH] 신앙에서 [ICON_TOURISM] 관광을 제공합니다. 인접 타일에 매력도 +1을 제공합니다. 자연재해 발생 시 약탈될 수 있지만 파괴되지는 않습니다. 다른 암굴 교회에 인접하지 않은 언덕 또는 화산토에만 건설할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_INITIATION_PARA_1" Language="ko_KR">
+      <Text>비밀 결사와 접촉하는 것은 첫 번째 단계일 뿐입니다. 접촉하면 도시에 임명할 필요가 없는 강력한 보너스를 가진 특유한 [ICON_Governor] 총독이 잠금 해제됩니다. 완전한 자격을 갖춘 결사의 회원이 되려면 해당하는 총독을 임명해야 합니다. 결사의 회원이 되면 게임에서 영구적으로 해당 결사에 속하게 됩니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_INITIATION_PARA_2" Language="ko_KR">
+      <Text>같은 결사의 회원인 플레이어들과 동맹을 맺으면 동맹 점수가 더 빠르게 생성되며, 이들은 외교에서 플레이어에 대해 더 좋은 의견을 가지게 됩니다. 그러나 다른 결사의 회원인 플레이어들은 플레이어의 가입에 대해 알게 되면 플레이어를 싫어합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_SECRETSOCIETIES_CHAPTER_DEEPER_MYSTERIES_PARA_1" Language="ko_KR">
+      <Text>각 [ICON_Governor] 총독에게는 순차적으로 잠금 해제되는 진급이 네 개 있습니다. 일반적인 총독 진급과 달리, 각 진급의 효과는 이전의 진급을 획득하기 전에는 드러나지 않습니다. (서프라이즈를 선호하지 않는다면, 문명 백과사전을 계속 읽으십시오.)</Text>
+    </Replace>
+	<Replace Tag="LOC_GOVERNOR_PROMOTION_OWLS_OF_MINERVA_3_DESCRIPTION" Language="ko_KR">
+      <Text>산업 시대에 잠금 해제됩니다. 와일드카드 정책 슬롯 +1, 스파이 최대치 +2를 획득합니다. 플레이어의 스파이가 플레이어의 도시 영토 내에 있으면 도시가 턴당 충성심 +4 및 [ICON_Amenities] 쾌적도 +1을 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GOVERNOR_PROMOTION_VOIDSINGERS_4_DESCRIPTION" Language="ko_KR">
+      <Text>원자 시대에 잠금 해제됩니다. 활성화된 동안 다량의 [ICON_Faith] 신앙을 제공하는 도시 프로젝트인 암흑 소환을 잠금 해제합니다. 완료되면 숭배자가 주는 충성심 피해량이 증가합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GOVERNOR_PROMOTION_HERMETIC_ORDER_3_DESCRIPTION" Language="ko_KR">
+      <Text>산업 시대에 잠금 해제됩니다. 레이라인은 [ICON_GreatPerson] 획득한 위인마다 해당 [ICON_GreatPerson] 위인의 특수지구 유형에 해당하는 생산량 +1을 획득합니다. [ICON_GreatAdmiral] 위대한 제독 및 [ICON_GreatGeneral] 위대한 장군의 경우 [ICON_Science] 과학 +1을 획득합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_VAMPIRE_CASTLE_DESCRIPTION" Language="ko_KR">
+      <Text>플레이어가 소유한 영토나 중립 지역에 뱀파이어가 건설할 수 있습니다. 타일 위의 유닛에게 요새화를 부여합니다. 건설 시 인접 타일에게서 생산량을 받아 뱀파이어 성 타일에 추가하고, 해당 타일의 생산량을 [ICON_Capital] 수도에 부여합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_BUILDING_GILDED_VAULT_DESCRIPTION" Language="ko_KR">
+      <Text>미네르바의 부엉이 특유의 건물로 은행을 대체합니다. 이 상업 중심지는 [ICON_Gold] 금 인접 보너스에 해당하는 [ICON_CULTURE] 문화를 생산합니다. 도시에 항만이 있으면 [ICON_TradeRoute] 교역로 최대치가 +1 증가합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_ALCHEMICAL_SOCIETY_DESCRIPTION" Language="ko_KR">
+      <Text>황금여명회 특유의 건물로 대학교를 대체합니다. 이 캠퍼스 특수지구는 [ICON_Science] 과학 인접 보너스에 해당하는 [ICON_Gold] 금을 생산합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_UNIT_VAMPIRE_DESCRIPTION" Language="ko_KR">
+      <Text>피의 결사 특유 전투 유닛입니다. 플레이어의 도시에서 생산된 가장 강한 유닛과 같은 기본 [ICON_Strength] 전투력을 가집니다. 인접 타일에서 다른 유닛이 죽으면 영구적으로 [ICON_Strength] 전투력을 획득합니다. 야만인 사망으로 얻는 공격력은 +10까지로 제한됩니다. 사망하면 체력 1을 가지고 [ICON_Capital] 수도 또는 가장 가까운 뱀파이어 성으로 후퇴합니다. 자동 치유량은 낮지만, 적 타일을 약탈하면 체력 50을 추가로 회복합니다.</Text>
+    </Replace>
+	  
+	<!-- TeddyRoosevelt, CatherineDeMedici -->
+	<Replace Tag="LOC_TRAIT_LEADER_ANTIQUES_AND_PARKS_DESCRIPTION" Language="ko_KR">
+      <Text>자연경관 또는 산에 인접한 놀라운 매력도 타일이 [ICON_SCIENCE] 과학 +2를 얻습니다. 불가사의 또는 숲에 인접한 놀라운 매력도 타일이 [ICON_CULTURE] 문화 +2를 얻습니다. 국립공원이 있는 도시의 모든 타일이 매력도 +1을 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_TRAIT_LEADER_ROOSEVELT_COROLLARY_ROUGH_RIDER_DESCRIPTION" Language="ko_KR">
+	  <Text>유닛이 고향 대륙에서 [ICON_Strength] 전투력 +5를 얻습니다. 플레이어가 보낸 [ICON_TradeRoute] 교역로가 있는 도시 국가에 [ICON_Envoy] 사절을 파견하면 [ICON_Envoy] 사절 두 명으로 계산됩니다. 탄도학 기술을 연구하면 특유 유닛 의용 기병대를 생산할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_DIPLO_KUDO_LEADER_T_ROOSEVELT_ROUGHRIDER_REASON_ANY" Language="ko_KR">
+      <Text>(당신은 그의 고향 대륙에서 평화를 유지하고 있습니다.)</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_MAGNIFICENCES_NAME" Language="ko_KR">
+	  <Text>카트린의 위엄</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_MAGNIFICENCES_DESCRIPTION" Language="ko_KR">
+      <Text>극장가 특수지구 또는 샤토에 인접하고 개발된 사치 자원은 [ICON_CULTURE] 문화 +2를 받습니다. 극장가 특수지구가 있는 도시에서 궁중 축제 프로젝트를 시작할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PROJECT_ECOURT_FESTIVAL_DESCRIPTION" Language="ko_KR">
+      <Text>이 프로젝트를 완료하면, 프랑스가 소유한 사치 자원의 잉여 사본 수만큼 [ICON_CULTURE] 문화 50 및 [ICON_TOURISM] 관광 50을 부여합니다.(일반 속도 기준)</Text>
+    </Replace>
+
+	<!-- Byzantium_Gaul -->
+	<Replace Tag="LOC_BUILDING_BIOSPHERE_EXPANSION2_DESCRIPTION" Language="ko_KR">
+	  <Text>모든 근해 풍력 발전 단지, 태양광 발전 단지, 풍력 발전 단지, 지열 발전소 및 수력 발전 댐의 [ICON_POWER] 전력이 +200% 증가합니다. 이러한 건물 및 시설들은 [ICON_POWER] 전력과 동일한 양의 [ICON_TOURISM] 관광을 제공합니다. 제국의 열대우림 및 습지에 인접한 타일에 매력도 +1을 제공합니다. 주택가 특수지구에 인접한 강가에 지어야 합니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_GAUL_DESCRIPTION" Language="ko_KR">
+	  <Text>광산이 모든 특수지구에 약소한 인접 보너스를, 주인이 없는 영토에 문화 폭탄을 제공하고, [ICON_CULTURE] 문화 +1을 받습니다. 전문 특수지구는 다른 특수지구와 인접할 때의 약소한 인접 보너스를 받지 않고 도심부와 인접하여 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_AMBIORIX_DESCRIPTION" Language="ko_KR">
+      <Text>플레이어의 문명은 시민이 아닌 유닛을 훈련할 때마다 해당 유닛 비용의 20%에 준하는 [ICON_CULTURE] 문화를 얻습니다. 근접, 대기병, 원거리 유닛은 각 인접한 유닛마다 [ICON_Strength] 전투력 +2를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_AMBIORIX_NEIGHBOR_COMBAT_BONUS_DESCRIPTION" Language="ko_KR">
+      <Text>각 인접한 유닛마다 [ICON_Strength] 전투력 +2를 받습니다(에부로네스왕).</Text>
+    </Replace>
+    <Replace Tag="LOC_UNIT_GAUL_GAESATAE_DESCRIPTION" Language="ko_KR">
+      <Text>전사를 대체하는 골 특유의 고대 시대 유닛입니다. 이 유닛은 생산 비용이 더 높으며, 더 높은 기본 전투력을 가진 유닛과 전투 시 [ICON_Strength] 전투력 +10을 얻습니다. 특수지구 방어군 상대 시 [ICON_Strength] 전투력 +5를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_GAESATAE_DESCRIPTION" Language="ko_KR">
+      <Text>더 높은 기본 전투력을 가진 유닛 상대 시 [ICON_Strength] 전투력 +10을 얻습니다. 특수지구 방어군 상대 시 [ICON_Strength] 전투력 +5를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DISTRICT_OPPIDUM_DESCRIPTION" Language="ko_KR">
+      <Text>골 특유의 특수지구로, 대체되는 산업구역 특수지구보다 비용이 저렴하고 조기에 건설할 수 있습니다. 오피둠 특수지구는 원거리 공격과 방어가 가능합니다. 첫 오피둠이 건설되면 도제제도 기술이 잠금 해제됩니다.[NEWLINE][NEWLINE]채석장이나 전략 자원에서 [ICON_Production] 생산력 인접 보너스 +2를 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_BYZANTIUM_DESCRIPTION" Language="ko_KR">
+      <Text>비잔티움 종교로 개종한 각 성도(비잔티움 성도 포함)마다 유닛이 [ICON_Strength] 전투력 또는 [ICON_Religion] 신앙력 +3을 얻습니다. 적 문명이나 도시 국가에 속한 유닛을 처치하면 비잔티움의 종교가 인근 도시로 전파됩니다. 성지 특수지구가 있는 도시에서 [ICON_GreatProphet] 위대한 선지자 점수 +1을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_BASIL_DESCRIPTION" Language="ko_KR">
+	  <Text>중기병 및 경기병 유닛이 비잔티움과 같은 종교를 따르는 도시를 상대로 온전한 피해를 줍니다. 신권 사회 제도를 발견하면 특유 유닛인 타그마를 생산할 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_UNIT_BYZANTINE_DROMON_DESCRIPTION" Language="ko_KR">
+      <Text>사단노선을 대체하는 비잔티움 특유의 고전 시대 유닛으로, 추가 사정거리를 가지며 유닛 상대 시 [ICON_Strength] 전투력 +10을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DISTRICT_HIPPODROME_EXPANSION2_DESCRIPTION" Language="ko_KR">
+      <Text>비잔티움 특유의 특수지구입니다. 유흥단지 특수지구를 대체하고, [ICON_Amenities] 쾌적도 +3을 제공하며, 건설 비용이 더 낮습니다. 히포드롬 특수지구나 특수지구의 건물을 건설하면 중기병 유닛 1기를 얻습니다. 이 특수지구에서 얻은 유닛은 자원 유지 비용이 없습니다. 워터 파크가 있는 도시에는 지을 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_FREE_RESOURCE_MAITENANCE_HIPPODROME_DESCRIPTION" Language="ko_KR">
+      <Text>이 유닛은 히포드롬에서 생성되어 턴마다 전략 자원을 소모하지 않습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_ABILITY_ENABLE_WALL_ATTACK_SAME_RELIGION_DESCRIPTION" Language="ko_KR">
+      <Text>비잔티움과 동일한 종교를 따르는 도시를 상대로 온전한 피해를 줍니다. (포르피로겐네토스)</Text>
+    </Replace>
+	<Replace Tag="LOC_AGENDA_BASIL_ZEALOT_DESCRIPTION" Language="ko_KR">
+      <Text>같은 종교를 믿는 문명을 좋아합니다. 그의 종교를 지배적으로 따르지 않는 문명을 싫어합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY" Language="ko_KR">
+      <Text>암비오릭스는 자신보다 군사 유닛이 많은 문명을 좋아하고, 적은 문명을 싫어함.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY_POSITIVE" Language="ko_KR">
+      <Text>암비오릭스는 자신보다 군사 유닛이 많은 문명을 좋아함.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_AMBIORIX_ARMY_NEGATIVE" Language="ko_KR">
+      <Text>암비오릭스는 자신보다 군사 유닛이 적은 문명을 싫어함.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_WELCOME_PARA_1" Language="ko_KR">
+      <Text>게임 설정에서 극적인 시대 게임 모드를 켤 수 있습니다. 시대 점수 획득 조건이 조정되어, 플레이어는 지속적으로 싸움에 참여하며, 기술과 사회 제도를 계속 진행시켜야 합니다. [ICON_GLORY_SUPER_GOLDEN_AGE] 영웅기와 집중 전략은 제거되며, 플레이어의 첫 시대는 [ICON_GLORY_NORMAL_AGE] 정상기로 고정됩니다. 그 후, 더욱 강력해진 [ICON_GLORY_DARK_AGE] 암흑기 또는 [ICON_GLORY_GOLDEN_AGE] 황금기를 획득합니다. 암흑기로 인해 도시가 자유 도시로 전락할 수도 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_ERASCORE_PARA_2" Language="ko_KR">
+      <Text>플레이어는 더 이상 게임 시대가 바뀔 때 집중 전략을 만들 수 없습니다. 플레이어는 집중 전략 효과로 시대 점수를 획득하는 대신, 기술이나 사회 제도를 완성할 때마다 시대 점수 1점을 획득합니다. 또한 군사 유닛이 처음 진급한 후 진급할 때마다 시대 점수 1점을 획득하기도 합니다. 역사적 순간으로도 여전히 시대 점수를 획득할 수 있습니다. 플레이어는 집중 전략의 게임 플레이 보너스 대신, 특별하고 더욱 유연한 사회 정책을 이용할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_DRAMATICAGES_CHAPTER_DARKAGES_PARA_2" Language="ko_KR">
+      <Text>암흑기에 진입하면 1개 이상의 도시가 즉시 반란을 일으키고 자유 도시로 변할 가능성이 있습니다. 보통은 제국 외곽에 위치하여 근처 아군 도시의 충성심 영향력이 가장 낮은 도시가 가장 위험합니다. 하지만 [ICON_Capital] 수도는 항상 안전합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_POLICY_CULTURE_INDUSTRY_DESCRIPTION" Language="ko_KR">
+      <Text>도시가 특수지구당 [ICON_CULTURE] 문화 +1을 얻습니다. 비전문 특수지구에 [ICON_PRODUCTION] 생산력 +25%. 유흥단지와 워터 파크 특수지구 건물은 [ICON_Faith] 신앙으로 구입할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_POLICY_MILITARY_INDUSTRIAL_COMPLEX_DESCRIPTION" Language="ko_KR">
+      <Text>개발된 모든 알루미늄과 석유, 우라늄 자원에서 턴당 2의 추가 자원이 생산됩니다. 모든 전투 유닛이 [ICON_Strength] 전투력 +5를 얻고, 원거리 공격을 가진 유닛은 사정거리 +1을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_POLICY_MANDALA_STATE_DESCRIPTION" Language="ko_KR">
+      <Text>각 불가사의당 [ICON_CULTURE] 문화 +4. 도시에 있는 각 불가사의가 9타일 이내 다른 문명 도시에 턴당 충성심 2를 잃게 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_POLICY_POPULAR_FRONT_DESCRIPTION" Language="ko_KR">
+      <Text>도시 국가의 종주권과 동맹 레벨에서 나오는 환심 +100%. 도시 국가로의 교역로가 모든 산출량에 +4를 제공합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_POLICY_ISOLATIONISM_DA_DESCRIPTION" Language="ko_KR">
+      <Text>국내 교역로는 [ICON_Food] 식량 +3, [ICON_Production] 생산력 +3, [ICON_Gold] 금 +3을 제공합니다.[NEWLINE]단, 개척자를 훈련 또는 구입하거나 새 도시를 건설할 수 없습니다.</Text>
+    </Replace>
+	  
+	<!-- Babylon -->
+	<Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_IBN_KHALDUN_CAMPUS_HOUSING" Language="ko_KR">
+	  <Text>선택된 캠퍼스가 [ICON_Housing] 주거공간 2와 [ICON_AMENITIES] 쾌적도 1을 얻습니다. 제국의 [ICON_Food] 식량 생산량을 제외한 쾌적도 혜택이 40% 상승합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_GREATPERSON_WONDER_PURCHASE" Language="ko_KR">
+	  <Text>불가사의 건설에 최대 현재 국고의 절반에 해당하는 수치까지 [ICON_Production] 생산력을 부여합니다. 사용된 [ICON_Production] 생산력의 2배만큼의 [ICON_Gold] 금을 감소시킵니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_GREAT_PERSON_INDIVIDUAL_DANDARA_ACTIVE" Language="ko_KR">
+      <Text>진급 1회를 갖춘 전투승을 부여합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_WOLIN_DESCRIPTION" Language="ko_KR">
+      <Text>지상 유닛이 주요 또는 소수 문명의 유닛을 물리치면 [ICON_GreatGeneral] 위대한 장군 점수를, 해상 유닛이 주요 또는 소수 문명의 유닛을 물리치면 [ICON_GreatAdmiral] 위대한 제독 점수를 상대 유닛 전투력의 25%(보통 속도 기준)에 해당하는 만큼 받습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_WOLIN_BONUS" Language="ko_KR">
+	  <Text>지상 유닛이 주요 또는 소수 문명의 유닛을 물리치면 [ICON_GreatGeneral] 위대한 장군 점수를, 해상 유닛이 주요 또는 소수 문명의 유닛을 물리치면 [ICON_GreatAdmiral] 위대한 제독 점수를 상대 유닛 전투력의 25%(보통 속도 기준)에 해당하는 만큼 받습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_NALANDA_DESCRIPTION" Language="ko_KR">
+      <Text>건설자가 마하비하라 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE]마하비하라가 [ICON_SCIENCE] 과학 +2와 [Icon_Housing] 주거공간 +1을 제공합니다. 인접한 성지 특수지구마다 [ICON_Faith] 신앙 +1을, 인접한 캠퍼스 특수지구마다 [ICON_Science] 과학 +1을 제공합니다. 과학이론을 연구한 후 인접 캠퍼스마다 추가로 [Icon_Science] 과학 +1을 얻습니다. 플레이어는 처음 마하비하라를 건설할 때 무작위 기술을 얻습니다. 다른 마하비하라와 인접하지 않은 평지에 건설해야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_NALANDA_BONUS" Language="ko_KR">
+      <Text>건설자가 마하비하라 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE]마하비하라가 [ICON_SCIENCE] 과학 +2와 [Icon_Housing] 주거공간 +1을 제공합니다. 인접한 성지 특수지구마다 [ICON_Faith] 신앙 +1을, 인접한 캠퍼스 특수지구마다 [ICON_Science] 과학 +1을 제공합니다. 과학이론을 연구한 후 인접 캠퍼스마다 추가로 [Icon_Science] 과학 +1을 얻습니다. 플레이어는 처음 마하비하라를 건설할 때 무작위 기술을 얻습니다. 다른 마하비하라와 인접하지 않은 평지에 건설해야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_MAHAVIHARA_DESCRIPTION" Language="ko_KR">
+      <Text>마하비하라를 건설할 수 있는 건설자 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_SCIENCE] 과학 +2와 [Icon_Housing] 주거공간 +1을 제공합니다. 인접한 성지 특수지구마다 [ICON_Faith] 신앙 +1을, 인접한 캠퍼스 특수지구마다 [ICON_Science] 과학 +1을 얻습니다. 과학이론을 연구한 후 인접 캠퍼스마다 추가로 [Icon_Science] 과학 +1을 제공합니다. 플레이어는 처음 마하비하라를 건설할 때 무작위 기술을 얻습니다. 다른 마하비하라와 인접하지 않은 평지에 건설해야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_TRADING_DOME_DESCRIPTION" Language="ko_KR">
+      <Text>건설자의 돔 시장 건설 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_GOLD] 금 +2를 제공합니다. 인접 사치 자원당 [ICON_Gold] 금 +1을 제공합니다. 수출 국제 [ICON_TradeRoute] 교역로가 출발지의 돔 시장당 [ICON_GOLD] 금 +1를 부여합니다. 다른 돔 시장 옆에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_SAMARKAND_DESCRIPTION" Language="ko_KR">
+      <Text>건설자가 돔 시장 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE]돔 시장이 [ICON_GOLD] 금 +2를 제공합니다. 인접 사치 자원당 [ICON_Gold] 금 +1을 제공합니다. 수출 국제 [ICON_TradeRoute] 교역로가 출발지의 돔 시장당 [ICON_GOLD] 금 +1를 부여합니다. 다른 돔 시장 옆에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_SAMARKAND_BONUS" Language="ko_KR">
+      <Text>건설자가 돔 시장 시설을 건설할 수 있습니다.[NEWLINE][NEWLINE]돔 시장이 [ICON_GOLD] 금 +2를 제공합니다. 인접 사치 자원당 [ICON_Gold] 금 +1을 제공합니다. 수출 국제 [ICON_TradeRoute] 교역로가 출발지의 돔 시장당 [ICON_GOLD] 금 +1를 부여합니다. 다른 돔 시장 옆에 건설할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_CIVILIZATION_CHINGUETTI_BONUS" Language="ko_KR">
+      <Text>도시의 국제 및 국내 [ICON_TradeRoute] 교역로는 도시에 있는 플레이어가 창시한 종교 또는 대중 종교 신자당 [ICON_FAITH] 신앙 +1을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_LEADER_TRAIT_CHINGUETTI_DESCRIPTION" Language="ko_KR">
+	  <Text>도시의 국제 및 국내 [ICON_TradeRoute] 교역로는 도시에 있는 플레이어가 창시한 종교 또는 대중 종교 신자당 [ICON_FAITH] 신앙 +1을 얻습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_BUILDING_STAVE_CHURCH_HEROES_DESCRIPTION" Language="ko_KR">
+      <Text>사원을 대체하는 노르웨이 특유의 건물입니다. [ICON_Faith] 신앙으로 사도와 이단심문관을 구매하기 위해 요구됩니다. 성지 특수지구가 숲에서 추가로 기본 인접 보너스를 얻습니다. 도시 내 각 해안 자원에 [ICON_PRODUCTION] 생산력 +1을 제공합니다. 이 도시에 영웅을 소환하기 위해 필요한 [ICON_Faith] 신앙이 15% 감소합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_UNIT_BABYLONIAN_SABUM_KIBITTUM_DESCRIPTION" Language="ko_KR">
+      <Text>바빌론 특유의 고대 시대 근접 유닛입니다. 중기병 및 경기병 진급 부류 유닛 상대 시 [ICON_Strength] 전투력 +17을 얻습니다. 이 유닛은 [ICON_Movement] 이동력 및 시야 3을 갖습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_BUILDING_PALGUM_DESCRIPTION" Language="ko_KR">
+      <Text>물레방앗간을 대체하는 바빌론 특유의 건물입니다. [ICON_HOUSING] 주거공간 +1과 [ICON_PRODUCTION] 생산력 +2를 얻습니다. 담수 타일이 [ICON_FOOD] 식량 +1을 얻습니다. 도시가 강과 인접해 있어야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_LEADER_HAMMURABI_XP1_DESCRIPTION" Language="ko_KR">
+      <Text>정부 청사를 제외한 각 전문 특수지구 유형을 처음 건설할 때마다 해당 특수지구에서 현재 건설할 수 있는 가장 낮은 [ICON_PRODUCTION] 생산력 비용의 건물을 얻습니다. 다른 특수지구는 처음으로 건설할 때마다 [ICON_ENVOY] 사절 하나를 얻습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_MODIFIER_HUNAHPU_RESURRECT_KILL" Language="ko_KR">
+      <Text>후나푸와 스발란케가 처치한 일반 지상 유닛은 체력과 이동력이 전부 회복된 채 플레이어의 유닛으로 부활합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_MODIFIER_ORACLE_RECALL_FAITH_COST_DISCOUNT" Language="ko_KR">
+      <Text>영웅 소환에는 {1_Amount} [ICON_Faith] 신앙이 필요합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_UNITCOMMAND_AREA_DAMAGE_HEAL_HELP" Language="ko_KR">
+      <Text>{1_DamageAmount}만큼 인접한 모든 적에게 피해를 입히고 인접한 모든 소유 유닛을 치유합니다. 횟수 1을 소모하고 턴을 종료합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_MODIFIER_WUKONG_STEALTH" Language="ko_KR">
+      <Text>손오공은 적 유닛이 인접하지 않으면 모습을 감춥니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_1" Language="ko_KR">
+      <Text>이 게임 모드에 등장하는 영웅은 12명이며, 영웅을 획득하려면 영웅을 발견해야 합니다. 세계를 탐험하며 사람들을 만나면 영웅을 우연히 발견합니다. 다음 활동들은 새로운 영웅을 발견할 기회를 제공합니다 :</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_DISCOVERY_PARA_2" Language="ko_KR">
+      <Text>[ICON_BULLET] 부족 마을 접촉[NEWLINE][ICON_BULLET] 도시 국가에 [ICON_ENVOY] 사절 파견[NEWLINE][ICON_BULLET] 처음으로 도시 국가의 종주국 되기[NEWLINE][ICON_BULLET] 새로운 대륙 발견[NEWLINE][ICON_BULLET] 자연경관 발견</Text>
+    </Replace>
+    <Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_HEROES_CHAPTER_CLAIMING_PARA_2" Language="ko_KR">
+      <Text>각각의 영웅은 세계에 하나뿐이므로, 가장 먼저 영웅에게 기념비를 바친 문명이 해당 영웅을 획득할 자격을 얻습니다. 각 기념비는 오직 한 영웅에게만 바칠 수 있습니다.</Text>
+    </Replace>
+
+	<!-- KublaiKhan_Vietnam -->
+	<Replace Tag="LOC_TRAIT_LEADER_TRIEU_DESCRIPTION" Language="ko_KR">
+      <Text>열대우림, 습지 또는 숲 타일에서 전투 시 유닛이 [ICON_Strength] 전투력 +5를 얻습니다. 이러한 타일에서 턴을 시작하면 [ICON_Movement] 이동력 +1을 얻습니다. 해당 타일이 자국 영토라면 이 두 가지 보너스는 2배가 됩니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_VIETNAM_DESCRIPTION" Language="ko_KR">
+	  <Text>모든 육지 전문 특수지구는 열대우림, 습지 또는 숲에만 건설할 수 있습니다. 이러한 지형 특성에 있는 특수지구의 건물들은 다음의 생산량을 얻습니다: 숲에서 [ICON_CULTURE] 문화 +1, 열대우림에서 [ICON_SCIENCE] 과학 +1, 습지에서 [ICON_PRODUCTION] 생산력 +1. 중세 시장 사회 제도에서 숲을 심을 수 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_DISTRICT_THANH_DESCRIPTION" Language="ko_KR">
+      <Text>베트남 특유의 특수지구로 주둔지를 대체하며 건설 비용이 더 저렴합니다. 인접한 특수지구마다 [ICON_CULTURE] 문화 +2를 얻습니다. 비행을 연구하면 [ICON_CULTURE] 문화 생산량에 해당하는 [ICON_TOURISM] 관광을 얻습니다. 이 특수지구는 인구 조건이 없고, 건설 비용이 저렴하며, 도심부 인근에 건설할 수 없고, [ICON_GreatPerson] 위인 점수를 제공하지 않으며, 전문 특수지구가 아닙니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_UNIT_VIETNAMESE_VOI_CHIEN_DESCRIPTION" Language="ko_KR">
+      <Text>석궁병을 대체하는 베트남 특유의 중세 시대 원거리 유닛입니다. 추가 [ICON_Movement] 이동력을 보유하며 공격 후에 이동할 수 있습니다. 또한 방어 능력이 우수하고 시야가 더 넓지만, 생산 비용이 비싼 유닛입니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_DISTRICT_PRESERVE_DESCRIPTION" Language="ko_KR">
+      <Text>타일의 매력도에 따라 [ICON_Housing] 주거공간을 최대 +3까지 부여합니다. 인접한 중립 타일에 문화 폭탄을 투하하며 매력도를 +1 높입니다.[NEWLINE]놀라운 매력도: [ICON_Housing] 주거공간 +3.[NEWLINE]멋진 매력도: [ICON_Housing] 주거공간 +2.[NEWLINE]평균 매력도 이하: [ICON_Housing] 주거공간 +1.</Text>
+    </Replace>
+	<Replace Tag="LOC_AGENDA_TRIEU_DEFENDER_DESCRIPTION" Language="ko_KR">
+      <Text>자신에게 전쟁을 선포하지 않은 문명을 좋아합니다. 자신에게 전쟁을 선포한 문명을 싫어합니다. 전쟁을 선포한 문명들에 대한 그녀의 평가는 매턴 전쟁이 진행될수록 나빠지며, 이러한 그녀의 평가는 절대로 회복되지 않습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER_POSITIVE" Language="ko_KR">
+      <Text>자오 부인은 자신과 오래 평화를 유지했던 자들을 좋아함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER_NEGATIVE" Language="ko_KR">
+      <Text>자오 부인은 자신과 싸웠던 문명을 싫어함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_TRIEU_DEFENDER" Language="ko_KR">
+      <Text>자오 부인은 자신에게 싸움을 걸지 않는 문명을 좋아함</Text>
+    </Replace>
+	<Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_POSITIVE" Language="ko_KR">
+      <Text>쿠빌라이칸은 당신의 힘과 수입을 존경함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX_NEGATIVE" Language="ko_KR">
+      <Text>쿠빌라이칸은 약자와 가난한 자를 경멸함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_KUBLAI_PAX" Language="ko_KR">
+      <Text>쿠빌라이칸은 부유하고 강력한 문명을 좋아함</Text>
+    </Replace>
+	<Replace Tag="LOC_PEDIA_CONCEPTS_PAGE_MONOPOLIES_CHAPTER_PRODUCTS_PARA_1" Language="ko_KR">
+      <Text>특정 사치 자원을 중심으로 기업을 설립하면 특별한 제품인 브랜드를 만들 수 있습니다. 브랜드는 걸작과 유사하지만 박물관에 보관되는 대신 증권 거래소 또는 항구 건물의 새로운 걸작 슬롯에 보관됩니다. 제품이 일단 배치되면 어떤 사치 자원 보너스든 그 산업의 혜택을 새로운 도시에 부여합니다. 적절한 걸작 슬롯을 사용하여 원하는 도시에 제품을 배치할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_CORPORATION_EXPANSION2_DESCRIPTION" Language="ko_KR">
+      <Text>특정 사치 자원에 특화된 기업입니다. 도시에서 새로운 유형의 걸작이자, 보관하는 도시에 강력한 보너스를 부여하는 제품을 생산할 수 있습니다. 자연재해 발생 시 약탈될 수 있지만 파괴되지는 않습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_ALREADY_HAVE_RESOURCE_INDUSTRY" Language="ko_KR">
+		<Text>이미 이 자원에 대한 산업을 소유하고 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_HUD_UNIT_ACTION_INDUSTRY_INVALID_ALREADY_HAVE_RESOURCE_CORPORATION" Language="ko_KR">
+		<Text>이미 이 자원에 대한 기업을 소유하고 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_ALREADY_HAVE_RESOURCE_CORPORATION" Language="ko_KR">
+		<Text>이미 이 자원에 대한 기업을 소유하고 있습니다.</Text>
+	</Replace>
+	<Replace Tag="LOC_HUD_UNIT_ACTION_CORPORATION_INVALID_NEED_RESOURCE_INDUSTRY" Language="ko_KR">
+		<Text>기업을 창립하려면, 먼저 건설자 유닛으로 이 자원에 대한 산업을 일으켜야 합니다</Text>
+	</Replace>
+
+    <!-- Portugal -->
+	<Replace Tag="LOC_TRAIT_CIVILIZATION_PORTUGAL_DESCRIPTION" Language="ko_KR">
+      <Text>국제 [ICON_TradeRoute] 교역로는 반드시 해안 도시에서 출발하여야 하고 해안에 있거나 항만이 있는 도시에만 도달할 수 있지만, 모든 산출량이 +50% 증가합니다. 상인 유닛은 물 위에서 범위가 +50% 증가하고, 잠금 해제되는 즉시 승선할 수 있습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_BUILDING_TORRE_DE_BELEM_DESCRIPTION" Language="ko_KR">
+      <Text>이 도시에서 출발하는 국제 [ICON_TradeRoute] 교역로는 목적지의 각 사치 자원마다 [ICON_GOLD] 금 +2를 얻습니다. 벨렝탑이 완공될 때, 플레이어의 고향 대륙에 없는 도시들은 현재 건설할 수 있는 건물 중 [ICON_PRODUCTION] 생산력 비용이 가장 낮은 도심부 건물을 얻습니다.[NEWLINE][NEWLINE]항만 특수지구에 인접한 해안 타일에 건설해야 합니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_FEITORIA_DESCRIPTION" Language="ko_KR">
+      <Text>포르투갈 특유의 포르투갈 교역소를 건설할 수 있는 나우 능력을 잠금 해제합니다.[NEWLINE][NEWLINE][ICON_Gold] 금 +4와 [ICON_Production] 생산력 +1을 제공합니다. 포르투갈에서 이 도시로 보낸 [ICON_TradeRoute] 교역로가 [ICON_GOLD] 금 +4와 [ICON_PRODUCTION] 생산력 +1을 얻습니다. 플레이어에게 국경을 개방한 다른 문명이나 도시 국가에 속한 영토 내의 사치 자원 또는 보너스 자원에 인접하게 건설해야 합니다. 다른 포르투갈 교역소과 인접할 수 없으며 육지에 인접한 해안 또는 호수 타일에 건설해야 합니다. 포르투갈 교역소는 제거할 수 없습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_BUILDING_NAVIGATION_SCHOOL_DESCRIPTION" Language="ko_KR">
+      <Text>대학교를 대체하는 포르투갈 특유의 건물입니다. 이 도시의 해상 유닛 [ICON_PRODUCTION] 생산력이 +25% 증가합니다. 이 도시의 해안 또는 호수 타일 2개마다 [ICON_SCiENCE] 과학 +1을 얻습니다. 턴당 [ICON_GreatAdmiral] 위대한 제독 점수 +1점 및 [ICON_GreatScientist] 위대한 과학자 점수 +1점을 얻습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_HIGH_EXPLORATION" Language="ko_KR">
+      <Text>주앙은 세계를 탐험하는 문명을 좋아함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_LOW_EXPLORATION" Language="ko_KR">
+      <Text>주앙은 세계 탐험을 하지 못하는 문명을 싫어함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_JOAO_HIGH_EXPLORATION" Language="ko_KR">
+      <Text>주앙은 세계를 탐험하는 문명을 좋아함</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_SAMPLE_DIPLOMACY_JOAO_AGENDA_JOAO_LOW_EXPLORATION" Language="ko_KR">
+      <Text>주앙은 세계 탐험을 하지 못하는 문명을 싫어함</Text>
+    </Replace>
+	<Replace Tag="LOC_IMPROVEMENT_ANCIENT_TOWER_DEFENSE_DESC" Language="ko_KR">
+      <Text>위를 직접 지나가거나 인접한 적 유닛에게 약간의 피해를 입히고 통제 지역 영향력을 행사하는 작업 불가능한 초기 시대 시설입니다. 군사 공학으로 잠금 해제되고 건설자 횟수를 소모하여 건설됩니다. 이 공간을 지나는 유닛 이동을 막지 않습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_MODERN_TOWER_DEFENSE_DESC" Language="ko_KR">
+      <Text>위를 직접 지나가거나 인접한 적 유닛에게 보통 수준의 피해를 입히고 통제 지역 영향력을 행사하는 작업 불가능한 후기 시대 시설입니다. 강선으로 잠금 해제되고 공병 횟수를 소모하여 건설됩니다. 이 공간을 지나는 유닛 이동을 막지 않습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_ANCIENT_TRAP_DEFENSE_DESC" Language="ko_KR">
+      <Text>위를 직접 지나가는 적 유닛에게 중간 정도의 피해를 입히고 이동력을 고갈시키는 작업 불가능한 초기 시대 시설입니다. 건축으로 잠금 해제되고 건설자 횟수를 소모하여 건설됩니다. 이 공간을 지나는 유닛 이동을 막지 않습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_IMPROVEMENT_MODERN_TRAP_DEFENSE_DESC" Language="ko_KR">
+      <Text>위를 직접 지나가는 적 유닛에게 막대한 피해를 입히고 이동력을 고갈시키는 작업 불가능한 후기 시대 시설입니다. 탄도학으로 잠금 해제되고 공병 횟수를 소모하여 건설됩니다. 이 공간을 통과하는 유닛 이동을 막지 않습니다.</Text>
+    </Replace>
+	<Replace Tag="LOC_NOTIFICATION_CLAN_CONVERTED_TO_CITY_STATE_MESSAGE" Language="ko_KR">
+      <Text>부족이 도시 국가 세움</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>
