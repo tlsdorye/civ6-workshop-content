@@ -1,6 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <GameData>
 	<LocalizedText>
+		<Replace Tag="LOC_MAP_RICH_RIVERLANDS_NAME" Language="ko_KR">
+			<Text>풍요로운 강 유역</Text>
+		</Replace>
+		<Replace Tag="LOC_MAP_RICH_RIVERLANDS_DESCRIPTION" Language="ko_KR">
+			<Text>강, 호수, 자원이 풍부한 고원입니다. 더 조밀하고 경쟁이 치열한 지형을 위해 각 맵 크기는 한 단계 작은 격자를 사용합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_MAP_TEMPERATURE_EXTRA_COLD_NAME" Language="ko_KR">
+			<Text>툰드라 전용</Text>
+		</Replace>
+		<Replace Tag="LOC_MAP_TEMPERATURE_EXTRA_COLD_DESCRIPTION" Language="ko_KR">
+			<Text>맵 전체가 툰드라로 덮입니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_GAME_BBM_EXTRA_HILLS_NAME" Language="ko_KR">
+			<Text>추가 언덕</Text>
+		</Replace>
+		<Replace Tag="LOC_GAME_BBM_EXTRA_HILLS_DESC" Language="ko_KR">
+			<Text>지각 활동 이후 맵에 언덕을 추가해 지형의 평탄함을 줄이고 전략적 다양성을 높입니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_MAP_WRAPAROUND_NAME" Language="ko_KR">
+			<Text>순환형 지도</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_BREAK_CLUMPS_NAME" Language="ko_KR">
+			<Text>산맥 덩어리 분할</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_BREAK_CLUMPS_DESC" Language="ko_KR">
+			<Text>큰 산맥 덩어리의 내부 산(인접한 산이 4개 이상)을 언덕으로 바꾸어 침식시킵니다. 산맥 근처의 시작 위치 적합성이 향상됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_BREAK_DESERT_NAME" Language="ko_KR">
+			<Text>사막 지대 분할</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_BREAK_DESERT_DESC" Language="ko_KR">
+			<Text>말리가 게임에 있으면 사용하지 마십시오. 넓게 이어진 사막 지역을 작은 조각으로 나눕니다. 인접한 사막 타일이 3개 이상인 사막 타일은 평원으로 바뀌며, 작은 사막 군집은 자연경관을 위해 유지됩니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_LUX_EXP1_NAME" Language="ko_KR">
+			<Text>최소 사치 자원 보장</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_LUX_EXP1_DESC" Language="ko_KR">
+			<Text>모든 플레이어가 수도에서 6타일 이내에 사치 자원 타일을 7개 이상 보유하도록 보장합니다. 기준에 못 미치는 플레이어에게는 대륙에 맞는 사치 자원이 주변에 추가됩니다. 이미 좋은 시작 위치에는 영향을 주지 않으며, 모든 맵에서 작동합니다.</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_DEFAULT_NAME" Language="ko_KR">
+			<Text>기본</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_DEFAULT_DESC" Language="ko_KR">
+			<Text>선택한 맵의 기본 순환 설정</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_YES_NAME" Language="ko_KR">
+			<Text>순환형 지도</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_YES_DESC" Language="ko_KR">
+			<Text>일주가 가능한 지도</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_NO_NAME" Language="ko_KR">
+			<Text>비순환형 지도</Text>
+		</Replace>
+		<Replace Tag="LOC_BBM_WRAP_NO_DESC" Language="ko_KR">
+			<Text>일주할 수 없는 지도</Text>
+		</Replace>
+
 		<Replace Tag="LOC_MAPSIZE_HUGE_NAME" Language="ko_KR">
 			<Text>거대</Text>
 		</Replace>
