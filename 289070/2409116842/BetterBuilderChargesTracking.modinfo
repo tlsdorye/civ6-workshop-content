@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Mod id="c6477d9f-6bad-4d24-9e76-49cda4f0a966" version="1">
   <Properties>
     <Name>LOC_BETTER_BUILDER_CHARGES_TRACKING_NAME</Name>
@@ -17,10 +17,12 @@
     </Text>
     <Text id="LOC_BETTER_BUILDER_CHARGES_TRACKING_TEASER">
       <en_US>Display Builder's charges on side of its unit flag.</en_US>
+      <ko_KR>유닛 아이콘 옆에 건설자의 작업 횟수를 표시합니다.</ko_KR>
       <zh_Hans_CN>更方便的查看工人剩余劳动力</zh_Hans_CN>
     </Text>
     <Text id="LOC_BETTER_BUILDER_CHARGES_TRACKING_DESCRIPTION">
       <en_US>>This mod can help displaying Builder's current build charges on the side of unit flag for easier tracking, so you don't have to select each Builder to check.</en_US>
+      <ko_KR>이 모드는 유닛 아이콘 옆에 건설자의 현재 작업 횟수를 표시하여 쉽게 확인할 수 있도록 도와줍니다. 이제 건설자를 하나씩 선택해 확인할 필요가 없습니다.</ko_KR>
       <zh_Hans_CN>这个模组可以将工人当前的剩余劳动力显示在工人图标旁边，方便玩家查看，从此不需要再一个一个工人的点了。</zh_Hans_CN>
     </Text>
   </LocalizedText>
