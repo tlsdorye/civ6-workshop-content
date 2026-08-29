@@ -10,6 +10,36 @@
     <Replace Tag="LOC_HUD_BUILDER_LENS_TOOLTIP" Language="ko_KR">
       <Text>건설자가 작업할 수 있는 타일을 나타냅니다.</Text>
     </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_PN" Language="ko_KR">
+      <Text>없음</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_PD" Language="ko_KR">
+      <Text>위험</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P1" Language="ko_KR">
+      <Text>자원</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P1N" Language="ko_KR">
+      <Text>범위 밖 자원</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P2" Language="ko_KR">
+      <Text>권장/약탈됨/고유 능력</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P3" Language="ko_KR">
+      <Text>현재 작업 중/불가사의 보정</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P4" Language="ko_KR">
+      <Text>언덕</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P5" Language="ko_KR">
+      <Text>지형 특성 제거</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P6" Language="ko_KR">
+      <Text></Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_BUILDER_LENS_P7" Language="ko_KR">
+      <Text>일반</Text>
+    </Replace>
     <Replace Tag="LOC_TOOLTIP_BUILDER_LENS_IMP" Language="ko_KR">
       <Text>자원/약탈당함/고유 능력</Text>
     </Replace>
@@ -41,6 +71,29 @@
     </Replace>
 
     <!-- City Overlap Lens -->
+    <Replace Tag="LOC_HUD_CITYOVERLAP_LENS" Language="ko_KR">
+      <Text>도시 중첩</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_CITYOVERLAP_LENS_TOOLTIP" Language="ko_KR">
+      <Text>타일에서 6칸 범위 안에 중첩되는 도시 수를 보여줍니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PANEL_CITYOVERLAP_OPTION1" Language="ko_KR">
+      <Text>국경 밖 강조</Text>
+    </Replace>
+    <Replace Tag="LOC_PANEL_CITYOVERLAP_NMOUSE" Language="ko_KR">
+      <Text>마우스 없음</Text>
+    </Replace>
+    <Replace Tag="LOC_PANEL_CITYOVERLAP_RANGE" Language="ko_KR">
+      <Text>범위</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_CITYOVERLAP_RANGE" Language="ko_KR">
+      <Text>마우스 아래 타일을 기준으로 설정한 범위 안의 타일과 도시를 강조합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_PANEL_CITYOVERLAP_RADIUS" Language="ko_KR">
+      <Text>마우스 범위</Text>
+    </Replace>
+
+    <!-- Legacy City Overlap Lens -->
     <Replace Tag="LOC_HUD_CITYOVERLAP6_LENS" Language="ko_KR">
       <Text>도시 오버랩 6칸</Text>
     </Replace>
@@ -73,6 +126,9 @@
     </Replace>
     <Replace Tag="LOC_HUD_RESOURCE_LENS_TOOLTIP" Language="ko_KR">
       <Text>자원의 상태를 나타냅니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_RESOURCE_LENS_COUNT_TOOLTIP" Language="ko_KR">
+      <Text>발견한 {4_Resource} 타일 {3_Count}개 중 {1_Count}개를 보유하고 있으며, 그중 {2_Count}개가 개발되었습니다.</Text>
     </Replace>
     <Replace Tag="LOC_TOOLTIP_RESOURCE_LENS_LUXURY" Language="ko_KR">
       <Text>개발한 사치 자원</Text>
@@ -117,13 +173,65 @@
 
     <!-- Scout Lens -->
     <Replace Tag="LOC_HUD_SCOUT_LENS" Language="ko_KR">
-      <Text>정잘병</Text>
+      <Text>정찰병</Text>
     </Replace>
     <Replace Tag="LOC_HUD_SCOUT_LENS_TOOLTIP" Language="ko_KR">
       <Text>부족 마을을 나타냅니다.</Text>
     </Replace>
     <Replace Tag="LOC_TOOLTIP_SCOUT_LENS_GHUT" Language="ko_KR">
       <Text>부족 마을</Text>
+    </Replace>
+
+    <!-- Naturalist Lens -->
+    <Replace Tag="LOC_HUD_NATURALIST_LENS" Language="ko_KR">
+      <Text>박물학자</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_NATURALIST_LENS_TOOLTIP" Language="ko_KR">
+      <Text>국립공원을 건설할 수 있는 장소를 강조합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_NATURALIST_LENS_NPARK" Language="ko_KR">
+      <Text>국립공원 건설 준비가 된 지역</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_NATURALIST_LENS_OK" Language="ko_KR">
+      <Text>다른 타일을 정비하면 사용할 수 있는 타일</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTIP_NATURALIST_LENS_FIXABLE" Language="ko_KR">
+      <Text>국립공원으로 사용하려면 정비가 필요합니다.</Text>
+    </Replace>
+
+    <!-- Settings Panel -->
+    <Replace Tag="LOC_HUD_ML_SETTINGS_PANEL_TITLE" Language="ko_KR">
+      <Text>More Lenses 설정</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_ML_SETTINGS_AUTO_APPLY_BUILDER" Language="ko_KR">
+      <Text>건설자 렌즈 자동 적용</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTOP_ML_SETTINGS_AUTO_APPLY_BUILDER" Language="ko_KR">
+      <Text>건설자를 선택하면 건설자 렌즈를 자동으로 적용합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_ML_SETTINGS_BUILDER_DISABLE_NOTHING" Language="ko_KR">
+      <Text>건설자 렌즈: 작업 없음 타일 강조 비활성화</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTOP_ML_SETTINGS_BUILDER_DISABLE_NOTHING" Language="ko_KR">
+      <Text>작업할 것이 없는 타일의 강조를 끕니다. 렌즈 적용에 시간이 오래 걸릴 때 사용하세요.</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_ML_SETTINGS_BUILDER_DISABLE_DANGEROUS" Language="ko_KR">
+      <Text>건설자 렌즈: 위험 타일 강조 비활성화</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTOP_ML_SETTINGS_BUILDER_DISABLE_DANGEROUS" Language="ko_KR">
+      <Text>적 유닛과 인접한 타일의 강조를 끕니다. 렌즈 적용에 시간이 오래 걸릴 때 사용하세요.</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_ML_SETTINGS_AUTO_APPLY_SCOUT" Language="ko_KR">
+      <Text>정찰병 렌즈 자동 적용</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTOP_ML_SETTINGS_AUTO_APPLY_SCOUT" Language="ko_KR">
+      <Text>정찰 유닛 계열을 선택하면 정찰병 렌즈를 자동으로 적용합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_HUD_ML_SETTINGS_AUTO_APPLY_SCOUT_EXTRA" Language="ko_KR">
+      <Text>정찰병 렌즈 자동 적용 - 추가</Text>
+    </Replace>
+    <Replace Tag="LOC_TOOLTOP_ML_SETTINGS_AUTO_APPLY_SCOUT_EXTRA" Language="ko_KR">
+      <Text>모든 군사 유닛을 선택할 때 정찰병 렌즈를 자동으로 적용합니다.</Text>
     </Replace>
 
   </LocalizedText>
