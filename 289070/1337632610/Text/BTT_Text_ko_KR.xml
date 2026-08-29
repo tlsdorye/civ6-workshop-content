@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Better Tech Tree Korean text -->
+<GameData>
+  <LocalizedText>
+    <Replace Tag="LOC_BTT_URBAN_DEFENSES" Language="ko_KR">
+      <Text>플레이어의 모든 도시에 자동으로 {1_Num}의 요새 전투력을 부여하고 원거리 공격 능력을 제공하는 도시 방어를 잠금 해제합니다. 기존 성벽 시설은 모두 구식이 되며 공성 지원 유닛은 더 이상 효과가 없습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_BTT_DIPLO_VISIBILITY" Language="ko_KR">
+      <Text>다른 모든 문명에 관한 외교 시정이 1레벨 증가합니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_BTT_EMBARKED_MOVEMENT" Language="ko_KR">
+      <Text>승선 유닛의 [ICON_Movement] 이동력 +{1_Num}.</Text>
+    </Replace>
+    <Replace Tag="LOC_BTT_ALL_NAVAL_UNITS_MOVEMENT" Language="ko_KR">
+      <Text>모든 해상 유닛의 [ICON_Movement] 이동력 +{1_Num}.</Text>
+    </Replace>
+    <Replace Tag="LOC_BTT_VALID_OCEAN" Language="ko_KR">
+      <Text>모든 해상 및 승선 유닛이 해양 타일을 항해할 수 있습니다.</Text>
+    </Replace>
+    <Replace Tag="LOC_BTT_TOGGLE_MARK" Language="ko_KR">
+      <Text>클릭하여 [ICON_New] 표시를 전환합니다.</Text>
+    </Replace>
+  </LocalizedText>
+</GameData>

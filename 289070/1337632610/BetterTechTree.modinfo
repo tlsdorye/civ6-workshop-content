@@ -45,6 +45,7 @@
 		</UpdateIcons>
 		<UpdateText id="BTT_Text">
 			<File>Text/BTT_Text.xml</File>
+			<File>Text/BTT_Text_ko_KR.xml</File>
 		</UpdateText>
 		<!-- Vanilla actions -->
 		<ReplaceUIScript id="BTT_ReplaceUI_TechTree_Base">
@@ -117,6 +118,7 @@
 		<File>Icons/BTT_Icons.xml</File>
 		<File>Icons/BTTUnlockFrames.dds</File>
 		<File>Text/BTT_Text.xml</File>
+		<File>Text/BTT_Text_ko_KR.xml</File>
 		<!-- base game files -->
 		<File>Base/RealEurekasCanShow.lua</File> <!-- file from Real Eurekas mod -->
 		<File>Base/TechAndCivicSupport_BTT.lua</File>
