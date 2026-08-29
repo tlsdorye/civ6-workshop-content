@@ -1,7 +1,7 @@
 function RevealArea()
 	
 	--Set desired sight radius here
-	local rad = 7;
+	local rad = 10;
 	
 	local pVis = PlayersVisibility[Game.GetLocalPlayer()];
 	local pPlayer = Game.GetLocalPlayer();
