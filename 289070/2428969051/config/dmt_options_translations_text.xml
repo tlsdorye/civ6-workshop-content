@@ -22,5 +22,16 @@
         <Replace Tag="LOC_DMT_OPTIONS_HOTKEY_TOGGLE_MAP_TACK_VISIBILITY" Language="zh_Hant_HK">
             <Text>顯示/隱藏所有地圖釘</Text>
         </Replace>
+
+        <!-- ko_KR -->
+        <Replace Tag="LOC_DMT_OPTIONS_HOTKEY_ADD_MAP_TACK" Language="ko_KR">
+            <Text>Map Tack 추가</Text>
+        </Replace>
+        <Replace Tag="LOC_DMT_OPTIONS_HOTKEY_DELETE_MAP_TACK" Language="ko_KR">
+            <Text>Map Tack 삭제</Text>
+        </Replace>
+        <Replace Tag="LOC_DMT_OPTIONS_HOTKEY_TOGGLE_MAP_TACK_VISIBILITY" Language="ko_KR">
+            <Text>모든 Map Tack 표시 전환</Text>
+        </Replace>
     </LocalizedText>
 </GameData>
