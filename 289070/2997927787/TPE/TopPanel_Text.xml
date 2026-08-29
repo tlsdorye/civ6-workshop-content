@@ -64,5 +64,41 @@
         <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="fr_FR">
             <Text>{1_Num} [Icon_Citizen] Population</Text>
         </Replace>
+
+        <!-- LOC_TPT_TOP_PANEL_LUXURY_RESOURCES -->
+        <Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="ko_KR">
+            <Text>[ICON_RESOURCE_TOYS] 보유 사치 자원: ({1_Type}종)</Text>
+        </Replace>
+
+        <!-- LOC_TOP_PANEL_MORE_LUXURY_NAME -->
+        <Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="ko_KR">
+            <Text>[NEWLINE][NEWLINE]보유 중인 잉여 사치 자원[NEWLINE]</Text>
+        </Replace>
+
+        <!-- LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME -->
+        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="ko_KR">
+            <Text>[NEWLINE][NEWLINE]다른 플레이어의 잉여 사치 자원</Text>
+        </Replace>   
+
+        <!-- LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME -->
+        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="ko_KR">
+            <Text>[NEWLINE][NEWLINE]팀의 전략 자원</Text>
+        </Replace>
+
+        <!-- LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER -->
+        <Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="ko_KR">
+            <Text>+{1_Num} [Icon_ProductionLarge] 생산력</Text>
+        </Replace>
+        
+        <!-- LOC_TOPPANEL_FOOD_TOOLTIP_HEADER -->
+        <Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="ko_KR">
+            <Text>+{1_Num} [Icon_FoodLarge] 식량</Text>
+        </Replace>
+        
+        <!-- LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER -->
+        <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="ko_KR">
+            <Text>{1_Num} [Icon_Citizen] 인구</Text>
+        </Replace>
+
     </LocalizedText>
 </GameData>
