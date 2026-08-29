@@ -11,7 +11,7 @@
 -- SETTLER: +3 Movement, +2 Sight
 --
 UPDATE Units
-SET BaseMoves = 5,
-	BaseSightRange = 5,
-	Cost = 90
+SET BaseMoves = 6,
+	BaseSightRange = 8,
+	Cost = 80
 WHERE UnitType = 'UNIT_SETTLER'
