@@ -2441,9 +2441,9 @@ function HexMap:TerraformTo4YieldsTundra(hex, garanteed22)
         self:TerraformSetFeature(hex, g_FEATURE_NONE, true);
         self:TerraformSetResource(hex, g_RESOURCE_DEER, true);
         local rng = TerrainBuilder.GetRandomNumber(100, "Random yields");
-        if rng <= 45 then
+        if rng <= 10 then
             return self:TerraformSetTerrain(hex, g_TERRAIN_TYPE_TUNDRA_HILLS);
-        elseif rng <= 75 then
+        elseif rng <= 20 then
             return self:TerraformSetFeature(hex, g_FEATURE_FOREST, true);
         else
             self:TerraformSetTerrain(hex, g_TERRAIN_TYPE_TUNDRA_HILLS);
@@ -2456,12 +2456,16 @@ function HexMap:TerraformTo4YieldsTundra(hex, garanteed22)
     local rng = TerrainBuilder.GetRandomNumber(100, "Random resource");
     _Debug("TerraformTo4YieldsTundra - added hills ", hex:PrintXY());
     self:TerraformSetTerrain(hex, g_TERRAIN_TYPE_TUNDRA_HILLS);
-    if rng <= 25 then
+    if rng <= 5 then
         _Debug("TerraformTo4YieldsTundra - added deer hills ", rng, hex:PrintXY())
         return self:TerraformSetResource(hex, g_RESOURCE_DEER, true);
-    elseif rng <= 40 then
+    elseif rng <= 10 then
         _Debug("TerraformTo4YieldsTundra - added deer forest ", rng, hex:PrintXY())
         self:TerraformSetTerrain(hex, g_TERRAIN_TYPE_TUNDRA);
+        self:TerraformSetResource(hex, g_RESOURCE_DEER, true);
+        return self:TerraformSetFeature(hex, g_FEATURE_FOREST, true);
+    elseif rng <= 50 then
+        _Debug("TerraformTo4YieldsTundra - added deer hills forest ", rng, hex:PrintXY())
         self:TerraformSetResource(hex, g_RESOURCE_DEER, true);
         return self:TerraformSetFeature(hex, g_FEATURE_FOREST, true);
     else
