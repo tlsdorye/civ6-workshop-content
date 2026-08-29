@@ -11,10 +11,10 @@
 <LocalizedText>
 
 	<Replace Tag="LOC_RGI_WINDOW_TITLE" Language="ko_KR">
-		<Text>총독 관찰</Text>
+		<Text>총독 정보</Text>
 	</Replace>
 	<Replace Tag="LOC_RGI_BUTTON_LABEL" Language="ko_KR">
-		<Text>총독 관찰</Text>
+		<Text>총독 정보</Text>
 	</Replace>
 
 	<!--
@@ -60,7 +60,7 @@
 	</Replace>
 	<!-- PINGALA -->
 	<Replace Tag="LOC_RGI_GOVERNOR_PROMOTION_EDUCATOR_LIBRARIAN" Language="ko_KR">
-		<Text>[COLOR_Gray]증가량은 도시의 총 생성량에 기반하며, 다른 요인도 포함되기 때문에 실제 증가량보다 클 수 있습니다.[ENDCOLOR]</Text>
+		<Text>[COLOR_Gray]증가량은 도시의 총 산출량에 기반하며, 다른 요인도 포함되기 때문에 실제 증가량보다 클 수 있습니다.[ENDCOLOR]</Text>
 	</Replace>
 	<Replace Tag="LOC_RGI_GOVERNOR_PROMOTION_EDUCATOR_CONNOISSEUR" Language="ko_KR">
 		<Text>이 도시의 [ICON_Citizen] 시민 수입니다.</Text>
