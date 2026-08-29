@@ -5,164 +5,162 @@
 <GameData>
 	<LocalizedText>
 		<!-- Main window -->
-		<Row Tag="LOC_RMT_BTN"  Language="en_US">
+		<Row Tag="LOC_RMT_BTN"  Language="ko_KR">
 			<Text>RMT</Text>
 		</Row>
-		<Row Tag="LOC_RMT_BTN_TT"  Language="en_US">
-			<Text>Radial Measuring Tool[NEWLINE]Alt+4 to open/close the mod window[NEWLINE]Escape to close the mod window if opened</Text>
+		<Row Tag="LOC_RMT_BTN_TT"  Language="ko_KR">
+			<Text>반경 측정 도구[NEWLINE]Alt+4: 모드 창 열기/닫기[NEWLINE]Escape: 열린 모드 창 닫기</Text>
 		</Row>
-		<Row Tag="LOC_RMT_WND_TITLE"  Language="en_US">
-			<Text>Radial Measuring Tool</Text>
+		<Row Tag="LOC_RMT_WND_TITLE"  Language="ko_KR">
+			<Text>반경 측정 도구</Text>
 		</Row>
-		<Row Tag="LOC_RMT_LBL1"  Language="en_US">
-			<Text>Click on the map to visually estimate tiles in radius</Text>
+		<Row Tag="LOC_RMT_LBL1"  Language="ko_KR">
+			<Text>지도에서 클릭한 위치를 중심으로 반경 내 타일을 확인할 수 있습니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RAD_LBL"  Language="en_US">
-			<Text>Radius:</Text>
+		<Row Tag="LOC_RMT_RAD_LBL"  Language="ko_KR">
+			<Text>반경:</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RAD_CB_TT"  Language="en_US">
-			<Text>Radius of highlight area</Text>
+		<Row Tag="LOC_RMT_RAD_CB_TT"  Language="ko_KR">
+			<Text>강조 표시할 영역의 반경 크기입니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_ALT_RAD_CB_TT"  Language="en_US">
-			<Text>Alternate radius count. With this checkbox selected the radius in the dropdown list will match civilopedia descriptions: 'within X tiles'</Text>
+		<Row Tag="LOC_RMT_ALT_RAD_CB_TT"  Language="ko_KR">
+			<Text>대체 반경 계산 방식입니다. 이 체크박스를 선택하면 드롭다운 목록의 반경이 문명백과사전의 설명인 'X타일 이내'와 일치하게 됩니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_ALT_RAD_PREFIX"  Language="en_US">
-			<Text>within </Text>
+		<Row Tag="LOC_RMT_ALT_RAD_PREFIX"  Language="ko_KR">
+			<Text></Text>
 		</Row>
-		<Row Tag="LOC_RMT_ALT_RAD_SUFIX"  Language="en_US">
-			<Text> tiles</Text>
+		<Row Tag="LOC_RMT_ALT_RAD_SUFIX"  Language="ko_KR">
+			<Text>타일 이내</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_SUGGESTIONS"  Language="en_US">
-			<Text>Mark notable spots on the map (experimental)</Text>
+		<Row Tag="LOC_RMT_CB_SUGGESTIONS"  Language="ko_KR">
+			<Text>지도에 주요 지점 표시 (실험적 기능)</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_SUGGESTIONS_TT"  Language="en_US">
-			<Text>Radial Measuring Tool will try to find the best settlement locations in the radius. This suggestions might differ from that ones the game gives and might not be optimal.</Text>
+		<Row Tag="LOC_RMT_CB_SUGGESTIONS_TT"  Language="ko_KR">
+			<Text>반경 내에서 최적의 도시 정착 위치를 탐색합니다. 이 추천 위치는 게임 내 기본 추천과 다를 수 있으며 최적이 아닐 수도 있습니다.</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_MULTI"  Language="en_US">
-			<Text>Multi radius highlight</Text>
+		<Row Tag="LOC_RMT_CB_MULTI"  Language="ko_KR">
+			<Text>다중 반경 강조</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_MULTI_TT"  Language="en_US">
-			<Text>Color tiles in up to 8 radiuses</Text>
+		<Row Tag="LOC_RMT_CB_MULTI_TT"  Language="ko_KR">
+			<Text>최대 8개의 반경까지 타일 색상을 다르게 표시합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_INTERSECT"  Language="en_US">
-			<Text>Disable color intersect</Text>
+		<Row Tag="LOC_RMT_CB_INTERSECT"  Language="ko_KR">
+			<Text>교차 색상 비활성화</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_INTERSECT_TT"  Language="en_US">
-			<Text>Disable intersects of multiple radiuses highligh colors</Text>
+		<Row Tag="LOC_RMT_CB_INTERSECT_TT"  Language="ko_KR">
+			<Text>여러 반경이 겹칠 때 색상이 혼합되어 표시되는 것을 비활성화합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_DIMMING"  Language="en_US">
-			<Text>Disable map dimming</Text>
+		<Row Tag="LOC_RMT_CB_DIMMING"  Language="ko_KR">
+			<Text>지도 어두워짐 비활성화</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_DIMMING_TT"  Language="en_US">
-			<Text>Disable dimming of tiles outside the radius</Text>
+		<Row Tag="LOC_RMT_CB_DIMMING_TT"  Language="ko_KR">
+			<Text>반경 외곽 타일들이 어둡게 가려지는 효과를 비활성화합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_CITY_ONLY"  Language="en_US">
-			<Text>Color city center tiles only</Text>
+		<Row Tag="LOC_RMT_CB_CITY_ONLY"  Language="ko_KR">
+			<Text>도심부 타일만 표시</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_CITY_ONLY_TT"  Language="en_US">
-			<Text>Color only city center tiles</Text>
+		<Row Tag="LOC_RMT_CB_CITY_ONLY_TT"  Language="ko_KR">
+			<Text>도심부(도시 중심) 타일에만 색상을 표시합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_IGNORE_VIS"  Language="en_US">
-			<Text>Ignore map visibility</Text>
+		<Row Tag="LOC_RMT_CB_IGNORE_VIS"  Language="ko_KR">
+			<Text>지도 시야 제한 무시</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_IGNORE_VIS_TT"  Language="en_US">
-			<Text>Color and calculate tiles in radius even if they are not discovered yet</Text>
+		<Row Tag="LOC_RMT_CB_IGNORE_VIS_TT"  Language="ko_KR">
+			<Text>아직 발견되지 않은 미탐사 타일도 반경 계산 및 색상 표시에 포함합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_BONUS_RES"  Language="en_US">
-			<Text>Ignore bonus resources</Text>
+		<Row Tag="LOC_RMT_CB_BONUS_RES"  Language="ko_KR">
+			<Text>보너스 자원 무시</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_BONUS_RES_TT"  Language="en_US">
-			<Text>Color on luxury or strategic resource tiles and ignore bonus and other resource tiles</Text>
+		<Row Tag="LOC_RMT_CB_BONUS_RES_TT"  Language="ko_KR">
+			<Text>사치 자원 또는 전략 자원 타일만 표시하고, 보너스 자원 및 기타 자원 타일은 제외합니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEYS_TT"  Language="en_US">
-			<Text>Tiles count in active radius compared to previous radius (radius center #2)</Text>
+		<Row Tag="LOC_RMT_KEYS_TT"  Language="ko_KR">
+			<Text>이전 반경(반경 중심 #2)과 비교하여 현재 활성화된 반경 내의 타일 수를 나타냅니다</Text>
 		</Row>
-		<Row Tag="LOC_RMT_LBL_TERR_YIELS_DEF"  Language="en_US">
-			<Text>Terrain yields</Text>
+		<Row Tag="LOC_RMT_LBL_TERR_YIELS_DEF"  Language="ko_KR">
+			<Text>지형 산출량</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_TRANSP"  Language="en_US">
-			<Text>Transparent window background</Text>
+		<Row Tag="LOC_RMT_CB_TRANSP"  Language="ko_KR">
+			<Text>창 배경 투명화</Text>
 		</Row>
-		<Row Tag="LOC_RMT_CB_WND_POS"  Language="en_US">
-			<Text>Window Position: </Text>
+		<Row Tag="LOC_RMT_CB_WND_POS"  Language="ko_KR">
+			<Text>창 위치: </Text>
 		</Row>
-		<Row Tag="LOC_RMT_UNLEASHED_OPTION"  Language="en_US">
-			<Text>Moved to Unleashed version</Text>
+		<Row Tag="LOC_RMT_UNLEASHED_OPTION"  Language="ko_KR">
+			<Text>Unleashed 버전으로 이전됨</Text>
 		</Row>
-		<Row Tag="LOC_RMT_UNLEASHED_OPTION_TT"  Language="en_US">
-			<Text>This option maybe inappropriate for Network games and was moved to Unleashed version of the mod.</Text>
+		<Row Tag="LOC_RMT_UNLEASHED_OPTION_TT"  Language="ko_KR">
+			<Text>이 옵션은 멀티플레이(네트워크) 게임에 부적합할 수 있어 모드의 Unleashed 버전으로 이전되었습니다.</Text>
 		</Row>
 
 		<!-- Main window from code -->
-		<Row Tag="LOC_RMT_MAX_CITY_RAD"  Language="en_US">
-			<Text> - Max City Radius </Text>
+		<Row Tag="LOC_RMT_MAX_CITY_RAD"  Language="ko_KR">
+			<Text> - 최대 도시 반경 </Text>
 		</Row>
-		<Row Tag="LOC_RMT_GAME_BUG_WARN"  Language="en_US">
-			<Text> (Game bug, Dimming turned off)</Text>
+		<Row Tag="LOC_RMT_GAME_BUG_WARN"  Language="ko_KR">
+			<Text> (게임 버그로 인해 어두워짐 기능이 꺼짐)</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RES_OVERFLOW"  Language="en_US">
+		<Row Tag="LOC_RMT_RES_OVERFLOW"  Language="ko_KR">
 			<Text>...</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RES_OVERFLOW_TT"  Language="en_US">
-			<Text>Some resources does not fit in this line and therefore was not shown.</Text>
+		<Row Tag="LOC_RMT_RES_OVERFLOW_TT"  Language="ko_KR">
+			<Text>일부 자원이 한 줄에 다 표시되지 않아 생략되었습니다.</Text>
 		</Row>
 
 
-		<Row Tag="LOC_RMT_KEY_CITY_CEN"  Language="en_US">
-			<Text>City center  </Text>
+		<Row Tag="LOC_RMT_KEY_CITY_CEN"  Language="ko_KR">
+			<Text>도심부  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_RES"  Language="en_US">
-			<Text>Resource  </Text>
+		<Row Tag="LOC_RMT_KEY_RES"  Language="ko_KR">
+			<Text>자원  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_RES_WATER"  Language="en_US">
-			<Text>Resource on fresh water/coastal  </Text>
+		<Row Tag="LOC_RMT_KEY_RES_WATER"  Language="ko_KR">
+			<Text>담수/해안 자원  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_RES_RANGE"  Language="en_US">
-			<Text>Resource in range of another city  </Text>
+		<Row Tag="LOC_RMT_KEY_RES_RANGE"  Language="ko_KR">
+			<Text>다른 도시 범위 내의 자원  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_RES_OWNED"  Language="en_US">
-			<Text>Resource belongs to another city  </Text>
+		<Row Tag="LOC_RMT_KEY_RES_OWNED"  Language="ko_KR">
+			<Text>다른 도시 소유의 자원  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_TILE_RANGE"  Language="en_US">
-			<Text>Tile in range of another city  </Text>
+		<Row Tag="LOC_RMT_KEY_TILE_RANGE"  Language="ko_KR">
+			<Text>다른 도시 범위 내의 타일  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_TILE_OWNED"  Language="en_US">
-			<Text>Tile belongs to another city  </Text>
+		<Row Tag="LOC_RMT_KEY_TILE_OWNED"  Language="ko_KR">
+			<Text>다른 도시 소유의 타일  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_TILE_NOT_PASS"  Language="en_US">
-			<Text>Non passable terrain  </Text>
+		<Row Tag="LOC_RMT_KEY_TILE_NOT_PASS"  Language="ko_KR">
+			<Text>통행 불가 지형  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_TILE_WATER"  Language="en_US">
-			<Text>Fresh water/coastal tile  </Text>
+		<Row Tag="LOC_RMT_KEY_TILE_WATER"  Language="ko_KR">
+			<Text>담수/해안 타일  </Text>
 		</Row>
-		<Row Tag="LOC_RMT_KEY_TILE_NOTHING"  Language="en_US">
-			<Text>Nothing special</Text>
-		</Row>
-
-		<Row Tag="LOC_RMT_YIELDS_TT"  Language="en_US">
-			<Text>Terrain yields in active radius compared to previous radius (radius center #2).[NEWLINE]Only yields on tiles that are not owned by other cities are counted.</Text>
+		<Row Tag="LOC_RMT_KEY_TILE_NOTHING"  Language="ko_KR">
+			<Text>특이사항 없음</Text>
 		</Row>
 
-		<Row Tag="LOC_RMT_RES_TT"  Language="en_US">
-			<Text>Active radius resource availability compared to previous radius (radius center #2).[NEWLINE]Only resources on tiles that are not owned by other cities are counted.[NEWLINE]Duplicate resources are ignored.[NEWLINE]Prefixes:[NEWLINE]' ' - resource available in both radiuses;[NEWLINE]'[COLOR_GREEN]+[ENDCOLOR]' - resource is available only in active radius;[NEWLINE]'[COLOR_RED]-[ENDCOLOR]' - resource is available only in previous radius. [NEWLINE][NEWLINE]{1_res}</Text>
+		<Row Tag="LOC_RMT_YIELDS_TT"  Language="ko_KR">
+			<Text>이전 반경(반경 중심 #2)과 비교한 현재 활성화된 반경 내의 지형 산출량입니다.[NEWLINE]다른 도시가 소유하지 않은 타일의 산출량만 계산됩니다.</Text>
+		</Row>
+
+		<Row Tag="LOC_RMT_RES_TT"  Language="ko_KR">
+			<Text>이전 반경(반경 중심 #2)과 비교한 현재 활성화된 반경 내의 자원 보유 현황입니다.[NEWLINE]다른 도시가 소유하지 않은 타일의 자원만 계산됩니다.[NEWLINE]중복 자원은 제외됩니다.[NEWLINE]접두사 안내:[NEWLINE]' ' - 두 반경 모두에서 확보 가능한 자원[NEWLINE]'[COLOR_GREEN]+[ENDCOLOR]' - 현재 활성화된 반경에서만 확보 가능한 자원[NEWLINE]'[COLOR_RED]-[ENDCOLOR]' - 이전 반경에서만 확보 가능했던 자원[NEWLINE][NEWLINE]{1_res}</Text>
 		</Row>
 
 		<!-- World view map pins -->
-		<Row Tag="LOC_RMT_RAD_PIN_TXT"  Language="en_US">
+		<Row Tag="LOC_RMT_RAD_PIN_TXT"  Language="ko_KR">
 			<Text>RMT</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RAD_PIN_TT"  Language="en_US">
-			<Text>Previous radius center location #{1_radIdx}[NEWLINE]{2_YieldsTT}[NEWLINE][NEWLINE]{3_ResTT}[NEWLINE][NEWLINE]Left mouse button click to activate this radius. [NEWLINE]Right mouse button click to remove this radius</Text>
+		<Row Tag="LOC_RMT_RAD_PIN_TT"  Language="ko_KR">
+			<Text>이전 반경 중심 위치 #{1_radIdx}[NEWLINE]{2_YieldsTT}[NEWLINE][NEWLINE]{3_ResTT}[NEWLINE][NEWLINE]마우스 왼쪽 버튼 클릭: 이 반경 활성화[NEWLINE]마우스 오른쪽 버튼 클릭: 이 반경 제거</Text>
 		</Row>
-		<Row Tag="LOC_RMT_RAD_PIN_YIELDS_TT"  Language="en_US">
-			<Text>[NEWLINE]Compare pin radius and active radius: </Text>
+		<Row Tag="LOC_RMT_RAD_PIN_YIELDS_TT"  Language="ko_KR">
+			<Text>[NEWLINE]핀 반경과 활성화된 반경 비교: </Text>
 		</Row>
-		<Row Tag="LOC_RMT_REC_PIN_TT"  Language="en_US">
-			<Text>Mod Radial Measuring Tool estimated this location as one of the notable locations in the radius... [NEWLINE]Estimated location value: </Text>
+		<Row Tag="LOC_RMT_REC_PIN_TT"  Language="ko_KR">
+			<Text>반경 측정 도구(RMT) 모드가 이 위치를 반경 내 주요 지점 중 하나로 평가했습니다... [NEWLINE]평가된 위치 가치: </Text>
 		</Row>
-		<!--<Row Tag="LOC_RMT_"  Language="en_US">
-			<Text>TEXT</Text>
-		</Row>-->
+
 
 	</LocalizedText>
 </GameData>
