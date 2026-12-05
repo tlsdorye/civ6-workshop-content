@@ -1,26 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+	英文基础文本（原版写法）
+	写入 EnglishText 视图、<Row> 不带 Language 属性；视图经 AddEnglishText 触发器等价于写 en_US。
+	本文件只放英文原文，其它 11 种语言一律放 TopPanel_Text.xml（显式 Language）。
+-->
 <GameData>
 	<EnglishText>
-        <Row Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES">
-            <Text>[ICON_RESOURCE_TOYS] Number of Luxury Resources Owned: ({1_Type} type)</Text>
-        </Row>
-        <Row Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME">
-            <Text>[NEWLINE][NEWLINE]Own Extra Luxury Resources[NEWLINE]</Text>
-        </Row>
-        <Row Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME">
-            <Text>[NEWLINE][NEWLINE]Surplus luxury resources of other players</Text>
-        </Row>
-        <Row Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME">
-            <Text>[NEWLINE][NEWLINE]Team Strategic Resources</Text>
-        </Row>
-        <Row Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER">
-            <Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
-        </Row>
-        <Row Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER">
-            <Text>+{1_Num} [Icon_FoodLarge] Food</Text>
-        </Row>
-        <Row Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER">
-            <Text>{1_Num} [Icon_Citizen] Population</Text>
-        </Row>
+		<!-- 奢侈品 -->
+		<Row Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES">
+			<Text>[ICON_RESOURCE_TOYS] Number of Luxury Resources Owned: ({1_Type} types)</Text>
+		</Row>
+		<Row Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME">
+			<Text>[NEWLINE][NEWLINE]Own Extra Luxury Resources[NEWLINE]</Text>
+		</Row>
+		<Row Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME">
+			<Text>[NEWLINE][NEWLINE]Surplus luxury resources of other players</Text>
+		</Row>
+
+		<!-- 战略资源（Lua 在拼接前会补一个 [NEWLINE]，故文本自身只写一个，与另两个标题对齐） -->
+		<Row Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME">
+			<Text>[NEWLINE]Team Strategic Resources[NEWLINE]</Text>
+		</Row>
+
+		<!-- 顶栏提示条 -->
+		<Row Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER">
+			<Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
+		</Row>
+		<Row Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER">
+			<Text>+{1_Num} [Icon_FoodLarge] Food</Text>
+		</Row>
+		<Row Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER">
+			<Text>{1_Num} [Icon_Citizen] Population</Text>
+		</Row>
 	</EnglishText>
 </GameData>

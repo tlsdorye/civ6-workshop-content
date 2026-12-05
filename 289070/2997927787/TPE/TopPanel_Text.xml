@@ -1,104 +1,257 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+	译文文本（原版写法）
+	英文原文在 TPE/BaseText.xml（EnglishText，无 Language）；本文件写其余 11 种语言，逐条显式 Language。
+	主键是 (Language, Tag)，每条 Replace 只动该语言该 Tag 那一行，不会覆盖英文。
+	语言：zh_Hans_CN zh_Hant_HK ja_JP ko_KR fr_FR de_DE es_ES it_IT pt_BR pl_PL ru_RU
+	语义以中文为准；专有名词取自原版游戏（LOC_REPORTS_LUXURY_RESOURCES / LOC_REPORTS_STRATEGIC_RESOURCES /
+	LOC_YIELD_FOOD_NAME / LOC_YIELD_PRODUCTION_NAME / LOC_HUD_CITY_POPULATION）。
+-->
 <GameData>
-    <LocalizedText>
-        <Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="zh_Hans_CN">
-            <Text>[ICON_RESOURCE_TOYS] 拥有的奢侈品: ({1_Type} 种类)</Text>
-        </Replace>
-        <Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="en_US">
-            <Text>[ICON_RESOURCE_TOYS] Number of Luxury Resources Owned: ({1_Type} type)</Text>
-        </Replace>
-        <Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="fr_FR">
-            <Text>[ICON_RESOURCE_TOYS] Nombre de ressource de luxe possédé : ({1_Type} différentes)</Text>
-        </Replace>      
-        <Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="zh_Hans_CN">
-            <Text>[NEWLINE][NEWLINE]自己的额外奢侈品[NEWLINE]</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="en_US">
-            <Text>[NEWLINE][NEWLINE]Own Extra Luxury Resources[NEWLINE]</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="fr_FR">
-            <Text>[NEWLINE][NEWLINE]Ressource de luxe en double[NEWLINE]</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="zh_Hans_CN">
-            <Text>[NEWLINE][NEWLINE]其他玩家的重复奢侈品</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="en_US">
-            <Text>[NEWLINE][NEWLINE]Surplus luxury resources of other players</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="fr_FR">
-            <Text>[NEWLINE][NEWLINE]Ressources de luxe excédentaires des autres joueurs</Text>
-        </Replace>      
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="zh_Hans_CN">
-            <Text>[NEWLINE]队友可用的战略[NEWLINE]</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="en_US">
-            <Text>[NEWLINE][NEWLINE]Team Strategic Resources</Text>
-        </Replace>
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="fr_FR">
-            <Text>[NEWLINE][NEWLINE]Ressource stratégique de l'équipe</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="zh_Hans_CN">
-            <Text>+{1_Num} [Icon_ProductionLarge] 生产力</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="en_US">
-            <Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="fr_FR">
-            <Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="zh_Hans_CN">
-            <Text>+{1_Num} [Icon_FoodLarge] 食物</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="en_US">
-            <Text>+{1_Num} [Icon_FoodLarge] Food</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="fr_FR">
-            <Text>+{1_Num} [Icon_FoodLarge] Nourriture</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="zh_Hans_CN">
-            <Text>{1_Num} [Icon_Citizen] 人口</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="en_US">
-            <Text>{1_Num} [Icon_Citizen] Population</Text>
-        </Replace>
-        <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="fr_FR">
-            <Text>{1_Num} [Icon_Citizen] Population</Text>
-        </Replace>
+	<LocalizedText>
+		<!-- ============ 奢侈品 ============ -->
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="zh_Hans_CN">
+			<Text>[ICON_RESOURCE_TOYS] 拥有的奢侈品: ({1_Type} 种类)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="zh_Hant_HK">
+			<Text>[ICON_RESOURCE_TOYS] 擁有的奢侈品: ({1_Type} 種類)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="ja_JP">
+			<Text>[ICON_RESOURCE_TOYS] 所有している高級資源: ({1_Type} 種類)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="ko_KR">
+			<Text>[ICON_RESOURCE_TOYS] 보유한 사치 자원: ({1_Type}종류)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="fr_FR">
+			<Text>[ICON_RESOURCE_TOYS] Ressources de luxe possédées : ({1_Type} types)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="de_DE">
+			<Text>[ICON_RESOURCE_TOYS] Luxusgüter im Besitz: ({1_Type} verschiedene)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="es_ES">
+			<Text>[ICON_RESOURCE_TOYS] Recursos de lujo en posesión: ({1_Type} tipos)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="it_IT">
+			<Text>[ICON_RESOURCE_TOYS] Risorse di lusso possedute: ({1_Type} tipi)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="pt_BR">
+			<Text>[ICON_RESOURCE_TOYS] Recursos de luxo possuídos: ({1_Type} tipos)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="pl_PL">
+			<Text>[ICON_RESOURCE_TOYS] Posiadane zasoby luksusowe: ({1_Type} rodzajów)</Text>
+		</Replace>
+		<Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="ru_RU">
+			<Text>[ICON_RESOURCE_TOYS] Редкие ресурсы в наличии: ({1_Type} типов)</Text>
+		</Replace>
 
-        <!-- LOC_TPT_TOP_PANEL_LUXURY_RESOURCES -->
-        <Replace Tag="LOC_TPT_TOP_PANEL_LUXURY_RESOURCES" Language="ko_KR">
-            <Text>[ICON_RESOURCE_TOYS] 보유 사치 자원: ({1_Type}종)</Text>
-        </Replace>
+		<!-- ============ 自己的额外奢侈品 ============ -->
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="zh_Hans_CN">
+			<Text>[NEWLINE][NEWLINE]自己的额外奢侈品[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="zh_Hant_HK">
+			<Text>[NEWLINE][NEWLINE]自己的額外奢侈品[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="ja_JP">
+			<Text>[NEWLINE][NEWLINE]余剰の高級資源[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="ko_KR">
+			<Text>[NEWLINE][NEWLINE]여분의 사치 자원[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="fr_FR">
+			<Text>[NEWLINE][NEWLINE]Vos ressources de luxe en double[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="de_DE">
+			<Text>[NEWLINE][NEWLINE]Doppelte Luxusgüter[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="es_ES">
+			<Text>[NEWLINE][NEWLINE]Recursos de lujo sobrantes[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="it_IT">
+			<Text>[NEWLINE][NEWLINE]Risorse di lusso in eccesso[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="pt_BR">
+			<Text>[NEWLINE][NEWLINE]Recursos de luxo em excesso[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="pl_PL">
+			<Text>[NEWLINE][NEWLINE]Nadmiarowe zasoby luksusowe[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="ru_RU">
+			<Text>[NEWLINE][NEWLINE]Излишки редких ресурсов[NEWLINE]</Text>
+		</Replace>
 
-        <!-- LOC_TOP_PANEL_MORE_LUXURY_NAME -->
-        <Replace Tag="LOC_TOP_PANEL_MORE_LUXURY_NAME" Language="ko_KR">
-            <Text>[NEWLINE][NEWLINE]보유 중인 잉여 사치 자원[NEWLINE]</Text>
-        </Replace>
+		<!-- ============ 其他玩家的重复奢侈品 ============ -->
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="zh_Hans_CN">
+			<Text>[NEWLINE][NEWLINE]其他玩家的重复奢侈品</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="zh_Hant_HK">
+			<Text>[NEWLINE][NEWLINE]其他玩家的重複奢侈品</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="ja_JP">
+			<Text>[NEWLINE][NEWLINE]他プレイヤーの余剰高級資源</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="ko_KR">
+			<Text>[NEWLINE][NEWLINE]다른 플레이어의 여분 사치 자원</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="fr_FR">
+			<Text>[NEWLINE][NEWLINE]Ressources de luxe excédentaires des autres joueurs</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="de_DE">
+			<Text>[NEWLINE][NEWLINE]Überschüssige Luxusgüter anderer Spieler</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="es_ES">
+			<Text>[NEWLINE][NEWLINE]Recursos de lujo sobrantes de otros jugadores</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="it_IT">
+			<Text>[NEWLINE][NEWLINE]Risorse di lusso in eccesso degli altri giocatori</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="pt_BR">
+			<Text>[NEWLINE][NEWLINE]Recursos de luxo excedentes de outros jogadores</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="pl_PL">
+			<Text>[NEWLINE][NEWLINE]Nadmiarowe zasoby luksusowe innych graczy</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="ru_RU">
+			<Text>[NEWLINE][NEWLINE]Излишки редких ресурсов других игроков</Text>
+		</Replace>
 
-        <!-- LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME -->
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_LUXURY_NAME" Language="ko_KR">
-            <Text>[NEWLINE][NEWLINE]다른 플레이어의 잉여 사치 자원</Text>
-        </Replace>   
+		<!-- ============ 队友可用的战略资源 ============ -->
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="zh_Hans_CN">
+			<Text>[NEWLINE]队友可用的战略[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="zh_Hant_HK">
+			<Text>[NEWLINE]隊友可用的戰略[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="ja_JP">
+			<Text>[NEWLINE]チームの戦略資源[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="ko_KR">
+			<Text>[NEWLINE]팀 전략 자원[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="fr_FR">
+			<Text>[NEWLINE]Ressources stratégiques de l'équipe[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="de_DE">
+			<Text>[NEWLINE]Strategische Ressourcen des Teams[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="es_ES">
+			<Text>[NEWLINE]Recursos estratégicos del equipo[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="it_IT">
+			<Text>[NEWLINE]Risorse strategiche della squadra[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="pt_BR">
+			<Text>[NEWLINE]Recursos estratégicos da equipe[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="pl_PL">
+			<Text>[NEWLINE]Zasoby strategiczne drużyny[NEWLINE]</Text>
+		</Replace>
+		<Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="ru_RU">
+			<Text>[NEWLINE]Стратегические ресурсы команды[NEWLINE]</Text>
+		</Replace>
 
-        <!-- LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME -->
-        <Replace Tag="LOC_TOP_PANEL_TEAM_MORE_STRATEGIC_NAME" Language="ko_KR">
-            <Text>[NEWLINE][NEWLINE]팀의 전략 자원</Text>
-        </Replace>
+		<!-- ============ 顶栏提示条：生产力 ============ -->
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="zh_Hans_CN">
+			<Text>+{1_Num} [Icon_ProductionLarge] 生产力</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="zh_Hant_HK">
+			<Text>+{1_Num} [Icon_ProductionLarge] 生產力</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="ja_JP">
+			<Text>+{1_Num} [Icon_ProductionLarge] 生産力</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="ko_KR">
+			<Text>+{1_Num} [Icon_ProductionLarge] 생산력</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="fr_FR">
+			<Text>+{1_Num} [Icon_ProductionLarge] Production</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="de_DE">
+			<Text>+{1_Num} [Icon_ProductionLarge] Produktion</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="es_ES">
+			<Text>+{1_Num} [Icon_ProductionLarge] Producción</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="it_IT">
+			<Text>+{1_Num} [Icon_ProductionLarge] Produzione</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="pt_BR">
+			<Text>+{1_Num} [Icon_ProductionLarge] Produção</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="pl_PL">
+			<Text>+{1_Num} [Icon_ProductionLarge] Produkcja</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="ru_RU">
+			<Text>+{1_Num} [Icon_ProductionLarge] Производство</Text>
+		</Replace>
 
-        <!-- LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER -->
-        <Replace Tag="LOC_TOPPANEL_PRODUCTION_TOOLTIP_HEADER" Language="ko_KR">
-            <Text>+{1_Num} [Icon_ProductionLarge] 생산력</Text>
-        </Replace>
-        
-        <!-- LOC_TOPPANEL_FOOD_TOOLTIP_HEADER -->
-        <Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="ko_KR">
-            <Text>+{1_Num} [Icon_FoodLarge] 식량</Text>
-        </Replace>
-        
-        <!-- LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER -->
-        <Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="ko_KR">
-            <Text>{1_Num} [Icon_Citizen] 인구</Text>
-        </Replace>
+		<!-- ============ 顶栏提示条：食物 ============ -->
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="zh_Hans_CN">
+			<Text>+{1_Num} [Icon_FoodLarge] 食物</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="zh_Hant_HK">
+			<Text>+{1_Num} [Icon_FoodLarge] 食物</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="ja_JP">
+			<Text>+{1_Num} [Icon_FoodLarge] 食料</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="ko_KR">
+			<Text>+{1_Num} [Icon_FoodLarge] 식량</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="fr_FR">
+			<Text>+{1_Num} [Icon_FoodLarge] Nourriture</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="de_DE">
+			<Text>+{1_Num} [Icon_FoodLarge] Nahrung</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="es_ES">
+			<Text>+{1_Num} [Icon_FoodLarge] Alimentos</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="it_IT">
+			<Text>+{1_Num} [Icon_FoodLarge] Cibo</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="pt_BR">
+			<Text>+{1_Num} [Icon_FoodLarge] Alimento</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="pl_PL">
+			<Text>+{1_Num} [Icon_FoodLarge] Żywność</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_FOOD_TOOLTIP_HEADER" Language="ru_RU">
+			<Text>+{1_Num} [Icon_FoodLarge] Пища</Text>
+		</Replace>
 
-    </LocalizedText>
+		<!-- ============ 顶栏提示条：人口 ============ -->
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="zh_Hans_CN">
+			<Text>{1_Num} [Icon_Citizen] 人口</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="zh_Hant_HK">
+			<Text>{1_Num} [Icon_Citizen] 人口</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="ja_JP">
+			<Text>{1_Num} [Icon_Citizen] 人口</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="ko_KR">
+			<Text>{1_Num} [Icon_Citizen] 인구</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="fr_FR">
+			<Text>{1_Num} [Icon_Citizen] Population</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="de_DE">
+			<Text>{1_Num} [Icon_Citizen] Bevölkerung</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="es_ES">
+			<Text>{1_Num} [Icon_Citizen] Población</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="it_IT">
+			<Text>{1_Num} [Icon_Citizen] Popolazione</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="pt_BR">
+			<Text>{1_Num} [Icon_Citizen] População</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="pl_PL">
+			<Text>{1_Num} [Icon_Citizen] Populacja</Text>
+		</Replace>
+		<Replace Tag="LOC_TOPPANEL_POPULATION_TOOLTIP_HEADER" Language="ru_RU">
+			<Text>{1_Num} [Icon_Citizen] Население</Text>
+		</Replace>
+	</LocalizedText>
 </GameData>
