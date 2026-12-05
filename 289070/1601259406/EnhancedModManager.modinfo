@@ -38,6 +38,9 @@
 			<zh_Hans_CN>
 				这个MOD彻底重做了MOD管理界面。[NEWLINE][NEWLINE]本MOD把已经启用的MOD和已经禁用的MOD分成两个部分，方便玩家管理，并且添加了一些增强的过滤和搜索功能。[NEWLINE][NEWLINE]- 右键启用/禁用MOD[NEWLINE]- 按住Shift一次选中多个MOD。[NEWLINE]- 过滤影响存档的MOD[NEWLINE]- 按照作者排序[NEWLINE]- 按照关联排序[NEWLINE]- 依照标题、描述或者作者来搜索MOD
 			</zh_Hans_CN>
+			<ko_KR>
+				모드 관리 화면을 개편합니다.[NEWLINE][NEWLINE]모드 목록을 비활성화된 모드와 활성화된 모드로 나누어 어떤 모드가 켜져 있는지 쉽게 확인할 수 있습니다. 필터와 검색 기능도 다음과 같이 개선합니다.[NEWLINE][NEWLINE]- 마우스 오른쪽 클릭으로 모드 활성화/비활성화[NEWLINE]- Shift 키를 누른 채 여러 모드를 한 번에 선택[NEWLINE]- 세이브 파일에 영향을 주는 모드 필터링[NEWLINE]- 작성자순 정렬[NEWLINE]- 의존성순 정렬[NEWLINE]- 업데이트 시간순 정렬[NEWLINE]- 이름, 설명 또는 작성자로 검색[NEWLINE]- 모드 ID를 내보내 사용자 필터 만들기
+			</ko_KR>
 		</Text>
 		<Text id="LOC_TEASER">
 			<en_US>
@@ -46,6 +49,9 @@
 			<zh_Hans_CN>
 				加强版MOD管理器 - 作者：FinalFreak16
 			</zh_Hans_CN>
+			<ko_KR>
+				모드 관리 화면 개편 - 제작: FinalFreak16
+			</ko_KR>
 		</Text>
 	</LocalizedText>
 
