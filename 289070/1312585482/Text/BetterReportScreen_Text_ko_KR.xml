@@ -82,10 +82,10 @@
 	</Replace>
 	<!-- Headers -->
 	<Replace Tag="LOC_BRS_HEADER_TYPE" Language="ko_KR">
-		<Text>Type</Text>
+		<Text>종류</Text>
 	</Replace>
 	<Replace Tag="LOC_BRS_HEADER_LEVEL" Language="ko_KR">
-		<Text>Level</Text>
+		<Text>레벨</Text>
 	</Replace>
 	<Replace Tag="LOC_BRS_HEADER_HEALTH" Language="ko_KR">
 		<Text>체력</Text>
@@ -139,13 +139,13 @@
 		<Text>비활성정책 숨기기</Text>
 	</Replace>
 	<Replace Tag="LOC_BRS_CHECKBOX_HIDE_NO_IMPACT_POLICIES" Language="ko_KR">
-		<Text>산출량없는정책 숨기기</Text>
+		<Text>산출량 없는 정책 숨기기</Text>
 	</Replace>
 	<Replace Tag="LOC_BRS_CHECKBOX_HIDE_NOT_MET_MINORS" Language="ko_KR">
-		<Text>만나지못한 도시국가 숨기기</Text>
+		<Text>만나지 못한 도시 국가 숨기기</Text>
 	</Replace>
 	<Replace Tag="LOC_BRS_CHECKBOX_HIDE_NO_IMPACT_MINORS" Language="ko_KR">
-		<Text>산출량없는 도시국가 숨기기</Text>
+		<Text>산출량 없는 도시 국가 숨기기</Text>
 	</Replace>
 	<!-- Deals -->
     <Replace Tag="LOC_BRS_CURRENT_DEALS_OUTGOING" Language="ko_KR">
