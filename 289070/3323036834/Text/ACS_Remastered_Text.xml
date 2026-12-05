@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<GameData>
+	<LocalizedText>
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_NAME" Language="en_US">
+			<Text>Annexation Threshold</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_DESC" Language="en_US">
+			<Text>The minimum number of [ICON_Envoy] Envoys required to annex a City-State.</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_NAME" Language="en_US">
+			<Text>Annexation Increment</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_DESC" Language="en_US">
+			<Text>The additional number of [ICON_Envoy] Envoys to annex a new City-State.</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_NAME" Language="en_US">
+			<Text>Annexation Cost Multiplier</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_DESC" Language="en_US">
+			<Text>The multiplier of cost to annex a City-state</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_PANEL_TITLE" Language="en_US">
+			<Text>Annex City-States</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_BUTTON_TOOLTIP" Language="en_US">
+			<Text>Annex City-States[NEWLINE][NEWLINE]Annex a tributary City-State for a permanent bonus.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_PANEL" Language="en_US">
+			<Text>Annexable City-States</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_PANEL" Language="en_US">
+			<Text>Annexed City-States</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_THRESHOLD" Language="en_US">
+			<Text>Annexation Threshold: {1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_GROWTH" Language="en_US">
+			<Text>Annexation Increment: {1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_STRING" Language="en_US">
+			<Text>{1_Cost}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_TOOLTIP" Language="en_US">
+			<Text>Spend {1_Cost} to annex that City-State. You will acquire all units of that City-State and put that City-State under your control.[NEWLINE]In addition, you will acquire all bonuses from that City-State, including basic bonuses from sending [ICON_Envoy] Envoys and suzerain bonus.[NEWLINE]You must keep that city to receive City-State bonuses. Once you lose control of that city, all bonuses are lost.[NEWLINE]You may release that City-State at the "{LOC_ACSR_REVIEW_PANEL}" panel.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_EXPLANATION" Language="en_US">
+			<Text>Tips: the cost of annexing City-States is determined by the following factors: cost of levying that City-State, [ICON_Citizen] Population of that city, distance between that city and your [ICON_Capital] Capital, game speed, number of districts of that city, total [ICON_Envoy] Envoys received and number of [ICON_Envoy] Envoys beyond threshold.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT" Language="en_US">
+			<Text>{1_Amount: number #} {1_Amount : plural 1?City-State; other?City-States;} annexed</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT_DEFAULT" Language="en_US">
+			<Text>No City-state annexed</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_EXPLANATION" Language="en_US">
+			<Text>Tips: Releasing a City-State grants 3 melee units to that city, which could be useful when that city is under attack. In addition, releasing a City-State will provide diplomatic benefits equal to that of liberating City-States.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE" Language="en_US">
+			<Text>Release</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE_TOOLTIP" Language="en_US">
+			<Text>Release that city to turn it into the original City-State</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER" Language="en_US">
+			<Text>{1_Amount: number #} [ICON_ENVOY] {1_Amount : plural 1?Envoy; other?Envoys;} already sent</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER_DEFAULT" Language="en_US">
+			<Text>No [ICON_ENVOY] Envoy sent</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITYNAME_LOOKAT" Language="en_US">
+			<Text>Click to focus on that City-State</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_SUZERAIN" Language="en_US">
+			<Text>[COLOR:Red]Disabled: Not Suzerain[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_BREAKTHRESHOLD" Language="en_US">
+			<Text>[COLOR:Red]Disabled: No Enough [ICON_ENVOY] Envoys[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHGOLD" Language="en_US">
+			<Text>[COLOR:Red]Disabled: No Enough [ICON_GOLD] Gold[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAITH" Language="en_US">
+			<Text>[COLOR:Red]Disabled: No Enough [ICON_FAITH] Faith[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAVOR" Language="en_US">
+			<Text>[COLOR:Red]Disabled: No Enough [ICON_FAVOR] Favor[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RAFFLES_ACTION" Language="en_US">
+			<Text>Annex located City-State for free.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE" Language="en_US">
+			<Text>Assimilate</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE_TOOLTIP" Language="en_US">
+			<Text>Assimilate that city so you can keep its Bonuses forever. A new city will be built above its tile yet it will lose the loyalty boost and can never turn into city-state anymore.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITY_IS_ASSIMILATED" Language="en_US">
+			<Text>Assimilated</Text>
+		</Row>
+
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_NAME" Language="zh_Hans_CN">
+			<Text>兼并阈值</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_DESC" Language="zh_Hans_CN">
+			<Text>兼并一个城邦至少需要派遣的 [ICON_Envoy] 使者数。</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_NAME" Language="zh_Hans_CN">
+			<Text>兼并增量</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_DESC" Language="zh_Hans_CN">
+			<Text>每兼并一个城邦，下一次兼并阈值的增量。</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_NAME" Language="zh_Hans_CN">
+			<Text>兼并成本乘数</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_DESC" Language="zh_Hans_CN">
+			<Text>兼并一个城邦所需花费的乘数</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_PANEL_TITLE" Language="zh_Hans_CN">
+			<Text>兼并城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_BUTTON_TOOLTIP" Language="zh_Hans_CN">
+			<Text>兼并城邦[NEWLINE][NEWLINE]兼并你下辖的城邦，从中获取永久增益。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_PANEL" Language="zh_Hans_CN">
+			<Text>可兼并城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_PANEL" Language="zh_Hans_CN">
+			<Text>已兼并城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_THRESHOLD" Language="zh_Hans_CN">
+			<Text>兼并城邦使者数阈值：{1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_GROWTH" Language="zh_Hans_CN">
+			<Text>兼并城邦使者数增量：{1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_STRING" Language="zh_Hans_CN">
+			<Text>{1_Cost}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_TOOLTIP" Language="zh_Hans_CN">
+			<Text>花费{1_Cost}兼并该城邦，您将获得该城邦的所有单位，并将该城邦纳入您的帝国。[NEWLINE]同时，您还会获得该城邦派遣 [ICON_Envoy] 使者可获得的所有加成，包括各级基础城邦加成和宗主国特色加成。[NEWLINE]您必须持有该城市才能享受城邦加成，一旦失去该城市，则失去以上所有加成。[NEWLINE]您可以在“{LOC_ACSR_REVIEW_PANEL}”释放该城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_EXPLANATION" Language="zh_Hans_CN">
+			<Text>Tips：兼并城邦的花费受以下因素影响：征兵花费、城市 [ICON_Citizen] 人口、城市与您 [ICON_Capital] 首都的距离、游戏速度、城市区域数量、总 [ICON_Envoy] 使者数以及超额 [ICON_Envoy] 使者数。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT" Language="zh_Hans_CN">
+			<Text>已兼并{1_Amount}个城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT_DEFAULT" Language="zh_Hans_CN">
+			<Text>未兼并城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_EXPLANATION" Language="zh_Hans_CN">
+			<Text>Tips：释放城邦可以立刻赠与其3个近战单位，在兵临城下时或有奇效。另外，释放城邦也将为你提供等同于解放城邦的外交收益。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE" Language="zh_Hans_CN">
+			<Text>释放</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE_TOOLTIP" Language="zh_Hans_CN">
+			<Text>释放该城市，使其转换回原城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER" Language="zh_Hans_CN">
+			<Text>已派遣{1_Amount}名 [ICON_ENVOY] 使者</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER_DEFAULT" Language="zh_Hans_CN">
+			<Text>未派遣 [ICON_ENVOY] 使者</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITYNAME_LOOKAT" Language="zh_Hans_CN">
+			<Text>点击聚焦至该城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_SUZERAIN" Language="zh_Hans_CN">
+			<Text>[COLOR:Red]禁用：非宗主国[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_BREAKTHRESHOLD" Language="zh_Hans_CN">
+			<Text>[COLOR:Red]禁用：未达到 [ICON_ENVOY] 使者数阈值[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHGOLD" Language="zh_Hans_CN">
+			<Text>[COLOR:Red]禁用：[ICON_GOLD] 金币不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAITH" Language="zh_Hans_CN">
+			<Text>[COLOR:Red]禁用：[ICON_FAITH] 信仰值不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAVOR" Language="zh_Hans_CN">
+			<Text>[COLOR:Red]禁用：[ICON_FAVOR] 外交支持不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RAFFLES_ACTION" Language="zh_Hans_CN">
+			<Text>免费兼并所处城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE" Language="zh_Hans_CN">
+			<Text>同化</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE_TOOLTIP" Language="zh_Hans_CN">
+			<Text>同化该城市，你将永久获得它的城邦加成。在此城市基址上建立一座新城市，但这座城市将失去额外忠诚度加成，且再也无法转换回原城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITY_IS_ASSIMILATED" Language="zh_Hans_CN">
+			<Text>已同化</Text>
+		</Row>
+
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_NAME" Language="zh_Hant_HK">
+			<Text>兼併閾值</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_DESC" Language="zh_Hant_HK">
+			<Text>兼併一個城邦至少需要派遣的 [ICON_Envoy] 使者數。</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_NAME" Language="zh_Hant_HK">
+			<Text>兼併增量</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_DESC" Language="zh_Hant_HK">
+			<Text>每兼併一個城邦，下一次兼併閾值的增量。</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_NAME" Language="zh_Hant_HK">
+			<Text>兼併成本乘數</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_DESC" Language="zh_Hant_HK">
+			<Text>兼併一個城邦所需花費的乘數</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_PANEL_TITLE" Language="zh_Hant_HK">
+			<Text>兼併城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_BUTTON_TOOLTIP" Language="zh_Hant_HK">
+			<Text>兼併城邦[NEWLINE][NEWLINE]兼併你下轄的城邦，從中獲取永久增益。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_PANEL" Language="zh_Hant_HK">
+			<Text>可兼併城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_PANEL" Language="zh_Hant_HK">
+			<Text>已兼併城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_THRESHOLD" Language="zh_Hant_HK">
+			<Text>兼併城邦使者數閾值：{1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_GROWTH" Language="zh_Hant_HK">
+			<Text>兼併城邦使者數增量：{1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_STRING" Language="zh_Hant_HK">
+			<Text>{1_Cost}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_TOOLTIP" Language="zh_Hant_HK">
+			<Text>花費{1_Cost}兼併該城邦，您將獲得該城邦的所有單位，並將該城邦納入您的帝國。[NEWLINE]同時，您還會獲得該城邦派遣 [ICON_Envoy] 使者可獲得的所有加成，包括各級基礎城邦加成和宗主國特色加成。[NEWLINE]您必須持有該城市才能享受城邦加成，一旦失去該城市，則失去以上所有加成。[NEWLINE]您可以在「{LOC_ACSR_REVIEW_PANEL}」釋放該城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_EXPLANATION" Language="zh_Hant_HK">
+			<Text>Tips：兼併城邦的花費受以下因素影響：徵兵花費、城市 [ICON_Citizen] 人口、城市與您 [ICON_Capital] 首都的距離、遊戲速度、城市區域數量、總 [ICON_Envoy] 使者數以及超額 [ICON_Envoy] 使者數。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT" Language="zh_Hant_HK">
+			<Text>已兼併{1_Amount}個城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT_DEFAULT" Language="zh_Hant_HK">
+			<Text>未兼併城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_EXPLANATION" Language="zh_Hant_HK">
+			<Text>Tips：釋放城邦可以立刻贈與其3個近戰單位，在兵臨城下時或有奇效。另外，釋放城邦也將爲你提供等同於解放城邦的外交收益。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE" Language="zh_Hant_HK">
+			<Text>釋放</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE_TOOLTIP" Language="zh_Hant_HK">
+			<Text>釋放該城市，使其轉換回原城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER" Language="zh_Hant_HK">
+			<Text>已派遣{1_Amount}名 [ICON_ENVOY] 使者</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER_DEFAULT" Language="zh_Hant_HK">
+			<Text>未派遣 [ICON_ENVOY] 使者</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITYNAME_LOOKAT" Language="zh_Hant_HK">
+			<Text>點擊聚焦至該城邦</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_SUZERAIN" Language="zh_Hant_HK">
+			<Text>[COLOR:Red]禁用：非宗主國[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_BREAKTHRESHOLD" Language="zh_Hant_HK">
+			<Text>[COLOR:Red]禁用：未達到 [ICON_ENVOY] 使者數閾值[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHGOLD" Language="zh_Hant_HK">
+			<Text>[COLOR:Red]禁用：[ICON_GOLD] 金幣不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAITH" Language="zh_Hant_HK">
+			<Text>[COLOR:Red]禁用：[ICON_FAITH] 信仰值不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAVOR" Language="zh_Hant_HK">
+			<Text>[COLOR:Red]禁用：[ICON_FAVOR] 外交支持不足[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RAFFLES_ACTION" Language="zh_Hant_HK">
+			<Text>免費兼併所處城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE" Language="zh_Hant_HK">
+			<Text>同化</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE_TOOLTIP" Language="zh_Hant_HK">
+			<Text>同化該城市，你將永久獲得它的城邦加成。在此城市基址上建立一座新城市，但這座城市將失去額外忠誠度加成，且再也無法轉換回原城邦。</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITY_IS_ASSIMILATED" Language="zh_Hant_HK">
+			<Text>已同化</Text>
+		</Row>
+	</LocalizedText>
+</GameData>
