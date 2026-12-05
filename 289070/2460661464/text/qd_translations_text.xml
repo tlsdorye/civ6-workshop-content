@@ -228,6 +228,12 @@
         <Replace Tag="LOC_QD_NOT_SUPPORTED_IN_MULTIPLAYER" Language="ko_KR">
             <Text>멀티플레이어 모드에서는 지원되지 않습니다.</Text>
         </Replace>
+        <Replace Tag="LOC_QD_OPTIONS_HOTKEY_OPEN_POPUP" Language="ko_KR">
+            <Text>빠른 거래 팝업 열기</Text>
+        </Replace>
+        <Replace Tag="LOC_QD_OPTIONS_HOTKEY_OPEN_POPUP_DESCRIPTION" Language="ko_KR">
+            <Text>빠른 거래 팝업을 엽니다. 기술적인 제약으로 인해 팝업은 ESC 키로 닫아야 합니다.</Text>
+        </Replace>
 
         <!-- pl_PL -->
         <Replace Tag="LOC_QD_NAME" Language="pl_PL">

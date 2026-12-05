@@ -16,6 +16,7 @@
     </UpdateDatabase>
     <UpdateText id="qd_options_text">
       <File Priority="1">config/en_us/qd_options_text.xml</File>
+      <File>text/qd_translations_text.xml</File>
     </UpdateText>
   </FrontEndActions>
 
