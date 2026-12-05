@@ -8,27 +8,24 @@
 		<Authors>BaNiPouZ, Talasta</Authors>
 		<SpecialThanks>Keride, Vodairo, BBG Team, Trad team : Rafael Pinheiro (PT), Onyxum (DE), Ybanca (FR)</SpecialThanks>
 		<CompatibleVersions>1.2,2.0</CompatibleVersions>
-		<Version>1.39.5</Version>
+		<Version>1.40.1</Version>
 	</Properties>
 	
 		<LocalizedText>
 		<Text id="LOC_BBM_TITLE">
-			<en_US>Better Balanced Map 1.39.5</en_US>
-			<fr_FR>Better Balanced Map 1.39.5</fr_FR>
-			<de_DE>Better Balanced Map 1.39.5</de_DE>
-            <ko_KR>Better Balanced Map 1.39.5</ko_KR>
+			<en_US>Better Balanced Map 1.40.1</en_US>
+			<fr_FR>Better Balanced Map 1.40.1</fr_FR>
+			<de_DE>Better Balanced Map 1.40.1</de_DE>
 		</Text>
 		<Text id="LOC_BBM_TEASER">
 			<en_US>Balanced spawn placement location and yields.</en_US>
             <fr_FR>Mod d'équilibrage de placement et des rendements des emplacements de départ.</fr_FR>
 			<de_DE>Ausgeglichene Platzierung der Startpositionen von Civilisationen, Erträgen und Ressourcen. Neue Karteneinstellungen und Naturwunder.</de_DE>
-            <ko_KR>균형 잡힌 시작 위치와 산출량.</ko_KR>
 		</Text>
 		<Text id="LOC_BBM_DESCRIPTION">
 			<en_US>Balanced spawn placement location and yields.[NEWLINE][NEWLINE]Taking account for civilization biases.[NEWLINE][NEWLINE]Ensure minimum yields around start location.[NEWLINE][NEWLINE]Ensure having enough space to settle around starting location.</en_US>
             <fr_FR>Mod d'équilibrage de placement et des rendements des emplacements de départ.[NEWLINE][NEWLINE]Prise en compte des préférences des civilisations.[NEWLINE][NEWLINE]Assure un minimum de rendements sur les cases proches du départ.[NEWLINE][NEWLINE]Assure suffisamment d'espace pour poser d'autres villes autour.</fr_FR>
 			<de_DE>Ausgeglichene Platzierung der Startpositionen von Civilisationen, Erträgen und Ressourcen.[NEWLINE][NEWLINE]Berücksichtigung der Präferenzen der Zivilisationen.[NEWLINE][NEWLINE]Gewährleistet minimale Erträge auf Feldern in der Nähe des Startpunkts.[NEWLINE][NEWLINE]Gewährleistet ausreichend Platz für weitere Städte in der Umgebung.[NEWLINE][NEWLINE]Einstellung der Gebirgsketten-Modifikation.[NEWLINE][NEWLINE] Einstellung der Menge an Schwemmlandfeldern pro Fluss.[NEWLINE][NEWLINE]Einstellung der Team-Startposition.[NEWLINE][NEWLINE]Neue Naturwunder.</de_DE>
-            <ko_KR>균형 잡힌 시작 위치와 산출량을 제공합니다.[NEWLINE][NEWLINE]문명 선호도를 고려합니다.[NEWLINE][NEWLINE]시작 위치 주변의 최소 산출량을 보장합니다.[NEWLINE][NEWLINE]시작 위치 주변에 충분한 정착 공간을 보장합니다.</ko_KR>
 		</Text>
 	</LocalizedText>
 	
