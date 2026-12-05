@@ -17,7 +17,7 @@ INSERT INTO Modifiers (ModifierId, ModifierType, Permanent, SubjectRequirementSe
 ('FSS_SETTLER_IGNORE_EMBARK', 'MODIFIER_PLAYER_UNITS_ADJUST_IGNORE_SHORES', 1, 'FSS_SETTLER_SPEED_REQSET');
 
 INSERT INTO ModifierArguments (ModifierId, Name, Value) VALUES
-('FSS_SETTLER_SPEED_BOOST', 'Amount', 20),
+('FSS_SETTLER_SPEED_BOOST', 'Amount', 30),
 ('FSS_SETTLER_IGNORE_TERRAIN', 'Ignore', 1),
 ('FSS_SETTLER_IGNORE_TERRAIN', 'Type', 'ALL'),
 ('FSS_SETTLER_IGNORE_RIVERS', 'Ignore', 1),
