@@ -102,7 +102,7 @@
       <Text>태양 표면 폭발은 지도 전체에 영향을 줍니다. 태양 표면 폭발이 발생한 턴에는 [ICON_POWER] 전력 발전소가 파괴되고, 고급 유닛과 시설이 피해를 입으며, [ICON_POWER] 전력을 사용하는 건물들, 산업구역, 캠퍼스, 우주 공항 특수지구가 약탈당합니다.</Text>
     </Replace>
 	<Replace Tag="LOC_RANDOM_EVENT_SOLAR_FLARE_EFFECT_DESCRIPTION" Language="ko_KR">
-      <Text>(-) 고급 유닛 및 시설, [ICON_POWER] 전력 관련 건물, 캠퍼스 특수지구, 산업구역 특수지구, 우주 공항 특수 지구에 피해를 입힐 수 있습니다.</Text>
+      <Text>(-) 고급 유닛 및 시설, [ICON_POWER] 전력 관련 건물, 캠퍼스 특수지구, 산업구역 특수지구, 우주 공항 특수지구에 피해를 입힐 수 있습니다.</Text>
     </Replace>
 	<Replace Tag="LOC_RANDOM_EVENT_COMET_STRIKE_EFFECT_DESCRIPTION" Language="ko_KR">
       <Text>(-) 충돌 흔적만 남기고, 도심부를 비롯해 충돌 지점의 모든 요소를 파괴합니다.</Text>
