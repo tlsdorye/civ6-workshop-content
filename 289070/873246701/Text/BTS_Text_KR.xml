@@ -57,6 +57,22 @@
       <Text>정렬:</Text>
     </Replace>
 
+    <Replace Tag="LOC_TRADE_OVERVIEW_ORIGIN_AZ" Language="ko_KR">
+      <Text>출발지 A-Z</Text>
+    </Replace>
+
+    <Replace Tag="LOC_TRADE_OVERVIEW_ORIGIN_ZA" Language="ko_KR">
+      <Text>출발지 Z-A</Text>
+    </Replace>
+
+    <Replace Tag="LOC_TRADE_OVERVIEW_DESTINATION_AZ" Language="ko_KR">
+      <Text>목적지 A-Z</Text>
+    </Replace>
+
+    <Replace Tag="LOC_TRADE_OVERVIEW_DESTINATION_ZA" Language="ko_KR">
+      <Text>목적지 Z-A</Text>
+    </Replace>
+
     <Replace Tag="LOC_TRADE_EXPAND_ALL_BUTTON_TEXT" Language="ko_KR">
       <Text>열기:</Text>
     </Replace>
