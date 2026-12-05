@@ -46,16 +46,19 @@
       <en_US>Ophidy's [COLOR:Civ6Yellow]Annex City-States (Remastered)[ENDCOLOR]</en_US>
       <zh_Hans_CN>Ophidy's [COLOR:Civ6Yellow]兼并城邦（重置版）[ENDCOLOR]</zh_Hans_CN>
       <zh_Hant_HK>Ophidy's [COLOR:Civ6Yellow]兼併城邦（重置版）[ENDCOLOR]</zh_Hant_HK>
+      <ko_KR>Ophidy's [COLOR:Civ6Yellow]도시 국가 병합 (리마스터)[ENDCOLOR]</ko_KR>
     </Text>
     <Text id="MOD_OPHIDY_ACS_REMASTERED_DESC">
       <en_US>Annex City-States (Remastered)</en_US>
       <zh_Hans_CN>兼并城邦（重置版）</zh_Hans_CN>
       <zh_Hant_HK>兼併城邦（重置版）</zh_Hant_HK>
+      <ko_KR>도시 국가 병합 (리마스터)</ko_KR>
     </Text>
     <Text id="MOD_OPHIDY_ACS_REMASTERED_TEAS">
       <en_US>Annex City-States (Remastered)</en_US>
       <zh_Hans_CN>兼并城邦（重置版）</zh_Hans_CN>
       <zh_Hant_HK>兼併城邦（重置版）</zh_Hant_HK>
+      <ko_KR>도시 국가 병합 (리마스터)</ko_KR>
     </Text>
   </LocalizedText>
   <Files>

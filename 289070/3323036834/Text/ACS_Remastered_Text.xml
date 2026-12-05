@@ -291,5 +291,102 @@
 		<Row Tag="LOC_ACSR_CITY_IS_ASSIMILATED" Language="zh_Hant_HK">
 			<Text>已同化</Text>
 		</Row>
+
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_NAME" Language="ko_KR">
+			<Text>병합 기준치</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_THRESHOLD_DESC" Language="ko_KR">
+			<Text>도시 국가를 병합하는 데 필요한 최소 [ICON_Envoy] 사절 수입니다.</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_NAME" Language="ko_KR">
+			<Text>병합 기준치 증가량</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_GROWTH_DESC" Language="ko_KR">
+			<Text>도시 국가를 하나 병합할 때마다 다음 병합에 추가로 필요한 [ICON_Envoy] 사절 수입니다.</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_NAME" Language="ko_KR">
+			<Text>병합 비용 배율</Text>
+		</Row>
+		<Row Tag="LOC_PARA_ACSR_MULTIPLIER_DESC" Language="ko_KR">
+			<Text>도시 국가 병합 비용에 적용되는 배율입니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_PANEL_TITLE" Language="ko_KR">
+			<Text>도시 국가 병합</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_BUTTON_TOOLTIP" Language="ko_KR">
+			<Text>도시 국가 병합[NEWLINE][NEWLINE]종속된 도시 국가를 병합하여 영구적인 보너스를 얻습니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_PANEL" Language="ko_KR">
+			<Text>병합 가능한 도시 국가</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_PANEL" Language="ko_KR">
+			<Text>병합한 도시 국가</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_THRESHOLD" Language="ko_KR">
+			<Text>병합 기준치: {1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_GROWTH" Language="ko_KR">
+			<Text>병합 기준치 증가량: {1_Amount}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_STRING" Language="ko_KR">
+			<Text>{1_Cost}</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_BUTTON_TOOLTIP" Language="ko_KR">
+			<Text>{1_Cost}을(를) 소모하여 이 도시 국가를 병합합니다. 이 도시 국가의 모든 유닛을 획득하고 도시를 직접 통치하게 됩니다.[NEWLINE]또한 [ICON_Envoy] 사절 파견에 따른 기본 보너스와 종주국 보너스를 포함하여 이 도시 국가의 모든 보너스를 얻습니다.[NEWLINE]도시 국가 보너스를 받으려면 이 도시를 계속 보유해야 하며, 도시를 잃으면 모든 보너스가 사라집니다.[NEWLINE]"{LOC_ACSR_REVIEW_PANEL}" 패널에서 이 도시 국가를 해방할 수 있습니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEX_EXPLANATION" Language="ko_KR">
+			<Text>팁: 도시 국가 병합 비용은 다음 요소에 따라 결정됩니다. 해당 도시 국가의 징병 비용, 도시의 [ICON_Citizen] 인구, 도시와 [ICON_Capital] 수도 사이의 거리, 게임 속도, 도시의 특수지구 수, 받은 [ICON_Envoy] 사절의 총 수, 기준치를 초과한 [ICON_Envoy] 사절 수.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT" Language="ko_KR">
+			<Text>도시 국가 {1_Amount : number #}개 병합함</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ANNEXED_AMOUNT_DEFAULT" Language="ko_KR">
+			<Text>병합한 도시 국가 없음</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_REVIEW_EXPLANATION" Language="ko_KR">
+			<Text>팁: 도시 국가를 해방하면 해당 도시에 근접 전투 유닛 3기가 주어지므로, 도시가 공격받을 때 유용할 수 있습니다. 또한 일반적인 도시 국가 해방과 동일한 외교적 이점을 얻습니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE" Language="ko_KR">
+			<Text>해방</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RELEASE_CITYSTATE_TOOLTIP" Language="ko_KR">
+			<Text>이 도시를 해방하여 원래의 도시 국가로 되돌립니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER" Language="ko_KR">
+			<Text>[ICON_ENVOY] 사절 {1_Amount : number #}명 파견함</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ENVOYS_RECEIVED_HEADER_DEFAULT" Language="ko_KR">
+			<Text>파견한 [ICON_ENVOY] 사절 없음</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITYNAME_LOOKAT" Language="ko_KR">
+			<Text>클릭하여 이 도시 국가로 이동</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_SUZERAIN" Language="ko_KR">
+			<Text>[COLOR:Red]불가: 종주국이 아님[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_BREAKTHRESHOLD" Language="ko_KR">
+			<Text>[COLOR:Red]불가: [ICON_ENVOY] 사절 부족[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHGOLD" Language="ko_KR">
+			<Text>[COLOR:Red]불가: [ICON_GOLD] 금 부족[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAITH" Language="ko_KR">
+			<Text>[COLOR:Red]불가: [ICON_FAITH] 신앙 부족[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_NOT_ENOUGHFAVOR" Language="ko_KR">
+			<Text>[COLOR:Red]불가: [ICON_FAVOR] 외교적 환심 부족[ENDCOLOR]</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_RAFFLES_ACTION" Language="ko_KR">
+			<Text>현재 위치한 도시 국가를 무료로 병합합니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE" Language="ko_KR">
+			<Text>동화</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_ASSIMILATE_CITYSTATE_TOOLTIP" Language="ko_KR">
+			<Text>이 도시를 동화하여 도시 국가 보너스를 영구히 유지합니다. 해당 타일에 새 도시가 세워지지만, 추가 충성도 보너스를 잃으며 다시는 도시 국가로 되돌릴 수 없습니다.</Text>
+		</Row>
+		<Row Tag="LOC_ACSR_CITY_IS_ASSIMILATED" Language="ko_KR">
+			<Text>동화됨</Text>
+		</Row>
 	</LocalizedText>
 </GameData>
