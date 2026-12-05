@@ -21,11 +21,13 @@
 			<en_US>Balanced spawn placement location and yields.</en_US>
             <fr_FR>Mod d'équilibrage de placement et des rendements des emplacements de départ.</fr_FR>
 			<de_DE>Ausgeglichene Platzierung der Startpositionen von Civilisationen, Erträgen und Ressourcen. Neue Karteneinstellungen und Naturwunder.</de_DE>
+			<ko_KR>시작 위치 배치와 산출량의 균형을 맞춥니다.</ko_KR>
 		</Text>
 		<Text id="LOC_BBM_DESCRIPTION">
 			<en_US>Balanced spawn placement location and yields.[NEWLINE][NEWLINE]Taking account for civilization biases.[NEWLINE][NEWLINE]Ensure minimum yields around start location.[NEWLINE][NEWLINE]Ensure having enough space to settle around starting location.</en_US>
             <fr_FR>Mod d'équilibrage de placement et des rendements des emplacements de départ.[NEWLINE][NEWLINE]Prise en compte des préférences des civilisations.[NEWLINE][NEWLINE]Assure un minimum de rendements sur les cases proches du départ.[NEWLINE][NEWLINE]Assure suffisamment d'espace pour poser d'autres villes autour.</fr_FR>
 			<de_DE>Ausgeglichene Platzierung der Startpositionen von Civilisationen, Erträgen und Ressourcen.[NEWLINE][NEWLINE]Berücksichtigung der Präferenzen der Zivilisationen.[NEWLINE][NEWLINE]Gewährleistet minimale Erträge auf Feldern in der Nähe des Startpunkts.[NEWLINE][NEWLINE]Gewährleistet ausreichend Platz für weitere Städte in der Umgebung.[NEWLINE][NEWLINE]Einstellung der Gebirgsketten-Modifikation.[NEWLINE][NEWLINE] Einstellung der Menge an Schwemmlandfeldern pro Fluss.[NEWLINE][NEWLINE]Einstellung der Team-Startposition.[NEWLINE][NEWLINE]Neue Naturwunder.</de_DE>
+			<ko_KR>시작 위치 배치와 산출량의 균형을 맞춥니다.[NEWLINE][NEWLINE]문명별 시작 지형 선호도를 고려합니다.[NEWLINE][NEWLINE]시작 위치 주변의 최소 산출량을 보장합니다.[NEWLINE][NEWLINE]시작 위치 주변에 도시를 건설할 공간을 충분히 확보합니다.</ko_KR>
 		</Text>
 	</LocalizedText>
 	
