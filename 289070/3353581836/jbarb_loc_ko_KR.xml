@@ -366,14 +366,14 @@
 			<Text>야만인 부족 전환 속도</Text>
 		</Replace>
 		<Replace Tag="LOC_JBARB_CON_DESCRIPTION" Language="ko_KR">
-			<Text>야만인 부족이 도시국가로 전환되는 속도를 조절합니다. 습격, 고용, 뇌물 등의 행동이 미치는 영향력에 변화를 줍니다.</Text>
+			<Text>야만인 부족이 도시 국가로 전환되는 속도를 조절합니다. 습격, 고용, 뇌물 등의 행동이 미치는 영향력에 변화를 줍니다.</Text>
 		</Replace>
 
 		<Replace Tag="LOC_JBARB_CON_0_NAME" Language="ko_KR">
 			<Text>느림</Text>
 		</Replace>
 		<Replace Tag="LOC_JBARB_CON_0_DESCRIPTION" Language="ko_KR">
-			<Text>야만인 부족의 전환 속도가 감소하여, 부족에게 영향력을 행사해 도시국가로 바꾸기가 더 어려워집니다. (야만인 부족 모드)</Text>
+			<Text>야만인 부족의 전환 속도가 감소하여, 부족에게 영향력을 행사해 도시 국가로 바꾸기가 더 어려워집니다. (야만인 부족 모드)</Text>
 		</Replace>
 
 		<Replace Tag="LOC_JBARB_CON_1_NAME" Language="ko_KR">
@@ -387,14 +387,14 @@
 			<Text>빠름</Text>
 		</Replace>
 		<Replace Tag="LOC_JBARB_CON_2_DESCRIPTION" Language="ko_KR">
-			<Text>야만인 부족의 전환 속도가 약간 증가하여, 부족에게 영향력을 행사해 도시국가로 바꾸기가 더 쉬워집니다. (야만인 부족 모드)</Text>
+			<Text>야만인 부족의 전환 속도가 약간 증가하여, 부족에게 영향력을 행사해 도시 국가로 바꾸기가 더 쉬워집니다. (야만인 부족 모드)</Text>
 		</Replace>
 
 		<Replace Tag="LOC_JBARB_CON_3_NAME" Language="ko_KR">
 			<Text>신속함</Text>
 		</Replace>
 		<Replace Tag="LOC_JBARB_CON_3_DESCRIPTION" Language="ko_KR">
-			<Text>야만인 부족의 전환 속도가 두 배로 증가하여, 부족에게 더 빠르게 영향력을 행사해 도시국가를 세울 수 있습니다. (야만인 부족 모드)</Text>
+			<Text>야만인 부족의 전환 속도가 두 배로 증가하여, 부족에게 더 빠르게 영향력을 행사해 도시 국가를 세울 수 있습니다. (야만인 부족 모드)</Text>
 		</Replace>
 
 		<Replace Tag="LOC_JBARB_CON_4_NAME" Language="ko_KR">
